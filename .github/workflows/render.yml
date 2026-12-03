@@ -12,7 +12,7 @@ on:
 jobs:
   render:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 360
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -36,9 +36,7 @@ jobs:
         run: npx remotion browser ensure
 
       - name: Render video
-        run: |
-          chmod +x ./chrome-wrapper.sh
-          npx remotion render src/index.ts ${{ inputs.composition }} out/render.mp4 --browser-executable=./chrome-wrapper.sh
+        run: npx remotion render src/index.ts ${{ inputs.composition }} out/render.mp4 --gl=angle --chromium-flags="--enable-unsafe-swiftshader"
 
       - name: Upload rendered video
         uses: actions/upload-artifact@v4
