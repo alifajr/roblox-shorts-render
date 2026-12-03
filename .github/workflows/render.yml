@@ -36,7 +36,7 @@ jobs:
         run: npx remotion browser ensure
 
       - name: Render video
-        run: npx remotion render src/index.ts ${{ inputs.composition }} out/render.mp4 --gl=angle --chromium-flags="--enable-unsafe-swiftshader"
+        run: npx remotion render src/index.ts ${{ inputs.composition }} out/render.mp4 --gl=angle --chromium-flags='{"enable-unsafe-swiftshader":true}'
 
       - name: Upload rendered video
         uses: actions/upload-artifact@v4
