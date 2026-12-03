@@ -28,13 +28,15 @@ on:
       chunks:
         description: "Parallel pieces (more pieces = faster, 1 = single machine)"
         required: true
-        default: "3"
+        default: "6"
         type: choice
         options:
           - "1"
           - "2"
           - "3"
           - "4"
+          - "6"
+          - "8"
 
 jobs:
   plan:
