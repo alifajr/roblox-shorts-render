@@ -1,0 +1,35 @@
+{
+  "name": "Outfit_Casual_GreyHoodie",
+  "role": "casual / hoodie",
+  "rigType": "R6",
+  "hasFace": false,
+  "hasHair": false,
+  "facing": "+Z",
+  "skinColorHex": "#F2CCA8",
+  "shirtAssetId": "13343842",
+  "pantsAssetId": "129458425",
+  "rbxm": "Outfit_Casual_GreyHoodie.rbxm",
+  "glb": "Outfit_Casual_GreyHoodie.glb",
+  "preview": "preview.png",
+  "nodes": {
+    "root": "Outfit_Casual_GreyHoodie",
+    "torso": "Torso",
+    "pivots": [
+      "NeckPivot",
+      "LeftShoulder",
+      "RightShoulder",
+      "LeftHip",
+      "RightHip"
+    ],
+    "mounts": {
+      "face": "FaceMount",
+      "hair": "HairMount"
+    }
+  },
+  "textures": [
+    "textures/shirt.png",
+    "textures/pants.png",
+    "textures/body_upper_baked.png",
+    "textures/body_legs_baked.png"
+  ]
+}

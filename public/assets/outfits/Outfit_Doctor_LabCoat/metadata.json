@@ -1,0 +1,35 @@
+{
+  "name": "Outfit_Doctor_LabCoat",
+  "role": "doctor / scientist",
+  "rigType": "R6",
+  "hasFace": false,
+  "hasHair": false,
+  "facing": "+Z",
+  "skinColorHex": "#F2CCA8",
+  "shirtAssetId": "24340888",
+  "pantsAssetId": "19839083",
+  "rbxm": "Outfit_Doctor_LabCoat.rbxm",
+  "glb": "Outfit_Doctor_LabCoat.glb",
+  "preview": "preview.png",
+  "nodes": {
+    "root": "Outfit_Doctor_LabCoat",
+    "torso": "Torso",
+    "pivots": [
+      "NeckPivot",
+      "LeftShoulder",
+      "RightShoulder",
+      "LeftHip",
+      "RightHip"
+    ],
+    "mounts": {
+      "face": "FaceMount",
+      "hair": "HairMount"
+    }
+  },
+  "textures": [
+    "textures/shirt.png",
+    "textures/pants.png",
+    "textures/body_upper_baked.png",
+    "textures/body_legs_baked.png"
+  ]
+}

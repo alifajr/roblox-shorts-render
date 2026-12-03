@@ -1,0 +1,24 @@
+{
+  "name": "Police_Officer_R15",
+  "robloxAssetId": "97059214969277",
+  "rigType": "R15",
+  "rbxm": "Police_Officer_R15.rbxm",
+  "glb": "Police_Officer_R15.glb",
+  "preview": "preview.png",
+  "partsCount": 19,
+  "meshesResolved": 16,
+  "meshesFallback": 0,
+  "textures": [
+    "textures/shirt_6110945899.png",
+    "textures/pants_4861335492.png",
+    "textures/face_43417289.png",
+    "textures/Handle_24967251.png",
+    "textures/Handle_82337709.png"
+  ],
+  "shirts": [
+    "http://www.roblox.com/asset/?id=6110945899"
+  ],
+  "pants": [
+    "http://www.roblox.com/asset/?id=4861335492"
+  ]
+}

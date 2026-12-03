@@ -1,0 +1,22 @@
+{
+  "name": "Mayor_Noob_Suit",
+  "robloxAssetId": "10710879617",
+  "rigType": "R6",
+  "rbxm": "Mayor_Noob_Suit.rbxm",
+  "glb": "Mayor_Noob_Suit.glb",
+  "preview": "preview.png",
+  "partsCount": 6,
+  "meshesResolved": 0,
+  "meshesFallback": 0,
+  "textures": [
+    "textures/shirt_12786196.png",
+    "textures/pants_129459076.png",
+    "textures/face_246064605.png"
+  ],
+  "shirts": [
+    "http://www.roblox.com/asset/?id=12786196"
+  ],
+  "pants": [
+    "http://www.roblox.com/asset/?id=129459076"
+  ]
+}

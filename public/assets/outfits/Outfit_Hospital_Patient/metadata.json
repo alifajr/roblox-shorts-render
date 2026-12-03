@@ -1,0 +1,35 @@
+{
+  "name": "Outfit_Hospital_Patient",
+  "role": "hospital / patient",
+  "rigType": "R6",
+  "hasFace": false,
+  "hasHair": false,
+  "facing": "+Z",
+  "skinColorHex": "#F2CCA8",
+  "shirtAssetId": "290944480",
+  "pantsAssetId": "238854565",
+  "rbxm": "Outfit_Hospital_Patient.rbxm",
+  "glb": "Outfit_Hospital_Patient.glb",
+  "preview": "preview.png",
+  "nodes": {
+    "root": "Outfit_Hospital_Patient",
+    "torso": "Torso",
+    "pivots": [
+      "NeckPivot",
+      "LeftShoulder",
+      "RightShoulder",
+      "LeftHip",
+      "RightHip"
+    ],
+    "mounts": {
+      "face": "FaceMount",
+      "hair": "HairMount"
+    }
+  },
+  "textures": [
+    "textures/shirt.png",
+    "textures/pants.png",
+    "textures/body_upper_baked.png",
+    "textures/body_legs_baked.png"
+  ]
+}

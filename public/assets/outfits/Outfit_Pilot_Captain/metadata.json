@@ -1,0 +1,35 @@
+{
+  "name": "Outfit_Pilot_Captain",
+  "role": "pilot / captain",
+  "rigType": "R6",
+  "hasFace": false,
+  "hasHair": false,
+  "facing": "+Z",
+  "skinColorHex": "#F2CCA8",
+  "shirtAssetId": "1236663918",
+  "pantsAssetId": "978578873",
+  "rbxm": "Outfit_Pilot_Captain.rbxm",
+  "glb": "Outfit_Pilot_Captain.glb",
+  "preview": "preview.png",
+  "nodes": {
+    "root": "Outfit_Pilot_Captain",
+    "torso": "Torso",
+    "pivots": [
+      "NeckPivot",
+      "LeftShoulder",
+      "RightShoulder",
+      "LeftHip",
+      "RightHip"
+    ],
+    "mounts": {
+      "face": "FaceMount",
+      "hair": "HairMount"
+    }
+  },
+  "textures": [
+    "textures/shirt.png",
+    "textures/pants.png",
+    "textures/body_upper_baked.png",
+    "textures/body_legs_baked.png"
+  ]
+}

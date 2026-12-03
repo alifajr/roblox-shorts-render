@@ -1,0 +1,206 @@
+{
+  "title": "Aura Farming Is Illegal",
+  "slug": "aura-law",
+  "voice": "am_adam",
+  "baseSpeed": 1.02,
+  "pitchSpeedFactor": 1.35,
+  "beats": [
+    {
+      "id": "hook_1",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "In this town, aura farming is strictly illegal, and nobody is allowed to be cooler than the Mayor.",
+      "sfx": "gavel"
+    },
+    {
+      "id": "hook_2",
+      "scene": "hook",
+      "speaker": "mayor",
+      "text": "If the Town Hall Aura Meter passes ONE HUNDRED, you get executed on the spot!",
+      "sfx": "boom",
+      "pitchBoost": 1.03
+    },
+    {
+      "id": "world_seals",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "To enforce it, he hired an elite squad of Navy SEALs... plus one actual literal seal.",
+      "sfx": "chime"
+    },
+    {
+      "id": "world_explosion_1",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "First rule: if something explodes behind you, you MUST turn around and scream in terror.",
+      "sfx": "boom"
+    },
+    {
+      "id": "world_explosion_2",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "If you do NOT look at an explosion and just walk away, you get shot—because only cool guys ignore explosions.",
+      "sfx": "siren_short"
+    },
+    {
+      "id": "world_bottle",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "Bottle flips are banned too—land one upright and your aura spikes straight into the red zone.",
+      "sfx": "pop"
+    },
+    {
+      "id": "world_shades",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "Wearing sunglasses indoors? Instant arrest—unless you are the Mayor flexing on camera.",
+      "sfx": "warn_beep"
+    },
+    {
+      "id": "world_lean",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "Even leaning casually against a brick wall will get the Seal Squad called on your whole block.",
+      "sfx": "tick"
+    },
+    {
+      "id": "world_dork",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "So every citizen acts like a clumsy dork all day just to stay safely under thirty aura.",
+      "sfx": "soft_drop"
+    },
+    {
+      "id": "stakes_1",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Meanwhile, I was just walking home, trying my hardest to look completely uncool and invisible.",
+      "sfx": "tick"
+    },
+    {
+      "id": "stakes_2",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Then a massive grill exploded right behind me while I was zoning out thinking about dinner.",
+      "sfx": "boom"
+    },
+    {
+      "id": "stakes_3",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "I did not even flinch—I just kept casually strolling forward with my hands in my pockets!",
+      "sfx": "scan"
+    },
+    {
+      "id": "climax_1",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "BEEP! BEEP! The Town Hall Aura Meter slammed straight past ONE HUNDRED into red alert!",
+      "sfx": "alarm"
+    },
+    {
+      "id": "climax_2",
+      "scene": "climax",
+      "speaker": "seal_leader",
+      "text": "TARGET SPOTTED! He did not look at the explosion! Take him DOWN!",
+      "sfx": "siren_full",
+      "pitchBoost": 1.04
+    },
+    {
+      "id": "climax_3",
+      "scene": "climax",
+      "speaker": "me",
+      "text": "WAIT! I was not aura farming, I swear—my music was just way too loud!",
+      "sfx": "warn_beep",
+      "pitchBoost": 1.03
+    },
+    {
+      "id": "climax_4",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "I sprinted across the plaza, tripped on the steps, and crashed straight through a hidden trapdoor under City Hall!",
+      "sfx": "thud"
+    },
+    {
+      "id": "twist_1",
+      "scene": "twist",
+      "speaker": "seal_leader",
+      "text": "Get down there! Surround him—wait... what IS this place?!",
+      "sfx": "boom",
+      "pitchBoost": 1.02
+    },
+    {
+      "id": "twist_2",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "We landed inside a giant underground lab humming with glowing blue tubes wired to the Aura Meter!",
+      "sfx": "scan"
+    },
+    {
+      "id": "twist_3",
+      "scene": "twist",
+      "speaker": "me",
+      "text": "Hold on! This machine is draining EVERYONE'S aura and pumping it straight into ONE person!",
+      "sfx": "warn_beep",
+      "pitchBoost": 1.03
+    },
+    {
+      "id": "twist_4",
+      "scene": "twist",
+      "speaker": "mayor",
+      "text": "HEY! Get out of my secret aura farm! Nobody touches my coolness supply!",
+      "sfx": "alarm_mayor",
+      "pitchBoost": 1.05
+    },
+    {
+      "id": "twist_5",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "Before the SEALs could move, I grabbed the giant REVERSE lever and yanked it all the way down!",
+      "sfx": "cuffs"
+    },
+    {
+      "id": "twist_6",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "Every stolen aura point blasted straight OUT of the Mayor, knocking his cool shades right onto the floor!",
+      "sfx": "boom"
+    },
+    {
+      "id": "twist_7",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "Without the machine, the Mayor dropped to NEGATIVE FIVE HUNDRED aura—just a terrified fraud!",
+      "sfx": "soft_drop"
+    },
+    {
+      "id": "twist_8",
+      "scene": "twist",
+      "speaker": "seal_leader",
+      "text": "You were stealing OUR aura this whole time?! Squad, arrest the Mayor right now!",
+      "sfx": "cuffs",
+      "pitchBoost": 1.04
+    },
+    {
+      "id": "twist_9",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "Then the Aura Meter scanned for the town's coolest citizen—and locked straight onto the ACTUAL SEAL!",
+      "sfx": "chime"
+    },
+    {
+      "id": "finale_1",
+      "scene": "finale",
+      "speaker": "me",
+      "text": "Honestly? I am not even mad—he is way cooler than the last guy.",
+      "sfx": "pop",
+      "pitchBoost": 1.02
+    },
+    {
+      "id": "finale_2",
+      "scene": "finale",
+      "speaker": "narrator",
+      "text": "Now aura farming is legal again, the ex-Mayor is behind bars, and Mayor Seal rules the coolest town on Earth!",
+      "sfx": "finale_swell"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Citizen_Man_R6",
+  "robloxAssetId": "87395712026439",
+  "rigType": "R6",
+  "rbxm": "Citizen_Man_R6.rbxm",
+  "glb": "Citizen_Man_R6.glb",
+  "preview": "preview.png",
+  "partsCount": 8,
+  "meshesResolved": 1,
+  "meshesFallback": 0,
+  "textures": [
+    "textures/shirt_17272096.png",
+    "textures/pants_17272245.png",
+    "textures/Handle_147196204.png"
+  ],
+  "shirts": [
+    "http://www.roblox.com/asset/?id=17272096"
+  ],
+  "pants": [
+    "http://www.roblox.com/asset/?id=17272245"
+  ]
+}

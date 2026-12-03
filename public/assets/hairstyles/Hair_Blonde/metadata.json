@@ -1,0 +1,12 @@
+{
+  "name": "Hair_Blonde",
+  "robloxAssetId": "101724740034435",
+  "rbxm": "Hair_Blonde.rbxm",
+  "glb": "Hair_Blonde.glb",
+  "preview": "preview.png",
+  "meshesResolved": 1,
+  "meshesFallback": 0,
+  "textures": [
+    "textures/Handle_15292795710.png"
+  ]
+}

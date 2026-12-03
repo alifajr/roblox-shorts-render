@@ -1,0 +1,18 @@
+{
+  "name": "Kintozi_Hat_Pack",
+  "robloxAssetId": "99066243376934",
+  "rbxm": "Kintozi_Hat_Pack.rbxm",
+  "glb": "Kintozi_Hat_Pack.glb",
+  "preview": "preview.png",
+  "partsCount": 8,
+  "meshesResolved": 8,
+  "meshesFallback": 0,
+  "textures": [
+    "textures/Fedora_Of_A_Peacock_s_Tail_12292878.png",
+    "textures/Swirly_Rainbow_13710723.png",
+    "textures/Frostarian_Hipster_13710723.png",
+    "textures/Rad_Reaper_13710723.png",
+    "textures/Dominus_Of_The_Galaxy_83944043.png",
+    "textures/Aqua_Sir_24165422.png"
+  ]
+}

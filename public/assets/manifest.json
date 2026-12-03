@@ -1,0 +1,729 @@
+{
+  "source": "Roblox Studio MCP (Creator Store / Toolbox)",
+  "characters": {
+    "r6": [
+      {
+        "name": "Mayor_Suit_NPC",
+        "robloxAssetId": "126209299101219",
+        "path": "characters/r6/Mayor_Suit_NPC",
+        "rbxm": "characters/r6/Mayor_Suit_NPC/Mayor_Suit_NPC.rbxm",
+        "glb": "characters/r6/Mayor_Suit_NPC/Mayor_Suit_NPC.glb",
+        "glbBytes": 66656,
+        "texturesCount": 1
+      },
+      {
+        "name": "Basic_Noob_R6",
+        "robloxAssetId": "100990650154240",
+        "path": "characters/r6/Basic_Noob_R6",
+        "rbxm": "characters/r6/Basic_Noob_R6/Basic_Noob_R6.rbxm",
+        "glb": "characters/r6/Basic_Noob_R6/Basic_Noob_R6.glb",
+        "glbBytes": 20348,
+        "texturesCount": 0
+      },
+      {
+        "name": "Basic_Dummy_R6",
+        "robloxAssetId": "9315536903",
+        "path": "characters/r6/Basic_Dummy_R6",
+        "rbxm": "characters/r6/Basic_Dummy_R6/Basic_Dummy_R6.rbxm",
+        "glb": "characters/r6/Basic_Dummy_R6/Basic_Dummy_R6.glb",
+        "glbBytes": 20052,
+        "texturesCount": 0
+      },
+      {
+        "name": "Basic_Female_Dummy_R6",
+        "robloxAssetId": "81486453064599",
+        "path": "characters/r6/Basic_Female_Dummy_R6",
+        "rbxm": "characters/r6/Basic_Female_Dummy_R6/Basic_Female_Dummy_R6.rbxm",
+        "glb": "characters/r6/Basic_Female_Dummy_R6/Basic_Female_Dummy_R6.glb",
+        "glbBytes": 20112,
+        "texturesCount": 0
+      },
+      {
+        "name": "Citizen_Bacon_Man_R6",
+        "robloxAssetId": "95397955501899",
+        "path": "characters/r6/Citizen_Bacon_Man_R6",
+        "rbxm": "characters/r6/Citizen_Bacon_Man_R6/Citizen_Bacon_Man_R6.rbxm",
+        "glb": "characters/r6/Citizen_Bacon_Man_R6/Citizen_Bacon_Man_R6.glb",
+        "glbBytes": 273484,
+        "texturesCount": 4
+      },
+      {
+        "name": "Police_Officer_R6",
+        "robloxAssetId": "133178236320262",
+        "path": "characters/r6/Police_Officer_R6",
+        "rbxm": "characters/r6/Police_Officer_R6/Police_Officer_R6.rbxm",
+        "glb": "characters/r6/Police_Officer_R6/Police_Officer_R6.glb",
+        "glbBytes": 438944,
+        "texturesCount": 4
+      },
+      {
+        "name": "Mayor_Noob_Suit",
+        "robloxAssetId": "10710879617",
+        "path": "characters/r6/Mayor_Noob_Suit",
+        "rbxm": "characters/r6/Mayor_Noob_Suit/Mayor_Noob_Suit.rbxm",
+        "glb": "characters/r6/Mayor_Noob_Suit/Mayor_Noob_Suit.glb",
+        "glbBytes": 52508,
+        "texturesCount": 3
+      },
+      {
+        "name": "Citizen_Man_R6",
+        "robloxAssetId": "87395712026439",
+        "path": "characters/r6/Citizen_Man_R6",
+        "rbxm": "characters/r6/Citizen_Man_R6/Citizen_Man_R6.rbxm",
+        "glb": "characters/r6/Citizen_Man_R6/Citizen_Man_R6.glb",
+        "glbBytes": 77808,
+        "texturesCount": 3
+      },
+      {
+        "name": "Citizen_Builder_R6",
+        "robloxAssetId": "110995884088661",
+        "path": "characters/r6/Citizen_Builder_R6",
+        "rbxm": "characters/r6/Citizen_Builder_R6/Citizen_Builder_R6.rbxm",
+        "glb": "characters/r6/Citizen_Builder_R6/Citizen_Builder_R6.glb",
+        "glbBytes": 60080,
+        "texturesCount": 4
+      }
+    ],
+    "r15": [
+      {
+        "name": "Police_Officer_R15",
+        "robloxAssetId": "97059214969277",
+        "path": "characters/r15/Police_Officer_R15",
+        "rbxm": "characters/r15/Police_Officer_R15/Police_Officer_R15.rbxm",
+        "glb": "characters/r15/Police_Officer_R15/Police_Officer_R15.glb",
+        "glbBytes": 385744,
+        "texturesCount": 5
+      },
+      {
+        "name": "Citizen_Woman_R15",
+        "robloxAssetId": "96290703864492",
+        "path": "characters/r15/Citizen_Woman_R15",
+        "rbxm": "characters/r15/Citizen_Woman_R15/Citizen_Woman_R15.rbxm",
+        "glb": "characters/r15/Citizen_Woman_R15/Citizen_Woman_R15.glb",
+        "glbBytes": 813684,
+        "texturesCount": 3
+      },
+      {
+        "name": "Citizen_Teacher_R15",
+        "robloxAssetId": "126444135467727",
+        "path": "characters/r15/Citizen_Teacher_R15",
+        "rbxm": "characters/r15/Citizen_Teacher_R15/Citizen_Teacher_R15.rbxm",
+        "glb": "characters/r15/Citizen_Teacher_R15/Citizen_Teacher_R15.glb",
+        "glbBytes": 493844,
+        "texturesCount": 5
+      },
+      {
+        "name": "Citizen_Civilian_R15",
+        "robloxAssetId": "132541786252262",
+        "path": "characters/r15/Citizen_Civilian_R15",
+        "rbxm": "characters/r15/Citizen_Civilian_R15/Citizen_Civilian_R15.rbxm",
+        "glb": "characters/r15/Citizen_Civilian_R15/Citizen_Civilian_R15.glb",
+        "glbBytes": 105728,
+        "texturesCount": 0
+      }
+    ]
+  },
+  "hairstyles": [
+    {
+      "name": "Hair_Black_Messy_Anime",
+      "robloxAssetId": "116819530261392",
+      "path": "hairstyles/Hair_Black_Messy_Anime",
+      "rbxm": "hairstyles/Hair_Black_Messy_Anime/Hair_Black_Messy_Anime.rbxm",
+      "glb": "hairstyles/Hair_Black_Messy_Anime/Hair_Black_Messy_Anime.glb",
+      "glbBytes": 197044
+    },
+    {
+      "name": "Hair_Brown_Floof",
+      "robloxAssetId": "83807939359190",
+      "path": "hairstyles/Hair_Brown_Floof",
+      "rbxm": "hairstyles/Hair_Brown_Floof/Hair_Brown_Floof.rbxm",
+      "glb": "hairstyles/Hair_Brown_Floof/Hair_Brown_Floof.glb",
+      "glbBytes": 74224
+    },
+    {
+      "name": "Hair_Cute_Girl",
+      "robloxAssetId": "98745530899735",
+      "path": "hairstyles/Hair_Cute_Girl",
+      "rbxm": "hairstyles/Hair_Cute_Girl/Hair_Cute_Girl.rbxm",
+      "glb": "hairstyles/Hair_Cute_Girl/Hair_Cute_Girl.glb",
+      "glbBytes": 562140
+    },
+    {
+      "name": "Hair_Brown_Girl",
+      "robloxAssetId": "121228388200544",
+      "path": "hairstyles/Hair_Brown_Girl",
+      "rbxm": "hairstyles/Hair_Brown_Girl/Hair_Brown_Girl.rbxm",
+      "glb": "hairstyles/Hair_Brown_Girl/Hair_Brown_Girl.glb",
+      "glbBytes": 76696
+    },
+    {
+      "name": "Hair_Blonde",
+      "robloxAssetId": "101724740034435",
+      "path": "hairstyles/Hair_Blonde",
+      "rbxm": "hairstyles/Hair_Blonde/Hair_Blonde.rbxm",
+      "glb": "hairstyles/Hair_Blonde/Hair_Blonde.glb",
+      "glbBytes": 390496
+    },
+    {
+      "name": "Hair_Bacon_Brown",
+      "robloxAssetId": "75889334114472",
+      "path": "hairstyles/Hair_Bacon_Brown",
+      "rbxm": "hairstyles/Hair_Bacon_Brown/Hair_Bacon_Brown.rbxm",
+      "glb": "hairstyles/Hair_Bacon_Brown/Hair_Bacon_Brown.glb",
+      "glbBytes": 300860
+    },
+    {
+      "name": "Hair_Black_Girl",
+      "robloxAssetId": "76580001878935",
+      "path": "hairstyles/Hair_Black_Girl",
+      "rbxm": "hairstyles/Hair_Black_Girl/Hair_Black_Girl.rbxm",
+      "glb": "hairstyles/Hair_Black_Girl/Hair_Black_Girl.glb",
+      "glbBytes": 53908
+    },
+    {
+      "name": "Hair_Blonde_Bob",
+      "robloxAssetId": "136833480167651",
+      "path": "hairstyles/Hair_Blonde_Bob",
+      "rbxm": "hairstyles/Hair_Blonde_Bob/Hair_Blonde_Bob.rbxm",
+      "glb": "hairstyles/Hair_Blonde_Bob/Hair_Blonde_Bob.glb",
+      "glbBytes": 197372
+    }
+  ],
+  "faces": {
+    "packs": [
+      {
+        "name": "Facepack_Expressions",
+        "robloxAssetId": "10303154166",
+        "rbxm": "faces/packs/Facepack_Expressions.rbxm",
+        "totalDecalsInPack": 18,
+        "exportedPngs": 18,
+        "emotionsDir": "faces/emotions/expressions"
+      },
+      {
+        "name": "Deyis_Face_Pack",
+        "robloxAssetId": "93338739099474",
+        "rbxm": "faces/packs/Deyis_Face_Pack.rbxm",
+        "totalDecalsInPack": 395,
+        "exportedPngs": 74,
+        "emotionsDir": "faces/emotions/deyis_pack"
+      },
+      {
+        "name": "Animation_Faces_Pack",
+        "robloxAssetId": "4651277937",
+        "rbxm": "faces/packs/Animation_Faces_Pack.rbxm",
+        "totalDecalsInPack": 42,
+        "exportedPngs": 24,
+        "emotionsDir": "faces/emotions/animation_faces"
+      },
+      {
+        "name": "Painters_Face_Pack_V1",
+        "robloxAssetId": "139803377033394",
+        "rbxm": "faces/packs/Painters_Face_Pack_V1.rbxm",
+        "totalDecalsInPack": 12,
+        "exportedPngs": 12,
+        "emotionsDir": "faces/emotions/painters_pack"
+      }
+    ],
+    "emotionsCount": 128,
+    "emotionsDirs": {
+      "expressions": 18,
+      "deyis_pack": 74,
+      "animation_faces": 24,
+      "painters_pack": 12
+    }
+  },
+  "accessories": [
+    {
+      "name": "Kintozi_Hat_Pack",
+      "robloxAssetId": "99066243376934",
+      "path": "accessories/Kintozi_Hat_Pack",
+      "rbxm": "accessories/Kintozi_Hat_Pack/Kintozi_Hat_Pack.rbxm",
+      "glb": "accessories/Kintozi_Hat_Pack/Kintozi_Hat_Pack.glb",
+      "glbBytes": 854756
+    },
+    {
+      "name": "Hat_Pack_Bundle",
+      "robloxAssetId": "125113579084508",
+      "path": "accessories/Hat_Pack_Bundle",
+      "rbxm": "accessories/Hat_Pack_Bundle/Hat_Pack_Bundle.rbxm",
+      "glb": "accessories/Hat_Pack_Bundle/Hat_Pack_Bundle.glb",
+      "glbBytes": 2450264
+    }
+  ],
+  "outfits": [
+    {
+      "name": "Outfit_Mayor_Tuxedo",
+      "role": "mayor / formal",
+      "path": "outfits/Outfit_Mayor_Tuxedo",
+      "rbxm": "outfits/Outfit_Mayor_Tuxedo/Outfit_Mayor_Tuxedo.rbxm",
+      "glb": "outfits/Outfit_Mayor_Tuxedo/Outfit_Mayor_Tuxedo.glb",
+      "glbBytes": 118008,
+      "shirtAssetId": "12786196",
+      "pantsAssetId": "129459076"
+    },
+    {
+      "name": "Outfit_Businessman_Suit",
+      "role": "businessman / suit",
+      "path": "outfits/Outfit_Businessman_Suit",
+      "rbxm": "outfits/Outfit_Businessman_Suit/Outfit_Businessman_Suit.rbxm",
+      "glb": "outfits/Outfit_Businessman_Suit/Outfit_Businessman_Suit.glb",
+      "glbBytes": 184512,
+      "shirtAssetId": "17272096",
+      "pantsAssetId": "17272245"
+    },
+    {
+      "name": "Outfit_Dark_Suit_Jacket",
+      "role": "formal / jacket",
+      "path": "outfits/Outfit_Dark_Suit_Jacket",
+      "rbxm": "outfits/Outfit_Dark_Suit_Jacket/Outfit_Dark_Suit_Jacket.rbxm",
+      "glb": "outfits/Outfit_Dark_Suit_Jacket/Outfit_Dark_Suit_Jacket.glb",
+      "glbBytes": 289952,
+      "shirtAssetId": "3116955807",
+      "pantsAssetId": "174075974"
+    },
+    {
+      "name": "Outfit_Office_RedTie",
+      "role": "office / clerk",
+      "path": "outfits/Outfit_Office_RedTie",
+      "rbxm": "outfits/Outfit_Office_RedTie/Outfit_Office_RedTie.rbxm",
+      "glb": "outfits/Outfit_Office_RedTie/Outfit_Office_RedTie.glb",
+      "glbBytes": 580368,
+      "shirtAssetId": "493231950",
+      "pantsAssetId": "493231843"
+    },
+    {
+      "name": "Outfit_Police_Blue",
+      "role": "police / officer",
+      "path": "outfits/Outfit_Police_Blue",
+      "rbxm": "outfits/Outfit_Police_Blue/Outfit_Police_Blue.rbxm",
+      "glb": "outfits/Outfit_Police_Blue/Outfit_Police_Blue.glb",
+      "glbBytes": 195248,
+      "shirtAssetId": "821079465",
+      "pantsAssetId": "978773310"
+    },
+    {
+      "name": "Outfit_Police_Dark",
+      "role": "police / patrol",
+      "path": "outfits/Outfit_Police_Dark",
+      "rbxm": "outfits/Outfit_Police_Dark/Outfit_Police_Dark.rbxm",
+      "glb": "outfits/Outfit_Police_Dark/Outfit_Police_Dark.glb",
+      "glbBytes": 228588,
+      "shirtAssetId": "6110945899",
+      "pantsAssetId": "4861335492"
+    },
+    {
+      "name": "Outfit_Security_Guard",
+      "role": "security / guard",
+      "path": "outfits/Outfit_Security_Guard",
+      "rbxm": "outfits/Outfit_Security_Guard/Outfit_Security_Guard.rbxm",
+      "glb": "outfits/Outfit_Security_Guard/Outfit_Security_Guard.glb",
+      "glbBytes": 195624,
+      "shirtAssetId": "733784929",
+      "pantsAssetId": "1152910545"
+    },
+    {
+      "name": "Outfit_Doctor_LabCoat",
+      "role": "doctor / scientist",
+      "path": "outfits/Outfit_Doctor_LabCoat",
+      "rbxm": "outfits/Outfit_Doctor_LabCoat/Outfit_Doctor_LabCoat.rbxm",
+      "glb": "outfits/Outfit_Doctor_LabCoat/Outfit_Doctor_LabCoat.glb",
+      "glbBytes": 252708,
+      "shirtAssetId": "24340888",
+      "pantsAssetId": "19839083"
+    },
+    {
+      "name": "Outfit_Hospital_Patient",
+      "role": "hospital / patient",
+      "path": "outfits/Outfit_Hospital_Patient",
+      "rbxm": "outfits/Outfit_Hospital_Patient/Outfit_Hospital_Patient.rbxm",
+      "glb": "outfits/Outfit_Hospital_Patient/Outfit_Hospital_Patient.glb",
+      "glbBytes": 658984,
+      "shirtAssetId": "290944480",
+      "pantsAssetId": "238854565"
+    },
+    {
+      "name": "Outfit_Teacher_Suspenders",
+      "role": "teacher / vintage",
+      "path": "outfits/Outfit_Teacher_Suspenders",
+      "rbxm": "outfits/Outfit_Teacher_Suspenders/Outfit_Teacher_Suspenders.rbxm",
+      "glb": "outfits/Outfit_Teacher_Suspenders/Outfit_Teacher_Suspenders.glb",
+      "glbBytes": 644584,
+      "shirtAssetId": "4685475763",
+      "pantsAssetId": "5775263187"
+    },
+    {
+      "name": "Outfit_School_Blazer_Girl",
+      "role": "student / school",
+      "path": "outfits/Outfit_School_Blazer_Girl",
+      "rbxm": "outfits/Outfit_School_Blazer_Girl/Outfit_School_Blazer_Girl.rbxm",
+      "glb": "outfits/Outfit_School_Blazer_Girl/Outfit_School_Blazer_Girl.glb",
+      "glbBytes": 833640,
+      "shirtAssetId": "384352883",
+      "pantsAssetId": "383363313"
+    },
+    {
+      "name": "Outfit_School_Cardigan",
+      "role": "student / cardigan",
+      "path": "outfits/Outfit_School_Cardigan",
+      "rbxm": "outfits/Outfit_School_Cardigan/Outfit_School_Cardigan.rbxm",
+      "glb": "outfits/Outfit_School_Cardigan/Outfit_School_Cardigan.glb",
+      "glbBytes": 524252,
+      "shirtAssetId": "4431023320",
+      "pantsAssetId": "4414150156"
+    },
+    {
+      "name": "Outfit_Street_Hoodie_Green",
+      "role": "casual / streetwear",
+      "path": "outfits/Outfit_Street_Hoodie_Green",
+      "rbxm": "outfits/Outfit_Street_Hoodie_Green/Outfit_Street_Hoodie_Green.rbxm",
+      "glb": "outfits/Outfit_Street_Hoodie_Green/Outfit_Street_Hoodie_Green.glb",
+      "glbBytes": 905980,
+      "shirtAssetId": "4440222766",
+      "pantsAssetId": "2183649655"
+    },
+    {
+      "name": "Outfit_Casual_GreyHoodie",
+      "role": "casual / hoodie",
+      "path": "outfits/Outfit_Casual_GreyHoodie",
+      "rbxm": "outfits/Outfit_Casual_GreyHoodie/Outfit_Casual_GreyHoodie.rbxm",
+      "glb": "outfits/Outfit_Casual_GreyHoodie/Outfit_Casual_GreyHoodie.glb",
+      "glbBytes": 308620,
+      "shirtAssetId": "13343842",
+      "pantsAssetId": "129458425"
+    },
+    {
+      "name": "Outfit_Casual_Bacon_Jacket",
+      "role": "casual / jacket",
+      "path": "outfits/Outfit_Casual_Bacon_Jacket",
+      "rbxm": "outfits/Outfit_Casual_Bacon_Jacket/Outfit_Casual_Bacon_Jacket.rbxm",
+      "glb": "outfits/Outfit_Casual_Bacon_Jacket/Outfit_Casual_Bacon_Jacket.glb",
+      "glbBytes": 269480,
+      "shirtAssetId": "144076357",
+      "pantsAssetId": "144076759"
+    },
+    {
+      "name": "Outfit_Waiter_Vest",
+      "role": "waiter / butler",
+      "path": "outfits/Outfit_Waiter_Vest",
+      "rbxm": "outfits/Outfit_Waiter_Vest/Outfit_Waiter_Vest.rbxm",
+      "glb": "outfits/Outfit_Waiter_Vest/Outfit_Waiter_Vest.glb",
+      "glbBytes": 160140,
+      "shirtAssetId": "531933987",
+      "pantsAssetId": "1028041281"
+    },
+    {
+      "name": "Outfit_Chef_Checkered",
+      "role": "chef / baker",
+      "path": "outfits/Outfit_Chef_Checkered",
+      "rbxm": "outfits/Outfit_Chef_Checkered/Outfit_Chef_Checkered.rbxm",
+      "glb": "outfits/Outfit_Chef_Checkered/Outfit_Chef_Checkered.glb",
+      "glbBytes": 706264,
+      "shirtAssetId": "4452172839",
+      "pantsAssetId": "4447057962"
+    },
+    {
+      "name": "Outfit_Worker_HiVis",
+      "role": "worker / safety",
+      "path": "outfits/Outfit_Worker_HiVis",
+      "rbxm": "outfits/Outfit_Worker_HiVis/Outfit_Worker_HiVis.rbxm",
+      "glb": "outfits/Outfit_Worker_HiVis/Outfit_Worker_HiVis.glb",
+      "glbBytes": 359300,
+      "shirtAssetId": "1128325643",
+      "pantsAssetId": "675916792"
+    },
+    {
+      "name": "Outfit_Mechanic_Coveralls",
+      "role": "mechanic / utility",
+      "path": "outfits/Outfit_Mechanic_Coveralls",
+      "rbxm": "outfits/Outfit_Mechanic_Coveralls/Outfit_Mechanic_Coveralls.rbxm",
+      "glb": "outfits/Outfit_Mechanic_Coveralls/Outfit_Mechanic_Coveralls.glb",
+      "glbBytes": 369868,
+      "shirtAssetId": "5101380195",
+      "pantsAssetId": "5101369992"
+    },
+    {
+      "name": "Outfit_Pilot_Captain",
+      "role": "pilot / captain",
+      "path": "outfits/Outfit_Pilot_Captain",
+      "rbxm": "outfits/Outfit_Pilot_Captain/Outfit_Pilot_Captain.rbxm",
+      "glb": "outfits/Outfit_Pilot_Captain/Outfit_Pilot_Captain.glb",
+      "glbBytes": 729400,
+      "shirtAssetId": "1236663918",
+      "pantsAssetId": "978578873"
+    }
+  ],
+  "normalizedHairstyles": [
+    {
+      "name": "Hair_Black_Messy_Anime",
+      "glb": "assets/hairstyles/Hair_Black_Messy_Anime/Hair_Black_Messy_Anime.glb",
+      "hasAttachment": true,
+      "bboxMin": [
+        -0.992,
+        -0.989,
+        -1.067
+      ],
+      "bboxMax": [
+        1.049,
+        0.497,
+        0.769
+      ]
+    },
+    {
+      "name": "Hair_Brown_Floof",
+      "glb": "assets/hairstyles/Hair_Brown_Floof/Hair_Brown_Floof.glb",
+      "hasAttachment": true,
+      "bboxMin": [
+        -0.815,
+        -1.073,
+        -0.707
+      ],
+      "bboxMax": [
+        0.631,
+        0.283,
+        0.765
+      ]
+    },
+    {
+      "name": "Hair_Cute_Girl",
+      "glb": "assets/hairstyles/Hair_Cute_Girl/Hair_Cute_Girl.glb",
+      "hasAttachment": true,
+      "bboxMin": [
+        -1.076,
+        -2.77,
+        -0.836
+      ],
+      "bboxMax": [
+        1.068,
+        0.337,
+        0.688
+      ]
+    },
+    {
+      "name": "Hair_Blonde",
+      "glb": "assets/hairstyles/Hair_Blonde/Hair_Blonde.glb",
+      "hasAttachment": true,
+      "bboxMin": [
+        -0.942,
+        -2.387,
+        -0.697
+      ],
+      "bboxMax": [
+        0.942,
+        0.464,
+        0.693
+      ]
+    },
+    {
+      "name": "Hair_Bacon_Brown",
+      "glb": "assets/hairstyles/Hair_Bacon_Brown/Hair_Bacon_Brown.glb",
+      "hasAttachment": false,
+      "bboxMin": [
+        -0.969,
+        -2.195,
+        -0.725
+      ],
+      "bboxMax": [
+        0.969,
+        0.35,
+        0.725
+      ]
+    },
+    {
+      "name": "Hair_Blonde_Bob",
+      "glb": "assets/hairstyles/Hair_Blonde_Bob/Hair_Blonde_Bob.glb",
+      "hasAttachment": true,
+      "bboxMin": [
+        -0.812,
+        -1.43,
+        -0.956
+      ],
+      "bboxMax": [
+        0.782,
+        0.292,
+        0.661
+      ]
+    }
+  ],
+  "individualHats": [
+    {
+      "name": "Smooth_Block_Model_01",
+      "pack": "Hat_Pack_Bundle",
+      "glb": "assets/accessories/hats/Smooth_Block_Model_01.glb",
+      "hasAttachment": false
+    },
+    {
+      "name": "Hat_1396351_02",
+      "pack": "Hat_Pack_Bundle",
+      "glb": "assets/accessories/hats/Hat_1396351_02.glb",
+      "hasAttachment": false
+    },
+    {
+      "name": "Hat_1090700_03",
+      "pack": "Hat_Pack_Bundle",
+      "glb": "assets/accessories/hats/Hat_1090700_03.glb",
+      "hasAttachment": false
+    },
+    {
+      "name": "Hat_1029012_04",
+      "pack": "Hat_Pack_Bundle",
+      "glb": "assets/accessories/hats/Hat_1029012_04.glb",
+      "hasAttachment": false
+    },
+    {
+      "name": "Hat_1082802_05",
+      "pack": "Hat_Pack_Bundle",
+      "glb": "assets/accessories/hats/Hat_1082802_05.glb",
+      "hasAttachment": false
+    },
+    {
+      "name": "Hat_1037158_06",
+      "pack": "Hat_Pack_Bundle",
+      "glb": "assets/accessories/hats/Hat_1037158_06.glb",
+      "hasAttachment": false
+    },
+    {
+      "name": "Smooth_Block_Model_07",
+      "pack": "Hat_Pack_Bundle",
+      "glb": "assets/accessories/hats/Smooth_Block_Model_07.glb",
+      "hasAttachment": false
+    },
+    {
+      "name": "Sombrero_08",
+      "pack": "Hat_Pack_Bundle",
+      "glb": "assets/accessories/hats/Sombrero_08.glb",
+      "hasAttachment": false
+    },
+    {
+      "name": "Smooth_Block_Model_09",
+      "pack": "Hat_Pack_Bundle",
+      "glb": "assets/accessories/hats/Smooth_Block_Model_09.glb",
+      "hasAttachment": false
+    },
+    {
+      "name": "Hat_1033714_10",
+      "pack": "Hat_Pack_Bundle",
+      "glb": "assets/accessories/hats/Hat_1033714_10.glb",
+      "hasAttachment": false
+    },
+    {
+      "name": "PirateHat_11",
+      "pack": "Hat_Pack_Bundle",
+      "glb": "assets/accessories/hats/PirateHat_11.glb",
+      "hasAttachment": false
+    },
+    {
+      "name": "Hat_1028604_12",
+      "pack": "Hat_Pack_Bundle",
+      "glb": "assets/accessories/hats/Hat_1028604_12.glb",
+      "hasAttachment": false
+    },
+    {
+      "name": "Cake_13",
+      "pack": "Hat_Pack_Bundle",
+      "glb": "assets/accessories/hats/Cake_13.glb",
+      "hasAttachment": false
+    },
+    {
+      "name": "Police_Hat_14",
+      "pack": "Hat_Pack_Bundle",
+      "glb": "assets/accessories/hats/Police_Hat_14.glb",
+      "hasAttachment": false
+    },
+    {
+      "name": "Hat_1080981_15",
+      "pack": "Hat_Pack_Bundle",
+      "glb": "assets/accessories/hats/Hat_1080981_15.glb",
+      "hasAttachment": false
+    },
+    {
+      "name": "Smooth_Block_Model_16",
+      "pack": "Hat_Pack_Bundle",
+      "glb": "assets/accessories/hats/Smooth_Block_Model_16.glb",
+      "hasAttachment": false
+    },
+    {
+      "name": "Hat_1043443_17",
+      "pack": "Hat_Pack_Bundle",
+      "glb": "assets/accessories/hats/Hat_1043443_17.glb",
+      "hasAttachment": false
+    },
+    {
+      "name": "Hat_1278979_18",
+      "pack": "Hat_Pack_Bundle",
+      "glb": "assets/accessories/hats/Hat_1278979_18.glb",
+      "hasAttachment": false
+    },
+    {
+      "name": "Hat_1376963_19",
+      "pack": "Hat_Pack_Bundle",
+      "glb": "assets/accessories/hats/Hat_1376963_19.glb",
+      "hasAttachment": false
+    },
+    {
+      "name": "ShadowMaskGiver_20",
+      "pack": "Hat_Pack_Bundle",
+      "glb": "assets/accessories/hats/ShadowMaskGiver_20.glb",
+      "hasAttachment": false
+    },
+    {
+      "name": "Hat_1376459_21",
+      "pack": "Hat_Pack_Bundle",
+      "glb": "assets/accessories/hats/Hat_1376459_21.glb",
+      "hasAttachment": false
+    },
+    {
+      "name": "Plant_22",
+      "pack": "Hat_Pack_Bundle",
+      "glb": "assets/accessories/hats/Plant_22.glb",
+      "hasAttachment": false
+    },
+    {
+      "name": "Hat_1090406_23",
+      "pack": "Hat_Pack_Bundle",
+      "glb": "assets/accessories/hats/Hat_1090406_23.glb",
+      "hasAttachment": false
+    },
+    {
+      "name": "Hat_1223118_24",
+      "pack": "Hat_Pack_Bundle",
+      "glb": "assets/accessories/hats/Hat_1223118_24.glb",
+      "hasAttachment": false
+    },
+    {
+      "name": "Hat_1031481_25",
+      "pack": "Hat_Pack_Bundle",
+      "glb": "assets/accessories/hats/Hat_1031481_25.glb",
+      "hasAttachment": false
+    },
+    {
+      "name": "Fedora_Of_The_Future_26",
+      "pack": "Kintozi_Hat_Pack",
+      "glb": "assets/accessories/hats/Fedora_Of_The_Future_26.glb",
+      "hasAttachment": false
+    },
+    {
+      "name": "Fedora_Of_A_Peacock_s_Tail_27",
+      "pack": "Kintozi_Hat_Pack",
+      "glb": "assets/accessories/hats/Fedora_Of_A_Peacock_s_Tail_27.glb",
+      "hasAttachment": false
+    },
+    {
+      "name": "Swirly_Rainbow_28",
+      "pack": "Kintozi_Hat_Pack",
+      "glb": "assets/accessories/hats/Swirly_Rainbow_28.glb",
+      "hasAttachment": false
+    },
+    {
+      "name": "Dominus_Of_The_Galaxy_29",
+      "pack": "Kintozi_Hat_Pack",
+      "glb": "assets/accessories/hats/Dominus_Of_The_Galaxy_29.glb",
+      "hasAttachment": false
+    },
+    {
+      "name": "The_All_See_rs_Glasses_30",
+      "pack": "Kintozi_Hat_Pack",
+      "glb": "assets/accessories/hats/The_All_See_rs_Glasses_30.glb",
+      "hasAttachment": false
+    }
+  ]
+}

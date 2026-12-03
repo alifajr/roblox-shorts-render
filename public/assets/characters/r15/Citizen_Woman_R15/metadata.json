@@ -1,0 +1,18 @@
+{
+  "name": "Citizen_Woman_R15",
+  "robloxAssetId": "96290703864492",
+  "rigType": "R15",
+  "rbxm": "Citizen_Woman_R15.rbxm",
+  "glb": "Citizen_Woman_R15.glb",
+  "preview": "preview.png",
+  "partsCount": 21,
+  "meshesResolved": 20,
+  "meshesFallback": 0,
+  "textures": [
+    "textures/face_66329905.png",
+    "textures/Handle_3814429613.png",
+    "textures/Handle_7004150894.png"
+  ],
+  "shirts": [],
+  "pants": []
+}

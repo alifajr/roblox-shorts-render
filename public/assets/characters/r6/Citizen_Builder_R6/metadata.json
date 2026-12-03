@@ -1,0 +1,23 @@
+{
+  "name": "Citizen_Builder_R6",
+  "robloxAssetId": "110995884088661",
+  "rigType": "R6",
+  "rbxm": "Citizen_Builder_R6.rbxm",
+  "glb": "Citizen_Builder_R6.glb",
+  "preview": "preview.png",
+  "partsCount": 8,
+  "meshesResolved": 1,
+  "meshesFallback": 0,
+  "textures": [
+    "textures/shirt_13343842.png",
+    "textures/pants_129458425.png",
+    "textures/face_10747810.png",
+    "textures/Handle_11844713.png"
+  ],
+  "shirts": [
+    "http://www.roblox.com/asset/?id=13343842"
+  ],
+  "pants": [
+    "http://www.roblox.com/asset/?id=129458425"
+  ]
+}

@@ -1,0 +1,433 @@
+{
+  "version": "1.0",
+  "videoSpec": {
+    "width": 1080,
+    "height": 1920,
+    "aspect": "9:16",
+    "fps": 30,
+    "targetDurationSec": [
+      45,
+      60
+    ]
+  },
+  "voicePreset": {
+    "engine": "kokoro_onnx",
+    "voice": "am_adam",
+    "baseSpeed": 1.02,
+    "pitchSpeedFactor": 1.35,
+    "notes": "Alvin/helium slightly sped-up storyteller voice"
+  },
+  "skyboxes": {
+    "day": "assets/skyboxes/skybox-day.png",
+    "night": "assets/skyboxes/skybox-night.png",
+    "sunset": "assets/skyboxes/skybox-sunset.png"
+  },
+  "surfaceMaterials": [
+    "grass",
+    "asphalt",
+    "concrete",
+    "brick",
+    "stucco",
+    "wood",
+    "roof",
+    "foliage",
+    "bark",
+    "metal",
+    "studs"
+  ],
+  "poses": [
+    "idle",
+    "walk",
+    "run",
+    "talk",
+    "wave",
+    "shocked",
+    "point",
+    "sit"
+  ],
+  "outfits": [
+    {
+      "id": "Businessman_Suit",
+      "glb": "assets/outfits/Outfit_Businessman_Suit/Outfit_Businessman_Suit.glb",
+      "rbxm": "assets/outfits/Outfit_Businessman_Suit/Outfit_Businessman_Suit.rbxm"
+    },
+    {
+      "id": "Casual_Bacon_Jacket",
+      "glb": "assets/outfits/Outfit_Casual_Bacon_Jacket/Outfit_Casual_Bacon_Jacket.glb",
+      "rbxm": "assets/outfits/Outfit_Casual_Bacon_Jacket/Outfit_Casual_Bacon_Jacket.rbxm"
+    },
+    {
+      "id": "Casual_GreyHoodie",
+      "glb": "assets/outfits/Outfit_Casual_GreyHoodie/Outfit_Casual_GreyHoodie.glb",
+      "rbxm": "assets/outfits/Outfit_Casual_GreyHoodie/Outfit_Casual_GreyHoodie.rbxm"
+    },
+    {
+      "id": "Chef_Checkered",
+      "glb": "assets/outfits/Outfit_Chef_Checkered/Outfit_Chef_Checkered.glb",
+      "rbxm": "assets/outfits/Outfit_Chef_Checkered/Outfit_Chef_Checkered.rbxm"
+    },
+    {
+      "id": "Dark_Suit_Jacket",
+      "glb": "assets/outfits/Outfit_Dark_Suit_Jacket/Outfit_Dark_Suit_Jacket.glb",
+      "rbxm": "assets/outfits/Outfit_Dark_Suit_Jacket/Outfit_Dark_Suit_Jacket.rbxm"
+    },
+    {
+      "id": "Doctor_LabCoat",
+      "glb": "assets/outfits/Outfit_Doctor_LabCoat/Outfit_Doctor_LabCoat.glb",
+      "rbxm": "assets/outfits/Outfit_Doctor_LabCoat/Outfit_Doctor_LabCoat.rbxm"
+    },
+    {
+      "id": "Hospital_Patient",
+      "glb": "assets/outfits/Outfit_Hospital_Patient/Outfit_Hospital_Patient.glb",
+      "rbxm": "assets/outfits/Outfit_Hospital_Patient/Outfit_Hospital_Patient.rbxm"
+    },
+    {
+      "id": "Mayor_Tuxedo",
+      "glb": "assets/outfits/Outfit_Mayor_Tuxedo/Outfit_Mayor_Tuxedo.glb",
+      "rbxm": "assets/outfits/Outfit_Mayor_Tuxedo/Outfit_Mayor_Tuxedo.rbxm"
+    },
+    {
+      "id": "Mechanic_Coveralls",
+      "glb": "assets/outfits/Outfit_Mechanic_Coveralls/Outfit_Mechanic_Coveralls.glb",
+      "rbxm": "assets/outfits/Outfit_Mechanic_Coveralls/Outfit_Mechanic_Coveralls.rbxm"
+    },
+    {
+      "id": "Office_RedTie",
+      "glb": "assets/outfits/Outfit_Office_RedTie/Outfit_Office_RedTie.glb",
+      "rbxm": "assets/outfits/Outfit_Office_RedTie/Outfit_Office_RedTie.rbxm"
+    },
+    {
+      "id": "Pilot_Captain",
+      "glb": "assets/outfits/Outfit_Pilot_Captain/Outfit_Pilot_Captain.glb",
+      "rbxm": "assets/outfits/Outfit_Pilot_Captain/Outfit_Pilot_Captain.rbxm"
+    },
+    {
+      "id": "Police_Blue",
+      "glb": "assets/outfits/Outfit_Police_Blue/Outfit_Police_Blue.glb",
+      "rbxm": "assets/outfits/Outfit_Police_Blue/Outfit_Police_Blue.rbxm"
+    },
+    {
+      "id": "Police_Dark",
+      "glb": "assets/outfits/Outfit_Police_Dark/Outfit_Police_Dark.glb",
+      "rbxm": "assets/outfits/Outfit_Police_Dark/Outfit_Police_Dark.rbxm"
+    },
+    {
+      "id": "School_Blazer_Girl",
+      "glb": "assets/outfits/Outfit_School_Blazer_Girl/Outfit_School_Blazer_Girl.glb",
+      "rbxm": "assets/outfits/Outfit_School_Blazer_Girl/Outfit_School_Blazer_Girl.rbxm"
+    },
+    {
+      "id": "School_Cardigan",
+      "glb": "assets/outfits/Outfit_School_Cardigan/Outfit_School_Cardigan.glb",
+      "rbxm": "assets/outfits/Outfit_School_Cardigan/Outfit_School_Cardigan.rbxm"
+    },
+    {
+      "id": "Security_Guard",
+      "glb": "assets/outfits/Outfit_Security_Guard/Outfit_Security_Guard.glb",
+      "rbxm": "assets/outfits/Outfit_Security_Guard/Outfit_Security_Guard.rbxm"
+    },
+    {
+      "id": "Street_Hoodie_Green",
+      "glb": "assets/outfits/Outfit_Street_Hoodie_Green/Outfit_Street_Hoodie_Green.glb",
+      "rbxm": "assets/outfits/Outfit_Street_Hoodie_Green/Outfit_Street_Hoodie_Green.rbxm"
+    },
+    {
+      "id": "Teacher_Suspenders",
+      "glb": "assets/outfits/Outfit_Teacher_Suspenders/Outfit_Teacher_Suspenders.glb",
+      "rbxm": "assets/outfits/Outfit_Teacher_Suspenders/Outfit_Teacher_Suspenders.rbxm"
+    },
+    {
+      "id": "Waiter_Vest",
+      "glb": "assets/outfits/Outfit_Waiter_Vest/Outfit_Waiter_Vest.glb",
+      "rbxm": "assets/outfits/Outfit_Waiter_Vest/Outfit_Waiter_Vest.rbxm"
+    },
+    {
+      "id": "Worker_HiVis",
+      "glb": "assets/outfits/Outfit_Worker_HiVis/Outfit_Worker_HiVis.glb",
+      "rbxm": "assets/outfits/Outfit_Worker_HiVis/Outfit_Worker_HiVis.rbxm"
+    }
+  ],
+  "hairstyles": [
+    {
+      "id": "Bacon_Brown",
+      "glb": "assets/hairstyles/Hair_Bacon_Brown/Hair_Bacon_Brown.glb"
+    },
+    {
+      "id": "Black_Messy_Anime",
+      "glb": "assets/hairstyles/Hair_Black_Messy_Anime/Hair_Black_Messy_Anime.glb"
+    },
+    {
+      "id": "Blonde",
+      "glb": "assets/hairstyles/Hair_Blonde/Hair_Blonde.glb"
+    },
+    {
+      "id": "Blonde_Bob",
+      "glb": "assets/hairstyles/Hair_Blonde_Bob/Hair_Blonde_Bob.glb"
+    },
+    {
+      "id": "Brown_Floof",
+      "glb": "assets/hairstyles/Hair_Brown_Floof/Hair_Brown_Floof.glb"
+    },
+    {
+      "id": "Cute_Girl",
+      "glb": "assets/hairstyles/Hair_Cute_Girl/Hair_Cute_Girl.glb"
+    }
+  ],
+  "hats": [
+    {
+      "id": "Cake_13",
+      "glb": "assets/accessories/hats/Cake_13.glb"
+    },
+    {
+      "id": "Dominus_Of_The_Galaxy_29",
+      "glb": "assets/accessories/hats/Dominus_Of_The_Galaxy_29.glb"
+    },
+    {
+      "id": "Fedora_Of_A_Peacock_s_Tail_27",
+      "glb": "assets/accessories/hats/Fedora_Of_A_Peacock_s_Tail_27.glb"
+    },
+    {
+      "id": "Fedora_Of_The_Future_26",
+      "glb": "assets/accessories/hats/Fedora_Of_The_Future_26.glb"
+    },
+    {
+      "id": "Hat_1028604_12",
+      "glb": "assets/accessories/hats/Hat_1028604_12.glb"
+    },
+    {
+      "id": "Hat_1029012_04",
+      "glb": "assets/accessories/hats/Hat_1029012_04.glb"
+    },
+    {
+      "id": "Hat_1031481_25",
+      "glb": "assets/accessories/hats/Hat_1031481_25.glb"
+    },
+    {
+      "id": "Hat_1033714_10",
+      "glb": "assets/accessories/hats/Hat_1033714_10.glb"
+    },
+    {
+      "id": "Hat_1037158_06",
+      "glb": "assets/accessories/hats/Hat_1037158_06.glb"
+    },
+    {
+      "id": "Hat_1043443_17",
+      "glb": "assets/accessories/hats/Hat_1043443_17.glb"
+    },
+    {
+      "id": "Hat_1080981_15",
+      "glb": "assets/accessories/hats/Hat_1080981_15.glb"
+    },
+    {
+      "id": "Hat_1082802_05",
+      "glb": "assets/accessories/hats/Hat_1082802_05.glb"
+    },
+    {
+      "id": "Hat_1090406_23",
+      "glb": "assets/accessories/hats/Hat_1090406_23.glb"
+    },
+    {
+      "id": "Hat_1090700_03",
+      "glb": "assets/accessories/hats/Hat_1090700_03.glb"
+    },
+    {
+      "id": "Hat_1223118_24",
+      "glb": "assets/accessories/hats/Hat_1223118_24.glb"
+    },
+    {
+      "id": "Hat_1278979_18",
+      "glb": "assets/accessories/hats/Hat_1278979_18.glb"
+    },
+    {
+      "id": "Hat_1376459_21",
+      "glb": "assets/accessories/hats/Hat_1376459_21.glb"
+    },
+    {
+      "id": "Hat_1376963_19",
+      "glb": "assets/accessories/hats/Hat_1376963_19.glb"
+    },
+    {
+      "id": "Hat_1396351_02",
+      "glb": "assets/accessories/hats/Hat_1396351_02.glb"
+    },
+    {
+      "id": "PirateHat_11",
+      "glb": "assets/accessories/hats/PirateHat_11.glb"
+    },
+    {
+      "id": "Plant_22",
+      "glb": "assets/accessories/hats/Plant_22.glb"
+    },
+    {
+      "id": "Police_Hat_14",
+      "glb": "assets/accessories/hats/Police_Hat_14.glb"
+    },
+    {
+      "id": "ShadowMaskGiver_20",
+      "glb": "assets/accessories/hats/ShadowMaskGiver_20.glb"
+    },
+    {
+      "id": "Smooth_Block_Model_01",
+      "glb": "assets/accessories/hats/Smooth_Block_Model_01.glb"
+    },
+    {
+      "id": "Smooth_Block_Model_07",
+      "glb": "assets/accessories/hats/Smooth_Block_Model_07.glb"
+    },
+    {
+      "id": "Smooth_Block_Model_09",
+      "glb": "assets/accessories/hats/Smooth_Block_Model_09.glb"
+    },
+    {
+      "id": "Smooth_Block_Model_16",
+      "glb": "assets/accessories/hats/Smooth_Block_Model_16.glb"
+    },
+    {
+      "id": "Sombrero_08",
+      "glb": "assets/accessories/hats/Sombrero_08.glb"
+    },
+    {
+      "id": "Swirly_Rainbow_28",
+      "glb": "assets/accessories/hats/Swirly_Rainbow_28.glb"
+    },
+    {
+      "id": "The_All_See_rs_Glasses_30",
+      "glb": "assets/accessories/hats/The_All_See_rs_Glasses_30.glb"
+    }
+  ],
+  "facesCount": 111,
+  "facesByPack": {
+    "animation_faces": [
+      "assets/faces/emotions/animation_faces/019_OOAAA_383877195.png",
+      "assets/faces/emotions/animation_faces/024_YESSHEHSSEH_432462307.png",
+      "assets/faces/emotions/animation_faces/027_hmph_-_-_405140818.png",
+      "assets/faces/emotions/animation_faces/030_nahan_383876205.png",
+      "assets/faces/emotions/animation_faces/031_Closed_smile_293147344.png",
+      "assets/faces/emotions/animation_faces/040_wtf_is_dis_lol_416300432.png",
+      "assets/faces/emotions/animation_faces/041_yeah_1560869162.png"
+    ],
+    "deyis_pack": [
+      "assets/faces/emotions/deyis_pack/002_Overlays_315056326.png",
+      "assets/faces/emotions/deyis_pack/003_Overlays_864024655.png",
+      "assets/faces/emotions/deyis_pack/004_Really_Bad_Complexion_Overlay_Acne_5086067678.png",
+      "assets/faces/emotions/deyis_pack/005_Overlays_864023215.png",
+      "assets/faces/emotions/deyis_pack/007_Freckles_HD_5921508103.png",
+      "assets/faces/emotions/deyis_pack/008_Wrinkles_HD_Fix_5921530149.png",
+      "assets/faces/emotions/deyis_pack/009_Blushing_1284523062.png",
+      "assets/faces/emotions/deyis_pack/010_Bad_Complexion_Overlay_5086060878.png",
+      "assets/faces/emotions/deyis_pack/015_Blood_Overlay_By_Mutt_Variant_2_6207665793.png",
+      "assets/faces/emotions/deyis_pack/016_Blood_Splatter_2_6208150796.png",
+      "assets/faces/emotions/deyis_pack/017_Blood_Splatter_1_6209011201.png",
+      "assets/faces/emotions/deyis_pack/018_Sleepy_Bags_6239428293.png",
+      "assets/faces/emotions/deyis_pack/019_Overlays_7048360291.png",
+      "assets/faces/emotions/deyis_pack/020_Joker_Overlay_7113041432.png",
+      "assets/faces/emotions/deyis_pack/021_Part_3524025411.png",
+      "assets/faces/emotions/deyis_pack/022_Part_3524057611.png",
+      "assets/faces/emotions/deyis_pack/023_Part_3524049825.png",
+      "assets/faces/emotions/deyis_pack/024_Part_3524023366.png",
+      "assets/faces/emotions/deyis_pack/025_Part_3524023928.png",
+      "assets/faces/emotions/deyis_pack/026_Part_3524068937.png",
+      "assets/faces/emotions/deyis_pack/027_Part_3524022743.png",
+      "assets/faces/emotions/deyis_pack/028_Part_3524058219.png",
+      "assets/faces/emotions/deyis_pack/029_Part_3524056624.png",
+      "assets/faces/emotions/deyis_pack/030_Part_3524089611.png",
+      "assets/faces/emotions/deyis_pack/031_Part_3524087633.png",
+      "assets/faces/emotions/deyis_pack/032_Part_3524024766.png",
+      "assets/faces/emotions/deyis_pack/033_Part_3524086120.png",
+      "assets/faces/emotions/deyis_pack/034_Part_3524089033.png",
+      "assets/faces/emotions/deyis_pack/035_Part_3524033921.png",
+      "assets/faces/emotions/deyis_pack/036_Part_3524032382.png",
+      "assets/faces/emotions/deyis_pack/037_Part_3524095170.png",
+      "assets/faces/emotions/deyis_pack/038_Part_3524095759.png",
+      "assets/faces/emotions/deyis_pack/039_Part_3524096384.png",
+      "assets/faces/emotions/deyis_pack/040_Part_3524097055.png",
+      "assets/faces/emotions/deyis_pack/041_Part_3524098445.png",
+      "assets/faces/emotions/deyis_pack/042_Part_2801786177.png",
+      "assets/faces/emotions/deyis_pack/043_Part_3524093815.png",
+      "assets/faces/emotions/deyis_pack/044_Part_3523959919.png",
+      "assets/faces/emotions/deyis_pack/045_Part_3524097791.png",
+      "assets/faces/emotions/deyis_pack/046_Part_3523974768.png",
+      "assets/faces/emotions/deyis_pack/047_Part_2801786990.png",
+      "assets/faces/emotions/deyis_pack/048_Part_3523972935.png",
+      "assets/faces/emotions/deyis_pack/049_Part_3524094387.png",
+      "assets/faces/emotions/deyis_pack/050_1_Too_Geometric_5921289172.png",
+      "assets/faces/emotions/deyis_pack/051_SkepticalMouthFlipped_-_Closer_6698687288.png",
+      "assets/faces/emotions/deyis_pack/052_SkepticalMouthFlipped_6550795382.png",
+      "assets/faces/emotions/deyis_pack/053_1_Too_Geometric_5921204228.png",
+      "assets/faces/emotions/deyis_pack/054_SkepticalMouth_Fixed_6541773805.png",
+      "assets/faces/emotions/deyis_pack/055_Snobbish_Face_but_HD_5921683752.png",
+      "assets/faces/emotions/deyis_pack/056_Thick_Frown_fixed_6105675226.png",
+      "assets/faces/emotions/deyis_pack/057_Thick_Frown_-_Original_Placing_6550832655.png",
+      "assets/faces/emotions/deyis_pack/058_Peanut_Face_HD_Fix_6105677947.png",
+      "assets/faces/emotions/deyis_pack/059_HOH_face_but_HD_5921729062.png",
+      "assets/faces/emotions/deyis_pack/060_1_Too_Geometric_5921286564.png",
+      "assets/faces/emotions/deyis_pack/061_No_I_Am_Not_Okaay_Mouth_6550815013.png",
+      "assets/faces/emotions/deyis_pack/062_frown_5921288905.png",
+      "assets/faces/emotions/deyis_pack/063_With_Shading_6107703212.png",
+      "assets/faces/emotions/deyis_pack/064_I_m_Going_To_Kill_You_7053678224.png",
+      "assets/faces/emotions/deyis_pack/065_Literally_A_Circle_but_HD_5998754410.png",
+      "assets/faces/emotions/deyis_pack/066_Nervous_Face_but_HD_5925208434.png",
+      "assets/faces/emotions/deyis_pack/067_smh_mouth_but_HD_5921685802.png",
+      "assets/faces/emotions/deyis_pack/068_AAAAAAAAAAAA_but_HD_fixed_6107690672.png",
+      "assets/faces/emotions/deyis_pack/069_Oh_Well_Sorry_but_HD_5925204823.png",
+      "assets/faces/emotions/deyis_pack/070_Oh_Well_Sorry_-_Closer_6698663589.png",
+      "assets/faces/emotions/deyis_pack/071_Kaid_Mouth_but_HD_5998771300.png",
+      "assets/faces/emotions/deyis_pack/072_Scared_v2_but_HD_Fix_6107709052.png",
+      "assets/faces/emotions/deyis_pack/073_GRRRR_Face_but_HD_5998432331.png",
+      "assets/faces/emotions/deyis_pack/074_Stare_Mouth_6219821866.png",
+      "assets/faces/emotions/deyis_pack/075_Not_Sure_If_HD_Mouth_6105597249.png",
+      "assets/faces/emotions/deyis_pack/076_Evil_Smirk_2_Mouth_HD_6105606040.png",
+      "assets/faces/emotions/deyis_pack/077_Evil_Smirk_2_Mouth_-_Closer_6698675884.png",
+      "assets/faces/emotions/deyis_pack/078_Monday_Smile_Mouth_1_HD_6105611423.png",
+      "assets/faces/emotions/deyis_pack/079_Blood_Mouth_But_Red_HD_6105598581.png",
+      "assets/faces/emotions/deyis_pack/080_Oh_Well_Sorry_Mouth_HD_6105612794.png"
+    ],
+    "expressions": [
+      "assets/faces/emotions/expressions/001_hey_641605776.png",
+      "assets/faces/emotions/expressions/002_Angry_face_304904077.png",
+      "assets/faces/emotions/expressions/003_smile_275329018.png",
+      "assets/faces/emotions/expressions/004_SimpleFace_336220079.png",
+      "assets/faces/emotions/expressions/005_Disguested_323571670.png",
+      "assets/faces/emotions/expressions/006_Closed_smile_221827945.png",
+      "assets/faces/emotions/expressions/007_woah_641688284.png",
+      "assets/faces/emotions/expressions/008_Confused_face_304905063.png",
+      "assets/faces/emotions/expressions/009_haaa_346556360.png",
+      "assets/faces/emotions/expressions/010_Straight_face_168047665.png",
+      "assets/faces/emotions/expressions/011_Crying_730644967.png",
+      "assets/faces/emotions/expressions/012_oh_my_345986261.png",
+      "assets/faces/emotions/expressions/013_pea_brain_346551563.png",
+      "assets/faces/emotions/expressions/014_aiight_346565396.png",
+      "assets/faces/emotions/expressions/015_Tired_face_316543791.png",
+      "assets/faces/emotions/expressions/016_Uhh_Ok_336118636.png",
+      "assets/faces/emotions/expressions/017_Scared_face_308541535.png",
+      "assets/faces/emotions/expressions/018_D_Face_638471026.png"
+    ],
+    "painters_pack": [
+      "assets/faces/emotions/painters_pack/001_Part_71717784890111.png",
+      "assets/faces/emotions/painters_pack/002_Part_120424211875889.png",
+      "assets/faces/emotions/painters_pack/003_Part_94322372202125.png",
+      "assets/faces/emotions/painters_pack/004_Part_114941895534534.png",
+      "assets/faces/emotions/painters_pack/005_Part_93858747962984.png",
+      "assets/faces/emotions/painters_pack/006_Part_75975202761495.png",
+      "assets/faces/emotions/painters_pack/007_Part_88082543289262.png",
+      "assets/faces/emotions/painters_pack/008_Part_112404562530183.png",
+      "assets/faces/emotions/painters_pack/009_Part_128605602297108.png",
+      "assets/faces/emotions/painters_pack/010_Part_131256992340501.png",
+      "assets/faces/emotions/painters_pack/011_Part_96953241707371.png",
+      "assets/faces/emotions/painters_pack/012_Part_85277157528643.png"
+    ]
+  },
+  "locations": [
+    {
+      "name": "RobloxTown",
+      "file": "src/scene/RobloxTown.tsx",
+      "moods": [
+        "day",
+        "night",
+        "warning",
+        "alert",
+        "golden"
+      ]
+    }
+  ]
+}

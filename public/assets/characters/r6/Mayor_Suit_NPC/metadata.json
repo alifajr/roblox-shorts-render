@@ -1,0 +1,16 @@
+{
+  "name": "Mayor_Suit_NPC",
+  "robloxAssetId": "126209299101219",
+  "rigType": "R6",
+  "rbxm": "Mayor_Suit_NPC.rbxm",
+  "glb": "Mayor_Suit_NPC.glb",
+  "preview": "preview.png",
+  "partsCount": 27,
+  "meshesResolved": 0,
+  "meshesFallback": 10,
+  "textures": [
+    "textures/face_144080495.png"
+  ],
+  "shirts": [],
+  "pants": []
+}

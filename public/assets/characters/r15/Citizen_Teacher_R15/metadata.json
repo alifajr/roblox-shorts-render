@@ -1,0 +1,24 @@
+{
+  "name": "Citizen_Teacher_R15",
+  "robloxAssetId": "126444135467727",
+  "rigType": "R15",
+  "rbxm": "Citizen_Teacher_R15.rbxm",
+  "glb": "Citizen_Teacher_R15.glb",
+  "preview": "preview.png",
+  "partsCount": 18,
+  "meshesResolved": 16,
+  "meshesFallback": 0,
+  "textures": [
+    "textures/shirt_4685475763.png",
+    "textures/pants_5775263187.png",
+    "textures/face_166951801.png",
+    "textures/Handle_296775983.png",
+    "textures/Handle_4173234600.png"
+  ],
+  "shirts": [
+    "http://www.roblox.com/asset/?id=4685475763"
+  ],
+  "pants": [
+    "http://www.roblox.com/asset/?id=5775263187"
+  ]
+}

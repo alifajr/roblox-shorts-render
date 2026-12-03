@@ -1,0 +1,23 @@
+{
+  "name": "Police_Officer_R6",
+  "robloxAssetId": "133178236320262",
+  "rigType": "R6",
+  "rbxm": "Police_Officer_R6.rbxm",
+  "glb": "Police_Officer_R6.glb",
+  "preview": "preview.png",
+  "partsCount": 8,
+  "meshesResolved": 2,
+  "meshesFallback": 0,
+  "textures": [
+    "textures/shirt_821079465.png",
+    "textures/pants_978773310.png",
+    "textures/handle_1028787.png",
+    "textures/headphones_151491772.png"
+  ],
+  "shirts": [
+    "rbxassetid://821079465"
+  ],
+  "pants": [
+    "rbxassetid://978773310"
+  ]
+}

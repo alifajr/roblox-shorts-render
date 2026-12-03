@@ -1,0 +1,23 @@
+{
+  "name": "Citizen_Bacon_Man_R6",
+  "robloxAssetId": "95397955501899",
+  "rigType": "R6",
+  "rbxm": "Citizen_Bacon_Man_R6.rbxm",
+  "glb": "Citizen_Bacon_Man_R6.glb",
+  "preview": "preview.png",
+  "partsCount": 8,
+  "meshesResolved": 1,
+  "meshesFallback": 0,
+  "textures": [
+    "textures/shirt_144076357.png",
+    "textures/pants_144076759.png",
+    "textures/face_144080495.png",
+    "textures/Handle_83284747.png"
+  ],
+  "shirts": [
+    "http://www.roblox.com/asset/?id=144076357"
+  ],
+  "pants": [
+    "http://www.roblox.com/asset/?id=144076759"
+  ]
+}
