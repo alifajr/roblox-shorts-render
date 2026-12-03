@@ -1,0 +1,893 @@
+{
+  "fps": 30,
+  "sampleRate": 24000,
+  "durationInSeconds": 57.574,
+  "durationInFrames": 1728,
+  "voice": "am_adam",
+  "baseSpeed": 1.02,
+  "pitchSpeedFactor": 1.35,
+  "beatTimings": [
+    {
+      "id": "hook_1",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "In this town, every coin you save vanishes at midnight. Gone, like it was never yours.",
+      "startFrame": 5,
+      "endFrame": 114,
+      "startSec": 0.16,
+      "endSec": 3.793
+    },
+    {
+      "id": "hook_2",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "But every coin you spend returns by morning. We call it the Midnight Rule.",
+      "startFrame": 116,
+      "endFrame": 202,
+      "startSec": 3.868,
+      "endSec": 6.738
+    },
+    {
+      "id": "world_1",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "So nobody saves here. Shopkeepers spend all day, and their tills are full again at sunrise.",
+      "startFrame": 204,
+      "endFrame": 314,
+      "startSec": 6.813,
+      "endSec": 10.477
+    },
+    {
+      "id": "world_2",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "The richest man in town is our baker. He gives away more bread than he sells.",
+      "startFrame": 317,
+      "endFrame": 410,
+      "startSec": 10.552,
+      "endSec": 13.671
+    },
+    {
+      "id": "world_3",
+      "scene": "world",
+      "speaker": "baker",
+      "text": "Coins are like kindness, kid. Hoard them, they rot. Spend them on people, they grow.",
+      "startFrame": 412,
+      "endFrame": 510,
+      "startSec": 13.746,
+      "endSec": 16.99
+    },
+    {
+      "id": "stakes_1",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "I did not believe him. I needed one hundred coins for Mom's medicine, so I started saving.",
+      "startFrame": 512,
+      "endFrame": 624,
+      "startSec": 17.065,
+      "endSec": 20.808
+    },
+    {
+      "id": "stakes_2",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "I swept floors, carried bags, washed windows. Every night, I counted the jar. Ninety-six coins.",
+      "startFrame": 626,
+      "endFrame": 757,
+      "startSec": 20.883,
+      "endSec": 25.233
+    },
+    {
+      "id": "stakes_3",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "On the last night, I guarded that jar like a dragon. At midnight, the coins melted into light.",
+      "startFrame": 759,
+      "endFrame": 878,
+      "startSec": 25.308,
+      "endSec": 29.273
+    },
+    {
+      "id": "climax_1",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "Ninety-six coins. Gone. And the medicine shop closes tomorrow. I cried into the empty jar.",
+      "startFrame": 880,
+      "endFrame": 1002,
+      "startSec": 29.348,
+      "endSec": 33.4
+    },
+    {
+      "id": "climax_2",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "Then I remembered the baker. His till was full every morning, because he never kept one coin.",
+      "startFrame": 1004,
+      "endFrame": 1112,
+      "startSec": 33.475,
+      "endSec": 37.053
+    },
+    {
+      "id": "climax_3",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "I ran to him with my last four coins, all the money I had left in the world.",
+      "startFrame": 1114,
+      "endFrame": 1208,
+      "startSec": 37.128,
+      "endSec": 40.256
+    },
+    {
+      "id": "twist_1",
+      "scene": "twist",
+      "speaker": "baker",
+      "text": "Do not buy bread for yourself, Max. Buy it for the lady who has none. Then watch midnight.",
+      "startFrame": 1210,
+      "endFrame": 1315,
+      "startSec": 40.331,
+      "endSec": 43.821
+    },
+    {
+      "id": "twist_2",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "So I bought bread for the whole street. Four coins, gone in a minute. I walked home empty.",
+      "startFrame": 1317,
+      "endFrame": 1421,
+      "startSec": 43.896,
+      "endSec": 47.368
+    },
+    {
+      "id": "twist_3",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "At midnight, eight coins chimed under my pillow. Coins spent on others come back double.",
+      "startFrame": 1423,
+      "endFrame": 1529,
+      "startSec": 47.443,
+      "endSec": 50.977
+    },
+    {
+      "id": "finale_1",
+      "scene": "finale",
+      "speaker": "narrator",
+      "text": "I spent for three days. On the fourth morning, the jar held one hundred coins.",
+      "startFrame": 1532,
+      "endFrame": 1629,
+      "startSec": 51.052,
+      "endSec": 54.285
+    },
+    {
+      "id": "finale_2",
+      "scene": "finale",
+      "speaker": "me",
+      "text": "My jar is empty again tonight. Best feeling in the world.",
+      "startFrame": 1631,
+      "endFrame": 1701,
+      "startSec": 54.36,
+      "endSec": 56.699
+    }
+  ],
+  "captions": [
+    {
+      "text": "In this town,",
+      "startFrame": 5,
+      "endFrame": 22,
+      "highlight": false
+    },
+    {
+      "text": "every coin",
+      "startFrame": 22,
+      "endFrame": 36,
+      "highlight": false
+    },
+    {
+      "text": "you save",
+      "startFrame": 36,
+      "endFrame": 46,
+      "highlight": false
+    },
+    {
+      "text": "vanishes at",
+      "startFrame": 46,
+      "endFrame": 62,
+      "highlight": false
+    },
+    {
+      "text": "midnight. Gone,",
+      "startFrame": 62,
+      "endFrame": 83,
+      "highlight": false
+    },
+    {
+      "text": "like it",
+      "startFrame": 83,
+      "endFrame": 92,
+      "highlight": false
+    },
+    {
+      "text": "was never yours.",
+      "startFrame": 92,
+      "endFrame": 114,
+      "highlight": false
+    },
+    {
+      "text": "But every coin",
+      "startFrame": 116,
+      "endFrame": 133,
+      "highlight": false
+    },
+    {
+      "text": "you spend",
+      "startFrame": 133,
+      "endFrame": 144,
+      "highlight": false
+    },
+    {
+      "text": "returns by",
+      "startFrame": 144,
+      "endFrame": 157,
+      "highlight": false
+    },
+    {
+      "text": "morning. We",
+      "startFrame": 157,
+      "endFrame": 171,
+      "highlight": false
+    },
+    {
+      "text": "call it",
+      "startFrame": 171,
+      "endFrame": 180,
+      "highlight": false
+    },
+    {
+      "text": "the Midnight",
+      "startFrame": 180,
+      "endFrame": 195,
+      "highlight": false
+    },
+    {
+      "text": "Rule.",
+      "startFrame": 195,
+      "endFrame": 202,
+      "highlight": false
+    },
+    {
+      "text": "So nobody",
+      "startFrame": 204,
+      "endFrame": 216,
+      "highlight": false
+    },
+    {
+      "text": "saves here.",
+      "startFrame": 216,
+      "endFrame": 230,
+      "highlight": false
+    },
+    {
+      "text": "Shopkeepers",
+      "startFrame": 230,
+      "endFrame": 246,
+      "highlight": false
+    },
+    {
+      "text": "spend all",
+      "startFrame": 246,
+      "endFrame": 258,
+      "highlight": false
+    },
+    {
+      "text": "day, and",
+      "startFrame": 258,
+      "endFrame": 268,
+      "highlight": false
+    },
+    {
+      "text": "their tills",
+      "startFrame": 268,
+      "endFrame": 282,
+      "highlight": false
+    },
+    {
+      "text": "are full again",
+      "startFrame": 282,
+      "endFrame": 300,
+      "highlight": false
+    },
+    {
+      "text": "at sunrise.",
+      "startFrame": 300,
+      "endFrame": 314,
+      "highlight": false
+    },
+    {
+      "text": "The richest man",
+      "startFrame": 317,
+      "endFrame": 336,
+      "highlight": false
+    },
+    {
+      "text": "in town is",
+      "startFrame": 336,
+      "endFrame": 348,
+      "highlight": false
+    },
+    {
+      "text": "our baker.",
+      "startFrame": 348,
+      "endFrame": 362,
+      "highlight": false
+    },
+    {
+      "text": "He gives",
+      "startFrame": 362,
+      "endFrame": 372,
+      "highlight": false
+    },
+    {
+      "text": "away more",
+      "startFrame": 372,
+      "endFrame": 384,
+      "highlight": false
+    },
+    {
+      "text": "bread than",
+      "startFrame": 384,
+      "endFrame": 398,
+      "highlight": false
+    },
+    {
+      "text": "he sells.",
+      "startFrame": 398,
+      "endFrame": 410,
+      "highlight": false
+    },
+    {
+      "text": "Coins are",
+      "startFrame": 412,
+      "endFrame": 423,
+      "highlight": false
+    },
+    {
+      "text": "like kindness,",
+      "startFrame": 423,
+      "endFrame": 442,
+      "highlight": false
+    },
+    {
+      "text": "kid. Hoard",
+      "startFrame": 442,
+      "endFrame": 454,
+      "highlight": false
+    },
+    {
+      "text": "them, they",
+      "startFrame": 454,
+      "endFrame": 467,
+      "highlight": false
+    },
+    {
+      "text": "rot. Spend",
+      "startFrame": 467,
+      "endFrame": 479,
+      "highlight": false
+    },
+    {
+      "text": "them on",
+      "startFrame": 479,
+      "endFrame": 487,
+      "highlight": false
+    },
+    {
+      "text": "people, they",
+      "startFrame": 487,
+      "endFrame": 503,
+      "highlight": false
+    },
+    {
+      "text": "grow.",
+      "startFrame": 503,
+      "endFrame": 510,
+      "highlight": false
+    },
+    {
+      "text": "I did",
+      "startFrame": 512,
+      "endFrame": 518,
+      "highlight": false
+    },
+    {
+      "text": "not believe him.",
+      "startFrame": 518,
+      "endFrame": 539,
+      "highlight": false
+    },
+    {
+      "text": "I needed",
+      "startFrame": 539,
+      "endFrame": 550,
+      "highlight": false
+    },
+    {
+      "text": "one hundred",
+      "startFrame": 550,
+      "endFrame": 565,
+      "highlight": false
+    },
+    {
+      "text": "coins for",
+      "startFrame": 565,
+      "endFrame": 577,
+      "highlight": false
+    },
+    {
+      "text": "Mom's medicine,",
+      "startFrame": 577,
+      "endFrame": 598,
+      "highlight": false
+    },
+    {
+      "text": "so I",
+      "startFrame": 598,
+      "endFrame": 603,
+      "highlight": false
+    },
+    {
+      "text": "started saving.",
+      "startFrame": 603,
+      "endFrame": 624,
+      "highlight": false
+    },
+    {
+      "text": "I swept",
+      "startFrame": 626,
+      "endFrame": 636,
+      "highlight": false
+    },
+    {
+      "text": "floors, carried",
+      "startFrame": 636,
+      "endFrame": 659,
+      "highlight": false
+    },
+    {
+      "text": "bags, washed",
+      "startFrame": 659,
+      "endFrame": 676,
+      "highlight": false
+    },
+    {
+      "text": "windows. Every",
+      "startFrame": 676,
+      "endFrame": 697,
+      "highlight": false
+    },
+    {
+      "text": "night, I",
+      "startFrame": 697,
+      "endFrame": 709,
+      "highlight": false
+    },
+    {
+      "text": "counted the",
+      "startFrame": 709,
+      "endFrame": 725,
+      "highlight": false
+    },
+    {
+      "text": "jar. Ninety-six",
+      "startFrame": 725,
+      "endFrame": 747,
+      "highlight": false
+    },
+    {
+      "text": "coins.",
+      "startFrame": 747,
+      "endFrame": 757,
+      "highlight": false
+    },
+    {
+      "text": "On the last",
+      "startFrame": 759,
+      "endFrame": 773,
+      "highlight": false
+    },
+    {
+      "text": "night, I",
+      "startFrame": 773,
+      "endFrame": 784,
+      "highlight": false
+    },
+    {
+      "text": "guarded that",
+      "startFrame": 784,
+      "endFrame": 801,
+      "highlight": false
+    },
+    {
+      "text": "jar like",
+      "startFrame": 801,
+      "endFrame": 812,
+      "highlight": false
+    },
+    {
+      "text": "a dragon. At",
+      "startFrame": 812,
+      "endFrame": 827,
+      "highlight": false
+    },
+    {
+      "text": "midnight, the",
+      "startFrame": 827,
+      "endFrame": 846,
+      "highlight": false
+    },
+    {
+      "text": "coins melted",
+      "startFrame": 846,
+      "endFrame": 863,
+      "highlight": false
+    },
+    {
+      "text": "into light.",
+      "startFrame": 863,
+      "endFrame": 878,
+      "highlight": false
+    },
+    {
+      "text": "Ninety-six",
+      "startFrame": 880,
+      "endFrame": 896,
+      "highlight": false
+    },
+    {
+      "text": "coins. Gone.",
+      "startFrame": 896,
+      "endFrame": 914,
+      "highlight": false
+    },
+    {
+      "text": "And the medicine",
+      "startFrame": 914,
+      "endFrame": 936,
+      "highlight": false
+    },
+    {
+      "text": "shop closes",
+      "startFrame": 936,
+      "endFrame": 952,
+      "highlight": false
+    },
+    {
+      "text": "tomorrow. I",
+      "startFrame": 952,
+      "endFrame": 968,
+      "highlight": false
+    },
+    {
+      "text": "cried into",
+      "startFrame": 968,
+      "endFrame": 983,
+      "highlight": false
+    },
+    {
+      "text": "the empty jar.",
+      "startFrame": 983,
+      "endFrame": 1002,
+      "highlight": false
+    },
+    {
+      "text": "Then I",
+      "startFrame": 1004,
+      "endFrame": 1011,
+      "highlight": false
+    },
+    {
+      "text": "remembered the",
+      "startFrame": 1011,
+      "endFrame": 1029,
+      "highlight": false
+    },
+    {
+      "text": "baker. His",
+      "startFrame": 1029,
+      "endFrame": 1042,
+      "highlight": false
+    },
+    {
+      "text": "till was",
+      "startFrame": 1042,
+      "endFrame": 1052,
+      "highlight": false
+    },
+    {
+      "text": "full every",
+      "startFrame": 1052,
+      "endFrame": 1064,
+      "highlight": false
+    },
+    {
+      "text": "morning,",
+      "startFrame": 1064,
+      "endFrame": 1075,
+      "highlight": false
+    },
+    {
+      "text": "because he",
+      "startFrame": 1075,
+      "endFrame": 1088,
+      "highlight": false
+    },
+    {
+      "text": "never kept",
+      "startFrame": 1088,
+      "endFrame": 1100,
+      "highlight": false
+    },
+    {
+      "text": "one coin.",
+      "startFrame": 1100,
+      "endFrame": 1112,
+      "highlight": false
+    },
+    {
+      "text": "I ran",
+      "startFrame": 1114,
+      "endFrame": 1120,
+      "highlight": false
+    },
+    {
+      "text": "to him with",
+      "startFrame": 1120,
+      "endFrame": 1135,
+      "highlight": false
+    },
+    {
+      "text": "my last four",
+      "startFrame": 1135,
+      "endFrame": 1150,
+      "highlight": false
+    },
+    {
+      "text": "coins, all",
+      "startFrame": 1150,
+      "endFrame": 1165,
+      "highlight": false
+    },
+    {
+      "text": "the money I",
+      "startFrame": 1165,
+      "endFrame": 1179,
+      "highlight": false
+    },
+    {
+      "text": "had left",
+      "startFrame": 1179,
+      "endFrame": 1190,
+      "highlight": false
+    },
+    {
+      "text": "in the world.",
+      "startFrame": 1190,
+      "endFrame": 1208,
+      "highlight": false
+    },
+    {
+      "text": "Do not",
+      "startFrame": 1210,
+      "endFrame": 1217,
+      "highlight": false
+    },
+    {
+      "text": "buy bread",
+      "startFrame": 1217,
+      "endFrame": 1229,
+      "highlight": false
+    },
+    {
+      "text": "for yourself,",
+      "startFrame": 1229,
+      "endFrame": 1246,
+      "highlight": false
+    },
+    {
+      "text": "Max. Buy",
+      "startFrame": 1246,
+      "endFrame": 1256,
+      "highlight": false
+    },
+    {
+      "text": "it for",
+      "startFrame": 1256,
+      "endFrame": 1263,
+      "highlight": false
+    },
+    {
+      "text": "the lady who",
+      "startFrame": 1263,
+      "endFrame": 1277,
+      "highlight": false
+    },
+    {
+      "text": "has none.",
+      "startFrame": 1277,
+      "endFrame": 1289,
+      "highlight": false
+    },
+    {
+      "text": "Then watch",
+      "startFrame": 1289,
+      "endFrame": 1302,
+      "highlight": false
+    },
+    {
+      "text": "midnight.",
+      "startFrame": 1302,
+      "endFrame": 1315,
+      "highlight": false
+    },
+    {
+      "text": "So I",
+      "startFrame": 1317,
+      "endFrame": 1321,
+      "highlight": false
+    },
+    {
+      "text": "bought bread",
+      "startFrame": 1321,
+      "endFrame": 1337,
+      "highlight": false
+    },
+    {
+      "text": "for the whole",
+      "startFrame": 1337,
+      "endFrame": 1353,
+      "highlight": false
+    },
+    {
+      "text": "street. Four",
+      "startFrame": 1353,
+      "endFrame": 1368,
+      "highlight": false
+    },
+    {
+      "text": "coins, gone",
+      "startFrame": 1368,
+      "endFrame": 1383,
+      "highlight": false
+    },
+    {
+      "text": "in a minute.",
+      "startFrame": 1383,
+      "endFrame": 1397,
+      "highlight": false
+    },
+    {
+      "text": "I walked",
+      "startFrame": 1397,
+      "endFrame": 1407,
+      "highlight": false
+    },
+    {
+      "text": "home empty.",
+      "startFrame": 1407,
+      "endFrame": 1421,
+      "highlight": false
+    },
+    {
+      "text": "At midnight,",
+      "startFrame": 1423,
+      "endFrame": 1439,
+      "highlight": false
+    },
+    {
+      "text": "eight coins",
+      "startFrame": 1439,
+      "endFrame": 1453,
+      "highlight": false
+    },
+    {
+      "text": "chimed under",
+      "startFrame": 1453,
+      "endFrame": 1469,
+      "highlight": false
+    },
+    {
+      "text": "my pillow. Coins",
+      "startFrame": 1469,
+      "endFrame": 1489,
+      "highlight": false
+    },
+    {
+      "text": "spent on",
+      "startFrame": 1489,
+      "endFrame": 1499,
+      "highlight": false
+    },
+    {
+      "text": "others come",
+      "startFrame": 1499,
+      "endFrame": 1514,
+      "highlight": false
+    },
+    {
+      "text": "back double.",
+      "startFrame": 1514,
+      "endFrame": 1529,
+      "highlight": false
+    },
+    {
+      "text": "I spent",
+      "startFrame": 1532,
+      "endFrame": 1541,
+      "highlight": false
+    },
+    {
+      "text": "for three days.",
+      "startFrame": 1541,
+      "endFrame": 1560,
+      "highlight": false
+    },
+    {
+      "text": "On the fourth",
+      "startFrame": 1560,
+      "endFrame": 1577,
+      "highlight": false
+    },
+    {
+      "text": "morning, the",
+      "startFrame": 1577,
+      "endFrame": 1594,
+      "highlight": false
+    },
+    {
+      "text": "jar held",
+      "startFrame": 1594,
+      "endFrame": 1604,
+      "highlight": false
+    },
+    {
+      "text": "one hundred",
+      "startFrame": 1604,
+      "endFrame": 1619,
+      "highlight": false
+    },
+    {
+      "text": "coins.",
+      "startFrame": 1619,
+      "endFrame": 1629,
+      "highlight": false
+    },
+    {
+      "text": "My jar is",
+      "startFrame": 1631,
+      "endFrame": 1641,
+      "highlight": false
+    },
+    {
+      "text": "empty again",
+      "startFrame": 1641,
+      "endFrame": 1656,
+      "highlight": false
+    },
+    {
+      "text": "tonight. Best",
+      "startFrame": 1656,
+      "endFrame": 1674,
+      "highlight": false
+    },
+    {
+      "text": "feeling in",
+      "startFrame": 1674,
+      "endFrame": 1688,
+      "highlight": false
+    },
+    {
+      "text": "the world.",
+      "startFrame": 1688,
+      "endFrame": 1701,
+      "highlight": false
+    }
+  ]
+}

@@ -1,0 +1,833 @@
+{
+  "fps": 30,
+  "sampleRate": 24000,
+  "durationInSeconds": 51.008,
+  "durationInFrames": 1531,
+  "voice": "am_adam",
+  "baseSpeed": 1.02,
+  "pitchSpeedFactor": 1.35,
+  "beatTimings": [
+    {
+      "id": "hook_1",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "In this town, at midnight, your shadow slips off your feet and walks the streets alone.",
+      "startFrame": 5,
+      "endFrame": 101,
+      "startSec": 0.16,
+      "endSec": 3.363
+    },
+    {
+      "id": "hook_2",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "It returns before sunrise. But a shadow that gets lost means you start to fade.",
+      "startFrame": 103,
+      "endFrame": 206,
+      "startSec": 3.438,
+      "endSec": 6.876
+    },
+    {
+      "id": "world_1",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "So the Lamplighter walks all night, every night, guiding the lost shadows home.",
+      "startFrame": 209,
+      "endFrame": 300,
+      "startSec": 6.951,
+      "endSec": 9.999
+    },
+    {
+      "id": "world_2",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "My shadow is fast. My sister Pip's is tiny, and it always lags behind mine.",
+      "startFrame": 302,
+      "endFrame": 406,
+      "startSec": 10.074,
+      "endSec": 13.544
+    },
+    {
+      "id": "stakes_1",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "One morning, Pip woke up pale as paper. Her shadow had never come home.",
+      "startFrame": 409,
+      "endFrame": 495,
+      "startSec": 13.619,
+      "endSec": 16.505
+    },
+    {
+      "id": "stakes_2",
+      "scene": "stakes",
+      "speaker": "mom",
+      "text": "She is fading, Max. By tomorrow night, there will be nothing left of her.",
+      "startFrame": 497,
+      "endFrame": 576,
+      "startSec": 16.58,
+      "endSec": 19.188
+    },
+    {
+      "id": "stakes_3",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "All day I searched. Under bridges, behind the bakery, in every dark corner of town.",
+      "startFrame": 578,
+      "endFrame": 685,
+      "startSec": 19.263,
+      "endSec": 22.822
+    },
+    {
+      "id": "climax_1",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "At midnight, my own shadow tugged at my feet, begging me to follow. So I followed.",
+      "startFrame": 687,
+      "endFrame": 787,
+      "startSec": 22.897,
+      "endSec": 26.234
+    },
+    {
+      "id": "climax_2",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "It led me past the last streetlight, to a farm where lost shadows sleep in glowing tanks.",
+      "startFrame": 789,
+      "endFrame": 895,
+      "startSec": 26.309,
+      "endSec": 29.845
+    },
+    {
+      "id": "climax_3",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "And in the smallest tank, curled up and shivering, was Pip's little shadow.",
+      "startFrame": 898,
+      "endFrame": 976,
+      "startSec": 29.92,
+      "endSec": 32.533
+    },
+    {
+      "id": "twist_1",
+      "scene": "twist",
+      "speaker": "keeper",
+      "text": "It was not lost, boy. It followed YOUR shadow home, and your feet ran too fast.",
+      "startFrame": 978,
+      "endFrame": 1070,
+      "startSec": 32.608,
+      "endSec": 35.662
+    },
+    {
+      "id": "twist_2",
+      "scene": "twist",
+      "speaker": "keeper",
+      "text": "Shadows keep up with love, not speed. Walk her home slowly, and it will never stray.",
+      "startFrame": 1072,
+      "endFrame": 1170,
+      "startSec": 35.737,
+      "endSec": 38.999
+    },
+    {
+      "id": "twist_3",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "I carried the tank home through the dark, one slow step at a time.",
+      "startFrame": 1172,
+      "endFrame": 1249,
+      "startSec": 39.074,
+      "endSec": 41.646
+    },
+    {
+      "id": "finale_1",
+      "scene": "finale",
+      "speaker": "narrator",
+      "text": "At her bedside, the little shadow slid out and melted back onto her feet.",
+      "startFrame": 1252,
+      "endFrame": 1334,
+      "startSec": 41.721,
+      "endSec": 44.461
+    },
+    {
+      "id": "finale_2",
+      "scene": "finale",
+      "speaker": "narrator",
+      "text": "Color rushed into her cheeks like sunrise. She opened her eyes and smiled.",
+      "startFrame": 1336,
+      "endFrame": 1427,
+      "startSec": 44.536,
+      "endSec": 47.576
+    },
+    {
+      "id": "finale_3",
+      "scene": "finale",
+      "speaker": "me",
+      "text": "Now I walk slower. Somebody small is keeping up behind me.",
+      "startFrame": 1430,
+      "endFrame": 1504,
+      "startSec": 47.651,
+      "endSec": 50.133
+    }
+  ],
+  "captions": [
+    {
+      "text": "In this town,",
+      "startFrame": 5,
+      "endFrame": 19,
+      "highlight": false
+    },
+    {
+      "text": "at midnight, your",
+      "startFrame": 19,
+      "endFrame": 40,
+      "highlight": false
+    },
+    {
+      "text": "shadow slips",
+      "startFrame": 40,
+      "endFrame": 54,
+      "highlight": false
+    },
+    {
+      "text": "off your",
+      "startFrame": 54,
+      "endFrame": 64,
+      "highlight": false
+    },
+    {
+      "text": "feet and",
+      "startFrame": 64,
+      "endFrame": 73,
+      "highlight": false
+    },
+    {
+      "text": "walks the",
+      "startFrame": 73,
+      "endFrame": 84,
+      "highlight": false
+    },
+    {
+      "text": "streets alone.",
+      "startFrame": 84,
+      "endFrame": 101,
+      "highlight": false
+    },
+    {
+      "text": "It returns",
+      "startFrame": 103,
+      "endFrame": 117,
+      "highlight": false
+    },
+    {
+      "text": "before sunrise.",
+      "startFrame": 117,
+      "endFrame": 140,
+      "highlight": false
+    },
+    {
+      "text": "But a shadow",
+      "startFrame": 140,
+      "endFrame": 156,
+      "highlight": false
+    },
+    {
+      "text": "that gets",
+      "startFrame": 156,
+      "endFrame": 168,
+      "highlight": false
+    },
+    {
+      "text": "lost means",
+      "startFrame": 168,
+      "endFrame": 182,
+      "highlight": false
+    },
+    {
+      "text": "you start",
+      "startFrame": 182,
+      "endFrame": 195,
+      "highlight": false
+    },
+    {
+      "text": "to fade.",
+      "startFrame": 195,
+      "endFrame": 206,
+      "highlight": false
+    },
+    {
+      "text": "So the",
+      "startFrame": 209,
+      "endFrame": 215,
+      "highlight": false
+    },
+    {
+      "text": "Lamplighter",
+      "startFrame": 215,
+      "endFrame": 230,
+      "highlight": false
+    },
+    {
+      "text": "walks all",
+      "startFrame": 230,
+      "endFrame": 241,
+      "highlight": false
+    },
+    {
+      "text": "night, every",
+      "startFrame": 241,
+      "endFrame": 256,
+      "highlight": false
+    },
+    {
+      "text": "night, guiding",
+      "startFrame": 256,
+      "endFrame": 274,
+      "highlight": false
+    },
+    {
+      "text": "the lost shadows",
+      "startFrame": 274,
+      "endFrame": 293,
+      "highlight": false
+    },
+    {
+      "text": "home.",
+      "startFrame": 293,
+      "endFrame": 300,
+      "highlight": false
+    },
+    {
+      "text": "My shadow is",
+      "startFrame": 302,
+      "endFrame": 319,
+      "highlight": false
+    },
+    {
+      "text": "fast. My",
+      "startFrame": 319,
+      "endFrame": 331,
+      "highlight": false
+    },
+    {
+      "text": "sister Pip's",
+      "startFrame": 331,
+      "endFrame": 350,
+      "highlight": false
+    },
+    {
+      "text": "is tiny, and",
+      "startFrame": 350,
+      "endFrame": 367,
+      "highlight": false
+    },
+    {
+      "text": "it always",
+      "startFrame": 367,
+      "endFrame": 381,
+      "highlight": false
+    },
+    {
+      "text": "lags behind",
+      "startFrame": 381,
+      "endFrame": 398,
+      "highlight": false
+    },
+    {
+      "text": "mine.",
+      "startFrame": 398,
+      "endFrame": 406,
+      "highlight": false
+    },
+    {
+      "text": "One morning,",
+      "startFrame": 409,
+      "endFrame": 425,
+      "highlight": false
+    },
+    {
+      "text": "Pip woke",
+      "startFrame": 425,
+      "endFrame": 435,
+      "highlight": false
+    },
+    {
+      "text": "up pale",
+      "startFrame": 435,
+      "endFrame": 444,
+      "highlight": false
+    },
+    {
+      "text": "as paper.",
+      "startFrame": 444,
+      "endFrame": 456,
+      "highlight": false
+    },
+    {
+      "text": "Her shadow had",
+      "startFrame": 456,
+      "endFrame": 474,
+      "highlight": false
+    },
+    {
+      "text": "never come",
+      "startFrame": 474,
+      "endFrame": 488,
+      "highlight": false
+    },
+    {
+      "text": "home.",
+      "startFrame": 488,
+      "endFrame": 495,
+      "highlight": false
+    },
+    {
+      "text": "She is",
+      "startFrame": 497,
+      "endFrame": 504,
+      "highlight": false
+    },
+    {
+      "text": "fading, Max.",
+      "startFrame": 504,
+      "endFrame": 518,
+      "highlight": false
+    },
+    {
+      "text": "By tomorrow",
+      "startFrame": 518,
+      "endFrame": 531,
+      "highlight": false
+    },
+    {
+      "text": "night, there",
+      "startFrame": 531,
+      "endFrame": 546,
+      "highlight": false
+    },
+    {
+      "text": "will be",
+      "startFrame": 546,
+      "endFrame": 553,
+      "highlight": false
+    },
+    {
+      "text": "nothing left",
+      "startFrame": 553,
+      "endFrame": 568,
+      "highlight": false
+    },
+    {
+      "text": "of her.",
+      "startFrame": 568,
+      "endFrame": 576,
+      "highlight": false
+    },
+    {
+      "text": "All day",
+      "startFrame": 578,
+      "endFrame": 587,
+      "highlight": false
+    },
+    {
+      "text": "I searched.",
+      "startFrame": 587,
+      "endFrame": 603,
+      "highlight": false
+    },
+    {
+      "text": "Under bridges,",
+      "startFrame": 603,
+      "endFrame": 623,
+      "highlight": false
+    },
+    {
+      "text": "behind the",
+      "startFrame": 623,
+      "endFrame": 637,
+      "highlight": false
+    },
+    {
+      "text": "bakery, in",
+      "startFrame": 637,
+      "endFrame": 651,
+      "highlight": false
+    },
+    {
+      "text": "every dark",
+      "startFrame": 651,
+      "endFrame": 665,
+      "highlight": false
+    },
+    {
+      "text": "corner of",
+      "startFrame": 665,
+      "endFrame": 677,
+      "highlight": false
+    },
+    {
+      "text": "town.",
+      "startFrame": 677,
+      "endFrame": 685,
+      "highlight": false
+    },
+    {
+      "text": "At midnight, my",
+      "startFrame": 687,
+      "endFrame": 706,
+      "highlight": false
+    },
+    {
+      "text": "own shadow",
+      "startFrame": 706,
+      "endFrame": 720,
+      "highlight": false
+    },
+    {
+      "text": "tugged at",
+      "startFrame": 720,
+      "endFrame": 732,
+      "highlight": false
+    },
+    {
+      "text": "my feet, begging",
+      "startFrame": 732,
+      "endFrame": 753,
+      "highlight": false
+    },
+    {
+      "text": "me to",
+      "startFrame": 753,
+      "endFrame": 759,
+      "highlight": false
+    },
+    {
+      "text": "follow. So",
+      "startFrame": 759,
+      "endFrame": 772,
+      "highlight": false
+    },
+    {
+      "text": "I followed.",
+      "startFrame": 772,
+      "endFrame": 787,
+      "highlight": false
+    },
+    {
+      "text": "It led",
+      "startFrame": 789,
+      "endFrame": 797,
+      "highlight": false
+    },
+    {
+      "text": "me past",
+      "startFrame": 797,
+      "endFrame": 805,
+      "highlight": false
+    },
+    {
+      "text": "the last",
+      "startFrame": 805,
+      "endFrame": 815,
+      "highlight": false
+    },
+    {
+      "text": "streetlight, to",
+      "startFrame": 815,
+      "endFrame": 836,
+      "highlight": false
+    },
+    {
+      "text": "a farm where",
+      "startFrame": 836,
+      "endFrame": 850,
+      "highlight": false
+    },
+    {
+      "text": "lost shadows",
+      "startFrame": 850,
+      "endFrame": 866,
+      "highlight": false
+    },
+    {
+      "text": "sleep in",
+      "startFrame": 866,
+      "endFrame": 876,
+      "highlight": false
+    },
+    {
+      "text": "glowing tanks.",
+      "startFrame": 876,
+      "endFrame": 895,
+      "highlight": false
+    },
+    {
+      "text": "And in the",
+      "startFrame": 898,
+      "endFrame": 908,
+      "highlight": false
+    },
+    {
+      "text": "smallest tank,",
+      "startFrame": 908,
+      "endFrame": 924,
+      "highlight": false
+    },
+    {
+      "text": "curled up",
+      "startFrame": 924,
+      "endFrame": 934,
+      "highlight": false
+    },
+    {
+      "text": "and shivering,",
+      "startFrame": 934,
+      "endFrame": 950,
+      "highlight": false
+    },
+    {
+      "text": "was Pip's little",
+      "startFrame": 950,
+      "endFrame": 967,
+      "highlight": false
+    },
+    {
+      "text": "shadow.",
+      "startFrame": 967,
+      "endFrame": 976,
+      "highlight": false
+    },
+    {
+      "text": "It was",
+      "startFrame": 978,
+      "endFrame": 985,
+      "highlight": false
+    },
+    {
+      "text": "not lost, boy.",
+      "startFrame": 985,
+      "endFrame": 1003,
+      "highlight": false
+    },
+    {
+      "text": "It followed",
+      "startFrame": 1003,
+      "endFrame": 1017,
+      "highlight": false
+    },
+    {
+      "text": "YOUR",
+      "startFrame": 1017,
+      "endFrame": 1023,
+      "highlight": true
+    },
+    {
+      "text": "shadow home,",
+      "startFrame": 1023,
+      "endFrame": 1038,
+      "highlight": false
+    },
+    {
+      "text": "and your feet",
+      "startFrame": 1038,
+      "endFrame": 1054,
+      "highlight": false
+    },
+    {
+      "text": "ran too",
+      "startFrame": 1054,
+      "endFrame": 1063,
+      "highlight": false
+    },
+    {
+      "text": "fast.",
+      "startFrame": 1063,
+      "endFrame": 1070,
+      "highlight": false
+    },
+    {
+      "text": "Shadows keep",
+      "startFrame": 1072,
+      "endFrame": 1088,
+      "highlight": false
+    },
+    {
+      "text": "up with",
+      "startFrame": 1088,
+      "endFrame": 1096,
+      "highlight": false
+    },
+    {
+      "text": "love, not",
+      "startFrame": 1096,
+      "endFrame": 1108,
+      "highlight": false
+    },
+    {
+      "text": "speed. Walk",
+      "startFrame": 1108,
+      "endFrame": 1122,
+      "highlight": false
+    },
+    {
+      "text": "her home slowly,",
+      "startFrame": 1122,
+      "endFrame": 1142,
+      "highlight": false
+    },
+    {
+      "text": "and it will",
+      "startFrame": 1142,
+      "endFrame": 1154,
+      "highlight": false
+    },
+    {
+      "text": "never stray.",
+      "startFrame": 1154,
+      "endFrame": 1170,
+      "highlight": false
+    },
+    {
+      "text": "I carried",
+      "startFrame": 1172,
+      "endFrame": 1184,
+      "highlight": false
+    },
+    {
+      "text": "the tank home",
+      "startFrame": 1184,
+      "endFrame": 1200,
+      "highlight": false
+    },
+    {
+      "text": "through the",
+      "startFrame": 1200,
+      "endFrame": 1214,
+      "highlight": false
+    },
+    {
+      "text": "dark, one",
+      "startFrame": 1214,
+      "endFrame": 1226,
+      "highlight": false
+    },
+    {
+      "text": "slow step",
+      "startFrame": 1226,
+      "endFrame": 1238,
+      "highlight": false
+    },
+    {
+      "text": "at a time.",
+      "startFrame": 1238,
+      "endFrame": 1249,
+      "highlight": false
+    },
+    {
+      "text": "At her bedside,",
+      "startFrame": 1252,
+      "endFrame": 1269,
+      "highlight": false
+    },
+    {
+      "text": "the little shadow",
+      "startFrame": 1269,
+      "endFrame": 1290,
+      "highlight": false
+    },
+    {
+      "text": "slid out",
+      "startFrame": 1290,
+      "endFrame": 1300,
+      "highlight": false
+    },
+    {
+      "text": "and melted back",
+      "startFrame": 1300,
+      "endFrame": 1317,
+      "highlight": false
+    },
+    {
+      "text": "onto her",
+      "startFrame": 1317,
+      "endFrame": 1327,
+      "highlight": false
+    },
+    {
+      "text": "feet.",
+      "startFrame": 1327,
+      "endFrame": 1334,
+      "highlight": false
+    },
+    {
+      "text": "Color rushed",
+      "startFrame": 1336,
+      "endFrame": 1352,
+      "highlight": false
+    },
+    {
+      "text": "into her",
+      "startFrame": 1352,
+      "endFrame": 1363,
+      "highlight": false
+    },
+    {
+      "text": "cheeks like",
+      "startFrame": 1363,
+      "endFrame": 1377,
+      "highlight": false
+    },
+    {
+      "text": "sunrise. She",
+      "startFrame": 1377,
+      "endFrame": 1393,
+      "highlight": false
+    },
+    {
+      "text": "opened her",
+      "startFrame": 1393,
+      "endFrame": 1407,
+      "highlight": false
+    },
+    {
+      "text": "eyes and",
+      "startFrame": 1407,
+      "endFrame": 1417,
+      "highlight": false
+    },
+    {
+      "text": "smiled.",
+      "startFrame": 1417,
+      "endFrame": 1427,
+      "highlight": false
+    },
+    {
+      "text": "Now I",
+      "startFrame": 1430,
+      "endFrame": 1436,
+      "highlight": false
+    },
+    {
+      "text": "walk slower.",
+      "startFrame": 1436,
+      "endFrame": 1453,
+      "highlight": false
+    },
+    {
+      "text": "Somebody small",
+      "startFrame": 1453,
+      "endFrame": 1473,
+      "highlight": false
+    },
+    {
+      "text": "is keeping up",
+      "startFrame": 1473,
+      "endFrame": 1490,
+      "highlight": false
+    },
+    {
+      "text": "behind me.",
+      "startFrame": 1490,
+      "endFrame": 1504,
+      "highlight": false
+    }
+  ]
+}

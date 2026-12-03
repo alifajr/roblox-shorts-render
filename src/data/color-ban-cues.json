@@ -1,0 +1,841 @@
+{
+  "fps": 30,
+  "sampleRate": 24000,
+  "durationInSeconds": 53.99,
+  "durationInFrames": 1620,
+  "voice": "am_adam",
+  "baseSpeed": 1.02,
+  "pitchSpeedFactor": 1.35,
+  "beatTimings": [
+    {
+      "id": "hook_1",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "In this town, color is illegal. The Mayor banned every color except grey, six years ago.",
+      "startFrame": 5,
+      "endFrame": 115,
+      "startSec": 0.16,
+      "endSec": 3.843
+    },
+    {
+      "id": "hook_2",
+      "scene": "hook",
+      "speaker": "mayor",
+      "text": "Grey coats! Grey hats! Anyone caught with color will answer to ME!",
+      "startFrame": 118,
+      "endFrame": 192,
+      "startSec": 3.918,
+      "endSec": 6.385
+    },
+    {
+      "id": "world_1",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "So we wear grey, paint grey, and the Color Police confiscate everything bright.",
+      "startFrame": 194,
+      "endFrame": 291,
+      "startSec": 6.46,
+      "endSec": 9.691
+    },
+    {
+      "id": "world_2",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "Every confiscated color is locked inside the Mayor's vault. Rainbows, in boxes, in the dark.",
+      "startFrame": 293,
+      "endFrame": 420,
+      "startSec": 9.766,
+      "endSec": 14.011
+    },
+    {
+      "id": "stakes_1",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "But Officer Rosa is Color Police, and yesterday she found the last color in town.",
+      "startFrame": 423,
+      "endFrame": 525,
+      "startSec": 14.086,
+      "endSec": 17.494
+    },
+    {
+      "id": "stakes_2",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "A little girl. A rooftop. And a red balloon, the reddest red I have ever seen.",
+      "startFrame": 527,
+      "endFrame": 621,
+      "startSec": 17.569,
+      "endSec": 20.709
+    },
+    {
+      "id": "stakes_3",
+      "scene": "stakes",
+      "speaker": "mayor",
+      "text": "Officer Rosa! That balloon pops at noon, in the plaza, in front of everyone! That is an ORDER!",
+      "startFrame": 624,
+      "endFrame": 731,
+      "startSec": 20.784,
+      "endSec": 24.367
+    },
+    {
+      "id": "climax_1",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "At noon, the whole grey town gathered. Rosa held the balloon. The little girl held her breath.",
+      "startFrame": 733,
+      "endFrame": 850,
+      "startSec": 24.442,
+      "endSec": 28.331
+    },
+    {
+      "id": "climax_2",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "Rosa looked at the balloon. Then she ran, past the Mayor, to the vault, and turned the key.",
+      "startFrame": 852,
+      "endFrame": 949,
+      "startSec": 28.406,
+      "endSec": 31.622
+    },
+    {
+      "id": "twist_1",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "The vault burst open, and six years of color exploded over the town like a rainbow flood.",
+      "startFrame": 951,
+      "endFrame": 1063,
+      "startSec": 31.697,
+      "endSec": 35.438
+    },
+    {
+      "id": "twist_2",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "But Rosa stopped at one small box, hidden behind all the others, with the Mayor's name on it.",
+      "startFrame": 1065,
+      "endFrame": 1171,
+      "startSec": 35.513,
+      "endSec": 39.05
+    },
+    {
+      "id": "twist_3",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "Inside was a tiny painting. A little boy, a red balloon, and a smile as wide as the sky.",
+      "startFrame": 1174,
+      "endFrame": 1292,
+      "startSec": 39.125,
+      "endSec": 43.069
+    },
+    {
+      "id": "twist_4",
+      "scene": "twist",
+      "speaker": "rosa",
+      "text": "Sir, you painted this. You banned the thing you loved most, because it hurt to see it.",
+      "startFrame": 1294,
+      "endFrame": 1384,
+      "startSec": 43.144,
+      "endSec": 46.124
+    },
+    {
+      "id": "finale_1",
+      "scene": "finale",
+      "speaker": "narrator",
+      "text": "The Mayor cried, and halfway down, his grey tears turned blue. He repealed the law on the spot.",
+      "startFrame": 1386,
+      "endFrame": 1502,
+      "startSec": 46.199,
+      "endSec": 50.068
+    },
+    {
+      "id": "finale_2",
+      "scene": "finale",
+      "speaker": "me",
+      "text": "The town got its colors back that day. His took a little longer. But they came.",
+      "startFrame": 1504,
+      "endFrame": 1593,
+      "startSec": 50.143,
+      "endSec": 53.115
+    }
+  ],
+  "captions": [
+    {
+      "text": "In this town,",
+      "startFrame": 5,
+      "endFrame": 21,
+      "highlight": false
+    },
+    {
+      "text": "color is",
+      "startFrame": 21,
+      "endFrame": 32,
+      "highlight": false
+    },
+    {
+      "text": "illegal. The",
+      "startFrame": 32,
+      "endFrame": 49,
+      "highlight": false
+    },
+    {
+      "text": "Mayor banned",
+      "startFrame": 49,
+      "endFrame": 65,
+      "highlight": false
+    },
+    {
+      "text": "every color",
+      "startFrame": 65,
+      "endFrame": 80,
+      "highlight": false
+    },
+    {
+      "text": "except grey,",
+      "startFrame": 80,
+      "endFrame": 97,
+      "highlight": false
+    },
+    {
+      "text": "six years",
+      "startFrame": 97,
+      "endFrame": 109,
+      "highlight": false
+    },
+    {
+      "text": "ago.",
+      "startFrame": 109,
+      "endFrame": 115,
+      "highlight": false
+    },
+    {
+      "text": "Grey coats!",
+      "startFrame": 118,
+      "endFrame": 131,
+      "highlight": false
+    },
+    {
+      "text": "Grey hats!",
+      "startFrame": 131,
+      "endFrame": 143,
+      "highlight": false
+    },
+    {
+      "text": "Anyone caught",
+      "startFrame": 143,
+      "endFrame": 159,
+      "highlight": false
+    },
+    {
+      "text": "with color",
+      "startFrame": 159,
+      "endFrame": 171,
+      "highlight": false
+    },
+    {
+      "text": "will answer",
+      "startFrame": 171,
+      "endFrame": 185,
+      "highlight": false
+    },
+    {
+      "text": "to",
+      "startFrame": 185,
+      "endFrame": 188,
+      "highlight": false
+    },
+    {
+      "text": "ME!",
+      "startFrame": 188,
+      "endFrame": 192,
+      "highlight": true
+    },
+    {
+      "text": "So we",
+      "startFrame": 194,
+      "endFrame": 200,
+      "highlight": false
+    },
+    {
+      "text": "wear grey,",
+      "startFrame": 200,
+      "endFrame": 213,
+      "highlight": false
+    },
+    {
+      "text": "paint grey,",
+      "startFrame": 213,
+      "endFrame": 227,
+      "highlight": false
+    },
+    {
+      "text": "and the Color",
+      "startFrame": 227,
+      "endFrame": 243,
+      "highlight": false
+    },
+    {
+      "text": "Police",
+      "startFrame": 243,
+      "endFrame": 252,
+      "highlight": false
+    },
+    {
+      "text": "confiscate",
+      "startFrame": 252,
+      "endFrame": 266,
+      "highlight": false
+    },
+    {
+      "text": "everything",
+      "startFrame": 266,
+      "endFrame": 281,
+      "highlight": false
+    },
+    {
+      "text": "bright.",
+      "startFrame": 281,
+      "endFrame": 291,
+      "highlight": false
+    },
+    {
+      "text": "Every",
+      "startFrame": 293,
+      "endFrame": 301,
+      "highlight": false
+    },
+    {
+      "text": "confiscated",
+      "startFrame": 301,
+      "endFrame": 319,
+      "highlight": false
+    },
+    {
+      "text": "color is",
+      "startFrame": 319,
+      "endFrame": 331,
+      "highlight": false
+    },
+    {
+      "text": "locked inside",
+      "startFrame": 331,
+      "endFrame": 350,
+      "highlight": false
+    },
+    {
+      "text": "the Mayor's",
+      "startFrame": 350,
+      "endFrame": 366,
+      "highlight": false
+    },
+    {
+      "text": "vault.",
+      "startFrame": 366,
+      "endFrame": 376,
+      "highlight": false
+    },
+    {
+      "text": "Rainbows, in",
+      "startFrame": 376,
+      "endFrame": 394,
+      "highlight": false
+    },
+    {
+      "text": "boxes, in",
+      "startFrame": 394,
+      "endFrame": 407,
+      "highlight": false
+    },
+    {
+      "text": "the dark.",
+      "startFrame": 407,
+      "endFrame": 420,
+      "highlight": false
+    },
+    {
+      "text": "But Officer Rosa",
+      "startFrame": 423,
+      "endFrame": 444,
+      "highlight": false
+    },
+    {
+      "text": "is Color Police,",
+      "startFrame": 444,
+      "endFrame": 465,
+      "highlight": false
+    },
+    {
+      "text": "and yesterday she",
+      "startFrame": 465,
+      "endFrame": 488,
+      "highlight": false
+    },
+    {
+      "text": "found the",
+      "startFrame": 488,
+      "endFrame": 500,
+      "highlight": false
+    },
+    {
+      "text": "last color",
+      "startFrame": 500,
+      "endFrame": 514,
+      "highlight": false
+    },
+    {
+      "text": "in town.",
+      "startFrame": 514,
+      "endFrame": 525,
+      "highlight": false
+    },
+    {
+      "text": "A little girl.",
+      "startFrame": 527,
+      "endFrame": 545,
+      "highlight": false
+    },
+    {
+      "text": "A rooftop. And",
+      "startFrame": 545,
+      "endFrame": 563,
+      "highlight": false
+    },
+    {
+      "text": "a red balloon,",
+      "startFrame": 563,
+      "endFrame": 581,
+      "highlight": false
+    },
+    {
+      "text": "the reddest red",
+      "startFrame": 581,
+      "endFrame": 600,
+      "highlight": false
+    },
+    {
+      "text": "I have",
+      "startFrame": 600,
+      "endFrame": 608,
+      "highlight": false
+    },
+    {
+      "text": "ever seen.",
+      "startFrame": 608,
+      "endFrame": 621,
+      "highlight": false
+    },
+    {
+      "text": "Officer Rosa!",
+      "startFrame": 624,
+      "endFrame": 640,
+      "highlight": false
+    },
+    {
+      "text": "That balloon",
+      "startFrame": 640,
+      "endFrame": 656,
+      "highlight": false
+    },
+    {
+      "text": "pops at",
+      "startFrame": 656,
+      "endFrame": 664,
+      "highlight": false
+    },
+    {
+      "text": "noon, in",
+      "startFrame": 664,
+      "endFrame": 674,
+      "highlight": false
+    },
+    {
+      "text": "the plaza, in",
+      "startFrame": 674,
+      "endFrame": 689,
+      "highlight": false
+    },
+    {
+      "text": "front of",
+      "startFrame": 689,
+      "endFrame": 699,
+      "highlight": false
+    },
+    {
+      "text": "everyone! That",
+      "startFrame": 699,
+      "endFrame": 717,
+      "highlight": false
+    },
+    {
+      "text": "is an",
+      "startFrame": 717,
+      "endFrame": 723,
+      "highlight": false
+    },
+    {
+      "text": "ORDER!",
+      "startFrame": 723,
+      "endFrame": 731,
+      "highlight": true
+    },
+    {
+      "text": "At noon, the",
+      "startFrame": 733,
+      "endFrame": 748,
+      "highlight": false
+    },
+    {
+      "text": "whole grey",
+      "startFrame": 748,
+      "endFrame": 762,
+      "highlight": false
+    },
+    {
+      "text": "town gathered.",
+      "startFrame": 762,
+      "endFrame": 781,
+      "highlight": false
+    },
+    {
+      "text": "Rosa held",
+      "startFrame": 781,
+      "endFrame": 793,
+      "highlight": false
+    },
+    {
+      "text": "the balloon. The",
+      "startFrame": 793,
+      "endFrame": 814,
+      "highlight": false
+    },
+    {
+      "text": "little girl",
+      "startFrame": 814,
+      "endFrame": 829,
+      "highlight": false
+    },
+    {
+      "text": "held her",
+      "startFrame": 829,
+      "endFrame": 839,
+      "highlight": false
+    },
+    {
+      "text": "breath.",
+      "startFrame": 839,
+      "endFrame": 850,
+      "highlight": false
+    },
+    {
+      "text": "Rosa looked",
+      "startFrame": 852,
+      "endFrame": 865,
+      "highlight": false
+    },
+    {
+      "text": "at the balloon.",
+      "startFrame": 865,
+      "endFrame": 882,
+      "highlight": false
+    },
+    {
+      "text": "Then she",
+      "startFrame": 882,
+      "endFrame": 891,
+      "highlight": false
+    },
+    {
+      "text": "ran, past",
+      "startFrame": 891,
+      "endFrame": 902,
+      "highlight": false
+    },
+    {
+      "text": "the Mayor, to",
+      "startFrame": 902,
+      "endFrame": 916,
+      "highlight": false
+    },
+    {
+      "text": "the vault, and",
+      "startFrame": 916,
+      "endFrame": 932,
+      "highlight": false
+    },
+    {
+      "text": "turned the",
+      "startFrame": 932,
+      "endFrame": 943,
+      "highlight": false
+    },
+    {
+      "text": "key.",
+      "startFrame": 943,
+      "endFrame": 949,
+      "highlight": false
+    },
+    {
+      "text": "The vault burst",
+      "startFrame": 951,
+      "endFrame": 971,
+      "highlight": false
+    },
+    {
+      "text": "open, and",
+      "startFrame": 971,
+      "endFrame": 983,
+      "highlight": false
+    },
+    {
+      "text": "six years",
+      "startFrame": 983,
+      "endFrame": 995,
+      "highlight": false
+    },
+    {
+      "text": "of color exploded",
+      "startFrame": 995,
+      "endFrame": 1019,
+      "highlight": false
+    },
+    {
+      "text": "over the",
+      "startFrame": 1019,
+      "endFrame": 1029,
+      "highlight": false
+    },
+    {
+      "text": "town like",
+      "startFrame": 1029,
+      "endFrame": 1042,
+      "highlight": false
+    },
+    {
+      "text": "a rainbow flood.",
+      "startFrame": 1042,
+      "endFrame": 1063,
+      "highlight": false
+    },
+    {
+      "text": "But Rosa stopped",
+      "startFrame": 1065,
+      "endFrame": 1085,
+      "highlight": false
+    },
+    {
+      "text": "at one small",
+      "startFrame": 1085,
+      "endFrame": 1099,
+      "highlight": false
+    },
+    {
+      "text": "box, hidden",
+      "startFrame": 1099,
+      "endFrame": 1113,
+      "highlight": false
+    },
+    {
+      "text": "behind all",
+      "startFrame": 1113,
+      "endFrame": 1125,
+      "highlight": false
+    },
+    {
+      "text": "the others, with",
+      "startFrame": 1125,
+      "endFrame": 1145,
+      "highlight": false
+    },
+    {
+      "text": "the Mayor's name",
+      "startFrame": 1145,
+      "endFrame": 1165,
+      "highlight": false
+    },
+    {
+      "text": "on it.",
+      "startFrame": 1165,
+      "endFrame": 1171,
+      "highlight": false
+    },
+    {
+      "text": "Inside was",
+      "startFrame": 1174,
+      "endFrame": 1189,
+      "highlight": false
+    },
+    {
+      "text": "a tiny painting.",
+      "startFrame": 1189,
+      "endFrame": 1213,
+      "highlight": false
+    },
+    {
+      "text": "A little boy,",
+      "startFrame": 1213,
+      "endFrame": 1231,
+      "highlight": false
+    },
+    {
+      "text": "a red balloon,",
+      "startFrame": 1231,
+      "endFrame": 1252,
+      "highlight": false
+    },
+    {
+      "text": "and a smile",
+      "startFrame": 1252,
+      "endFrame": 1267,
+      "highlight": false
+    },
+    {
+      "text": "as wide",
+      "startFrame": 1267,
+      "endFrame": 1277,
+      "highlight": false
+    },
+    {
+      "text": "as the",
+      "startFrame": 1277,
+      "endFrame": 1285,
+      "highlight": false
+    },
+    {
+      "text": "sky.",
+      "startFrame": 1285,
+      "endFrame": 1292,
+      "highlight": false
+    },
+    {
+      "text": "Sir, you",
+      "startFrame": 1294,
+      "endFrame": 1303,
+      "highlight": false
+    },
+    {
+      "text": "painted this.",
+      "startFrame": 1303,
+      "endFrame": 1319,
+      "highlight": false
+    },
+    {
+      "text": "You banned",
+      "startFrame": 1319,
+      "endFrame": 1330,
+      "highlight": false
+    },
+    {
+      "text": "the thing you",
+      "startFrame": 1330,
+      "endFrame": 1344,
+      "highlight": false
+    },
+    {
+      "text": "loved most,",
+      "startFrame": 1344,
+      "endFrame": 1357,
+      "highlight": false
+    },
+    {
+      "text": "because it",
+      "startFrame": 1357,
+      "endFrame": 1368,
+      "highlight": false
+    },
+    {
+      "text": "hurt to",
+      "startFrame": 1368,
+      "endFrame": 1376,
+      "highlight": false
+    },
+    {
+      "text": "see it.",
+      "startFrame": 1376,
+      "endFrame": 1384,
+      "highlight": false
+    },
+    {
+      "text": "The Mayor cried,",
+      "startFrame": 1386,
+      "endFrame": 1407,
+      "highlight": false
+    },
+    {
+      "text": "and halfway down,",
+      "startFrame": 1407,
+      "endFrame": 1429,
+      "highlight": false
+    },
+    {
+      "text": "his grey tears",
+      "startFrame": 1429,
+      "endFrame": 1447,
+      "highlight": false
+    },
+    {
+      "text": "turned blue.",
+      "startFrame": 1447,
+      "endFrame": 1463,
+      "highlight": false
+    },
+    {
+      "text": "He repealed",
+      "startFrame": 1463,
+      "endFrame": 1478,
+      "highlight": false
+    },
+    {
+      "text": "the law on",
+      "startFrame": 1478,
+      "endFrame": 1490,
+      "highlight": false
+    },
+    {
+      "text": "the spot.",
+      "startFrame": 1490,
+      "endFrame": 1502,
+      "highlight": false
+    },
+    {
+      "text": "The town got",
+      "startFrame": 1504,
+      "endFrame": 1518,
+      "highlight": false
+    },
+    {
+      "text": "its colors",
+      "startFrame": 1518,
+      "endFrame": 1531,
+      "highlight": false
+    },
+    {
+      "text": "back that",
+      "startFrame": 1531,
+      "endFrame": 1542,
+      "highlight": false
+    },
+    {
+      "text": "day. His",
+      "startFrame": 1542,
+      "endFrame": 1552,
+      "highlight": false
+    },
+    {
+      "text": "took a",
+      "startFrame": 1552,
+      "endFrame": 1559,
+      "highlight": false
+    },
+    {
+      "text": "little longer.",
+      "startFrame": 1559,
+      "endFrame": 1577,
+      "highlight": false
+    },
+    {
+      "text": "But they came.",
+      "startFrame": 1577,
+      "endFrame": 1593,
+      "highlight": false
+    }
+  ]
+}
