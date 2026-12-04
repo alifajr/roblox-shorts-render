@@ -46,6 +46,11 @@ import {TheFadingShort, THE_FADING_DURATION} from './scenes/TheFadingShort';
 import {StreetlightSecretsShort, STREETLIGHT_SECRETS_DURATION} from './scenes/StreetlightSecretsShort';
 import {BirthdayThiefShort, BIRTHDAY_THIEF_DURATION} from './scenes/BirthdayThiefShort';
 import {LastTrainShort, LAST_TRAIN_DURATION} from './scenes/LastTrainShort';
+import {AntSugar3DShort, ANT_SUGAR_3D_DURATION} from './scenes/AntSugar3DShort';
+import {Cockroach3DShort, COCKROACH_3D_DURATION} from './scenes/Cockroach3DShort';
+import {Drip3DShort, DRIP_3D_DURATION} from './scenes/Drip3DShort';
+import {RedLight3DShort, RED_LIGHT_3D_DURATION} from './scenes/RedLight3DShort';
+import {Remote3DShort, REMOTE_3D_DURATION} from './scenes/Remote3DShort';
 import {RobloxShowcase} from './scenes/RobloxShowcase';
 import {ShowcaseOutfitsWide, ShowcaseStillsPortrait} from './scenes/ShowcaseStills';
 
@@ -416,6 +421,46 @@ export const RemotionRoot: React.FC = () => {
         id="LastTrainShort"
         component={LastTrainShort}
         durationInFrames={LAST_TRAIN_DURATION}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="AntSugar3DShort"
+        component={AntSugar3DShort}
+        durationInFrames={ANT_SUGAR_3D_DURATION}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Cockroach3DShort"
+        component={Cockroach3DShort}
+        durationInFrames={COCKROACH_3D_DURATION}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Drip3DShort"
+        component={Drip3DShort}
+        durationInFrames={DRIP_3D_DURATION}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="RedLight3DShort"
+        component={RedLight3DShort}
+        durationInFrames={RED_LIGHT_3D_DURATION}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Remote3DShort"
+        component={Remote3DShort}
+        durationInFrames={REMOTE_3D_DURATION}
         fps={30}
         width={1080}
         height={1920}

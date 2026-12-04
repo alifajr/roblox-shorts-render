@@ -1,0 +1,684 @@
+{
+ "fps": 30,
+ "durationInSeconds": 63.06,
+ "durationInFrames": 1892,
+ "lines": [
+  {
+   "id": "L01",
+   "beat": "hook",
+   "text": "He declared war on a lost remote, and within a week, his sofa had a search and rescue team.",
+   "startFrame": 3,
+   "endFrame": 133
+  },
+  {
+   "id": "L02",
+   "beat": "setting",
+   "text": "All he wanted was to change the channel.",
+   "startFrame": 135,
+   "endFrame": 188
+  },
+  {
+   "id": "L03",
+   "beat": "problem",
+   "text": "The remote vanished on Monday, somewhere between the sofa cushions and another dimension.",
+   "startFrame": 190,
+   "endFrame": 309
+  },
+  {
+   "id": "L04",
+   "beat": "beat1",
+   "text": "So he bought a universal remote the size of a paperback novel.",
+   "startFrame": 311,
+   "endFrame": 400
+  },
+  {
+   "id": "L05",
+   "beat": "beat1b",
+   "text": "It worked perfectly. Too perfectly. It controlled the TV, the air conditioner, and his neighbour's garage door.",
+   "startFrame": 402,
+   "endFrame": 563
+  },
+  {
+   "id": "L06",
+   "beat": "list",
+   "text": "He opened the garage. He closed the garage. He opened it again, just to be sure.",
+   "startFrame": 565,
+   "endFrame": 676
+  },
+  {
+   "id": "L07",
+   "beat": "beat2",
+   "text": "So he stuck a Bluetooth tracker on the back of the remote, so his phone could find it anywhere.",
+   "startFrame": 678,
+   "endFrame": 795
+  },
+  {
+   "id": "L08",
+   "beat": "calm",
+   "text": "And for one glorious evening, he changed channels like a king.",
+   "startFrame": 797,
+   "endFrame": 882
+  },
+  {
+   "id": "L09",
+   "beat": "beat3",
+   "text": "Then the tracker's battery died, and the remote slid into the one place trackers fear: under the sofa's wooden frame.",
+   "startFrame": 884,
+   "endFrame": 1045
+  },
+  {
+   "id": "L10",
+   "beat": "beat3b",
+   "text": "So he bought a second remote. Then a third, as a spare. Then a fourth, as a spare for the spare.",
+   "startFrame": 1047,
+   "endFrame": 1179
+  },
+  {
+   "id": "L11",
+   "beat": "snap",
+   "text": "By Friday, he owned eleven remotes, and every single one of them was missing.",
+   "startFrame": 1181,
+   "endFrame": 1288
+  },
+  {
+   "id": "L12",
+   "beat": "deadpan",
+   "text": "Luckily, he now had a remote for everything. Unluckily, 'everything' was currently living under the furniture.",
+   "startFrame": 1290,
+   "endFrame": 1433
+  },
+  {
+   "id": "L13",
+   "beat": "yousee",
+   "text": "You see, he was not losing remotes anymore. The sofa was collecting them, one by one, like rent.",
+   "startFrame": 1435,
+   "endFrame": 1573
+  },
+  {
+   "id": "L14",
+   "beat": "consequence",
+   "text": "So he did the only sensible thing left. He stood up, walked to the TV, and pressed the button like a caveman.",
+   "startFrame": 1575,
+   "endFrame": 1727
+  },
+  {
+   "id": "L15",
+   "beat": "callback",
+   "text": "That night, he found the original remote. It was in his hand. It had been there since Monday. He never stood a chance.",
+   "startFrame": 1729,
+   "endFrame": 1890
+  }
+ ],
+ "captions": [
+  {
+   "text": "He declared war",
+   "startFrame": 3,
+   "endFrame": 26,
+   "highlight": false
+  },
+  {
+   "text": "on a lost",
+   "startFrame": 26,
+   "endFrame": 40,
+   "highlight": false
+  },
+  {
+   "text": "remote, and within",
+   "startFrame": 40,
+   "endFrame": 67,
+   "highlight": false
+  },
+  {
+   "text": "a week, his",
+   "startFrame": 67,
+   "endFrame": 83,
+   "highlight": false
+  },
+  {
+   "text": "sofa had a",
+   "startFrame": 83,
+   "endFrame": 99,
+   "highlight": false
+  },
+  {
+   "text": "search and rescue",
+   "startFrame": 99,
+   "endFrame": 126,
+   "highlight": false
+  },
+  {
+   "text": "team.",
+   "startFrame": 126,
+   "endFrame": 133,
+   "highlight": false
+  },
+  {
+   "text": "All he wanted",
+   "startFrame": 135,
+   "endFrame": 153,
+   "highlight": false
+  },
+  {
+   "text": "was to change",
+   "startFrame": 153,
+   "endFrame": 171,
+   "highlight": false
+  },
+  {
+   "text": "the channel.",
+   "startFrame": 171,
+   "endFrame": 188,
+   "highlight": false
+  },
+  {
+   "text": "The remote vanished",
+   "startFrame": 190,
+   "endFrame": 217,
+   "highlight": false
+  },
+  {
+   "text": "on Monday, somewhere",
+   "startFrame": 217,
+   "endFrame": 244,
+   "highlight": false
+  },
+  {
+   "text": "between the sofa",
+   "startFrame": 244,
+   "endFrame": 266,
+   "highlight": false
+  },
+  {
+   "text": "cushions and another",
+   "startFrame": 266,
+   "endFrame": 295,
+   "highlight": false
+  },
+  {
+   "text": "dimension.",
+   "startFrame": 295,
+   "endFrame": 309,
+   "highlight": false
+  },
+  {
+   "text": "So he bought",
+   "startFrame": 311,
+   "endFrame": 328,
+   "highlight": false
+  },
+  {
+   "text": "a universal remote",
+   "startFrame": 328,
+   "endFrame": 357,
+   "highlight": false
+  },
+  {
+   "text": "the size of",
+   "startFrame": 357,
+   "endFrame": 373,
+   "highlight": false
+  },
+  {
+   "text": "a paperback novel.",
+   "startFrame": 373,
+   "endFrame": 400,
+   "highlight": false
+  },
+  {
+   "text": "It worked perfectly.",
+   "startFrame": 402,
+   "endFrame": 432,
+   "highlight": false
+  },
+  {
+   "text": "Too perfectly.",
+   "startFrame": 432,
+   "endFrame": 454,
+   "highlight": false
+  },
+  {
+   "text": "It controlled",
+   "startFrame": 454,
+   "endFrame": 475,
+   "highlight": false
+  },
+  {
+   "text": "the",
+   "startFrame": 475,
+   "endFrame": 481,
+   "highlight": false
+  },
+  {
+   "text": "TV,",
+   "startFrame": 481,
+   "endFrame": 484,
+   "highlight": true
+  },
+  {
+   "text": "the air conditioner,",
+   "startFrame": 484,
+   "endFrame": 514,
+   "highlight": false
+  },
+  {
+   "text": "and his neighbour's",
+   "startFrame": 514,
+   "endFrame": 545,
+   "highlight": false
+  },
+  {
+   "text": "garage door.",
+   "startFrame": 545,
+   "endFrame": 563,
+   "highlight": false
+  },
+  {
+   "text": "He opened the",
+   "startFrame": 565,
+   "endFrame": 585,
+   "highlight": false
+  },
+  {
+   "text": "garage. He closed",
+   "startFrame": 585,
+   "endFrame": 610,
+   "highlight": false
+  },
+  {
+   "text": "the garage. He",
+   "startFrame": 610,
+   "endFrame": 630,
+   "highlight": false
+  },
+  {
+   "text": "opened it again,",
+   "startFrame": 630,
+   "endFrame": 654,
+   "highlight": false
+  },
+  {
+   "text": "just to be",
+   "startFrame": 654,
+   "endFrame": 668,
+   "highlight": false
+  },
+  {
+   "text": "sure.",
+   "startFrame": 668,
+   "endFrame": 676,
+   "highlight": false
+  },
+  {
+   "text": "So he stuck",
+   "startFrame": 678,
+   "endFrame": 692,
+   "highlight": false
+  },
+  {
+   "text": "a Bluetooth tracker",
+   "startFrame": 692,
+   "endFrame": 719,
+   "highlight": false
+  },
+  {
+   "text": "on the back",
+   "startFrame": 719,
+   "endFrame": 733,
+   "highlight": false
+  },
+  {
+   "text": "of the remote,",
+   "startFrame": 733,
+   "endFrame": 750,
+   "highlight": false
+  },
+  {
+   "text": "so his phone",
+   "startFrame": 750,
+   "endFrame": 765,
+   "highlight": false
+  },
+  {
+   "text": "could find it",
+   "startFrame": 765,
+   "endFrame": 782,
+   "highlight": false
+  },
+  {
+   "text": "anywhere.",
+   "startFrame": 782,
+   "endFrame": 795,
+   "highlight": false
+  },
+  {
+   "text": "And for one",
+   "startFrame": 797,
+   "endFrame": 812,
+   "highlight": false
+  },
+  {
+   "text": "glorious evening,",
+   "startFrame": 812,
+   "endFrame": 837,
+   "highlight": false
+  },
+  {
+   "text": "he changed channels",
+   "startFrame": 837,
+   "endFrame": 865,
+   "highlight": false
+  },
+  {
+   "text": "like a king.",
+   "startFrame": 865,
+   "endFrame": 882,
+   "highlight": false
+  },
+  {
+   "text": "Then the tracker's",
+   "startFrame": 884,
+   "endFrame": 911,
+   "highlight": false
+  },
+  {
+   "text": "battery died,",
+   "startFrame": 911,
+   "endFrame": 930,
+   "highlight": false
+  },
+  {
+   "text": "and the remote",
+   "startFrame": 930,
+   "endFrame": 950,
+   "highlight": false
+  },
+  {
+   "text": "slid into the",
+   "startFrame": 950,
+   "endFrame": 969,
+   "highlight": false
+  },
+  {
+   "text": "one place trackers",
+   "startFrame": 969,
+   "endFrame": 996,
+   "highlight": false
+  },
+  {
+   "text": "fear: under the",
+   "startFrame": 996,
+   "endFrame": 1016,
+   "highlight": false
+  },
+  {
+   "text": "sofa's wooden",
+   "startFrame": 1016,
+   "endFrame": 1037,
+   "highlight": false
+  },
+  {
+   "text": "frame.",
+   "startFrame": 1037,
+   "endFrame": 1045,
+   "highlight": false
+  },
+  {
+   "text": "So he bought",
+   "startFrame": 1047,
+   "endFrame": 1065,
+   "highlight": false
+  },
+  {
+   "text": "a second remote.",
+   "startFrame": 1065,
+   "endFrame": 1089,
+   "highlight": false
+  },
+  {
+   "text": "Then a third,",
+   "startFrame": 1089,
+   "endFrame": 1108,
+   "highlight": false
+  },
+  {
+   "text": "as a spare.",
+   "startFrame": 1108,
+   "endFrame": 1124,
+   "highlight": false
+  },
+  {
+   "text": "Then a fourth,",
+   "startFrame": 1124,
+   "endFrame": 1144,
+   "highlight": false
+  },
+  {
+   "text": "as a spare",
+   "startFrame": 1144,
+   "endFrame": 1160,
+   "highlight": false
+  },
+  {
+   "text": "for the spare.",
+   "startFrame": 1160,
+   "endFrame": 1179,
+   "highlight": false
+  },
+  {
+   "text": "By Friday, he",
+   "startFrame": 1181,
+   "endFrame": 1199,
+   "highlight": false
+  },
+  {
+   "text": "owned eleven remotes,",
+   "startFrame": 1199,
+   "endFrame": 1230,
+   "highlight": false
+  },
+  {
+   "text": "and every single",
+   "startFrame": 1230,
+   "endFrame": 1255,
+   "highlight": false
+  },
+  {
+   "text": "one of them",
+   "startFrame": 1255,
+   "endFrame": 1271,
+   "highlight": false
+  },
+  {
+   "text": "was missing.",
+   "startFrame": 1271,
+   "endFrame": 1288,
+   "highlight": false
+  },
+  {
+   "text": "Luckily, he now",
+   "startFrame": 1290,
+   "endFrame": 1309,
+   "highlight": false
+  },
+  {
+   "text": "had a remote",
+   "startFrame": 1309,
+   "endFrame": 1326,
+   "highlight": false
+  },
+  {
+   "text": "for everything.",
+   "startFrame": 1326,
+   "endFrame": 1346,
+   "highlight": false
+  },
+  {
+   "text": "Unluckily, 'everything'",
+   "startFrame": 1346,
+   "endFrame": 1379,
+   "highlight": false
+  },
+  {
+   "text": "was currently",
+   "startFrame": 1379,
+   "endFrame": 1397,
+   "highlight": false
+  },
+  {
+   "text": "living under the",
+   "startFrame": 1397,
+   "endFrame": 1419,
+   "highlight": false
+  },
+  {
+   "text": "furniture.",
+   "startFrame": 1419,
+   "endFrame": 1433,
+   "highlight": false
+  },
+  {
+   "text": "You see, he",
+   "startFrame": 1435,
+   "endFrame": 1450,
+   "highlight": false
+  },
+  {
+   "text": "was not losing",
+   "startFrame": 1450,
+   "endFrame": 1472,
+   "highlight": false
+  },
+  {
+   "text": "remotes anymore.",
+   "startFrame": 1472,
+   "endFrame": 1498,
+   "highlight": false
+  },
+  {
+   "text": "The sofa was",
+   "startFrame": 1498,
+   "endFrame": 1517,
+   "highlight": false
+  },
+  {
+   "text": "collecting them,",
+   "startFrame": 1517,
+   "endFrame": 1543,
+   "highlight": false
+  },
+  {
+   "text": "one by one,",
+   "startFrame": 1543,
+   "endFrame": 1558,
+   "highlight": false
+  },
+  {
+   "text": "like rent.",
+   "startFrame": 1558,
+   "endFrame": 1573,
+   "highlight": false
+  },
+  {
+   "text": "So he did",
+   "startFrame": 1575,
+   "endFrame": 1588,
+   "highlight": false
+  },
+  {
+   "text": "the only sensible",
+   "startFrame": 1588,
+   "endFrame": 1615,
+   "highlight": false
+  },
+  {
+   "text": "thing left. He",
+   "startFrame": 1615,
+   "endFrame": 1634,
+   "highlight": false
+  },
+  {
+   "text": "stood up, walked",
+   "startFrame": 1634,
+   "endFrame": 1658,
+   "highlight": false
+  },
+  {
+   "text": "to the",
+   "startFrame": 1658,
+   "endFrame": 1666,
+   "highlight": false
+  },
+  {
+   "text": "TV,",
+   "startFrame": 1666,
+   "endFrame": 1670,
+   "highlight": true
+  },
+  {
+   "text": "and pressed the",
+   "startFrame": 1670,
+   "endFrame": 1693,
+   "highlight": false
+  },
+  {
+   "text": "button like a",
+   "startFrame": 1693,
+   "endFrame": 1715,
+   "highlight": false
+  },
+  {
+   "text": "caveman.",
+   "startFrame": 1715,
+   "endFrame": 1727,
+   "highlight": false
+  },
+  {
+   "text": "That night, he",
+   "startFrame": 1729,
+   "endFrame": 1749,
+   "highlight": false
+  },
+  {
+   "text": "found the original",
+   "startFrame": 1749,
+   "endFrame": 1776,
+   "highlight": false
+  },
+  {
+   "text": "remote. It was",
+   "startFrame": 1776,
+   "endFrame": 1796,
+   "highlight": false
+  },
+  {
+   "text": "in his hand.",
+   "startFrame": 1796,
+   "endFrame": 1811,
+   "highlight": false
+  },
+  {
+   "text": "It had been",
+   "startFrame": 1811,
+   "endFrame": 1827,
+   "highlight": false
+  },
+  {
+   "text": "there since Monday.",
+   "startFrame": 1827,
+   "endFrame": 1855,
+   "highlight": false
+  },
+  {
+   "text": "He never stood",
+   "startFrame": 1855,
+   "endFrame": 1876,
+   "highlight": false
+  },
+  {
+   "text": "a chance.",
+   "startFrame": 1876,
+   "endFrame": 1890,
+   "highlight": false
+  }
+ ]
+}

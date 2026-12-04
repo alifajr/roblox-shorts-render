@@ -1,0 +1,630 @@
+{
+ "fps": 30,
+ "durationInSeconds": 60.16,
+ "durationInFrames": 1805,
+ "lines": [
+  {
+   "id": "L01",
+   "beat": "hook",
+   "text": "He declared war on a blinking red light, and within a week, his router had its own bunker.",
+   "startFrame": 3,
+   "endFrame": 129
+  },
+  {
+   "id": "L02",
+   "beat": "setting",
+   "text": "All he wanted was to watch one film before bed.",
+   "startFrame": 131,
+   "endFrame": 197
+  },
+  {
+   "id": "L03",
+   "beat": "problem",
+   "text": "The router started blinking red on Monday. Not broken, exactly. Just blinking. Judging him.",
+   "startFrame": 199,
+   "endFrame": 333
+  },
+  {
+   "id": "L04",
+   "beat": "beat1",
+   "text": "So he covered the light with electrical tape.",
+   "startFrame": 335,
+   "endFrame": 391
+  },
+  {
+   "id": "L05",
+   "beat": "beat1b",
+   "text": "It worked perfectly. Too perfectly. The tape trapped the heat, the router overheated, and the Wi-Fi died completely.",
+   "startFrame": 393,
+   "endFrame": 558
+  },
+  {
+   "id": "L06",
+   "beat": "list",
+   "text": "He restarted it. He unplugged it. He held the reset button and whispered threats.",
+   "startFrame": 561,
+   "endFrame": 668
+  },
+  {
+   "id": "L07",
+   "beat": "beat2",
+   "text": "So he bought a second router, twice as expensive, with no red light at all.",
+   "startFrame": 670,
+   "endFrame": 775
+  },
+  {
+   "id": "L08",
+   "beat": "calm",
+   "text": "And for one glorious evening, the internet flew.",
+   "startFrame": 778,
+   "endFrame": 843
+  },
+  {
+   "id": "L09",
+   "beat": "beat3",
+   "text": "Then the new router updated itself at midnight and switched on a blue light bright enough to land planes.",
+   "startFrame": 845,
+   "endFrame": 982
+  },
+  {
+   "id": "L10",
+   "beat": "beat3b",
+   "text": "So he moved it into a cupboard. Then into a box. Then into a box inside the cupboard, just in case.",
+   "startFrame": 984,
+   "endFrame": 1131
+  },
+  {
+   "id": "L11",
+   "beat": "snap",
+   "text": "By Friday, the cupboard door glowed around the edges, like something radioactive was being stored for the government.",
+   "startFrame": 1133,
+   "endFrame": 1288
+  },
+  {
+   "id": "L12",
+   "beat": "deadpan",
+   "text": "Luckily, the red light was gone. Unluckily, the blue light had brought friends, and now the whole shelf blinked in formation.",
+   "startFrame": 1290,
+   "endFrame": 1459
+  },
+  {
+   "id": "L13",
+   "beat": "yousee",
+   "text": "You see, he was not fixing the Wi-Fi anymore. He was negotiating with a lighthouse.",
+   "startFrame": 1461,
+   "endFrame": 1580
+  },
+  {
+   "id": "L14",
+   "beat": "consequence",
+   "text": "So he did the only sensible thing left. He slept in an eye mask and downloaded his films at the office.",
+   "startFrame": 1582,
+   "endFrame": 1729
+  },
+  {
+   "id": "L15",
+   "beat": "callback",
+   "text": "Then the fridge started blinking. He never stood a chance.",
+   "startFrame": 1731,
+   "endFrame": 1803
+  }
+ ],
+ "captions": [
+  {
+   "text": "He declared war",
+   "startFrame": 3,
+   "endFrame": 26,
+   "highlight": false
+  },
+  {
+   "text": "on a blinking",
+   "startFrame": 26,
+   "endFrame": 47,
+   "highlight": false
+  },
+  {
+   "text": "red light, and",
+   "startFrame": 47,
+   "endFrame": 66,
+   "highlight": false
+  },
+  {
+   "text": "within a week,",
+   "startFrame": 66,
+   "endFrame": 87,
+   "highlight": false
+  },
+  {
+   "text": "his router had",
+   "startFrame": 87,
+   "endFrame": 108,
+   "highlight": false
+  },
+  {
+   "text": "its own bunker.",
+   "startFrame": 108,
+   "endFrame": 129,
+   "highlight": false
+  },
+  {
+   "text": "All he wanted",
+   "startFrame": 131,
+   "endFrame": 151,
+   "highlight": false
+  },
+  {
+   "text": "was to watch",
+   "startFrame": 151,
+   "endFrame": 169,
+   "highlight": false
+  },
+  {
+   "text": "one film before",
+   "startFrame": 169,
+   "endFrame": 192,
+   "highlight": false
+  },
+  {
+   "text": "bed.",
+   "startFrame": 192,
+   "endFrame": 197,
+   "highlight": false
+  },
+  {
+   "text": "The router started",
+   "startFrame": 199,
+   "endFrame": 228,
+   "highlight": false
+  },
+  {
+   "text": "blinking red on",
+   "startFrame": 228,
+   "endFrame": 252,
+   "highlight": false
+  },
+  {
+   "text": "Monday. Not broken,",
+   "startFrame": 252,
+   "endFrame": 280,
+   "highlight": false
+  },
+  {
+   "text": "exactly. Just",
+   "startFrame": 280,
+   "endFrame": 300,
+   "highlight": false
+  },
+  {
+   "text": "blinking. Judging",
+   "startFrame": 300,
+   "endFrame": 327,
+   "highlight": false
+  },
+  {
+   "text": "him.",
+   "startFrame": 327,
+   "endFrame": 333,
+   "highlight": false
+  },
+  {
+   "text": "So he covered",
+   "startFrame": 335,
+   "endFrame": 351,
+   "highlight": false
+  },
+  {
+   "text": "the light with",
+   "startFrame": 351,
+   "endFrame": 370,
+   "highlight": false
+  },
+  {
+   "text": "electrical tape.",
+   "startFrame": 370,
+   "endFrame": 391,
+   "highlight": false
+  },
+  {
+   "text": "It worked perfectly.",
+   "startFrame": 393,
+   "endFrame": 423,
+   "highlight": false
+  },
+  {
+   "text": "Too perfectly.",
+   "startFrame": 423,
+   "endFrame": 444,
+   "highlight": false
+  },
+  {
+   "text": "The tape trapped",
+   "startFrame": 444,
+   "endFrame": 469,
+   "highlight": false
+  },
+  {
+   "text": "the heat, the",
+   "startFrame": 469,
+   "endFrame": 487,
+   "highlight": false
+  },
+  {
+   "text": "router overheated,",
+   "startFrame": 487,
+   "endFrame": 516,
+   "highlight": false
+  },
+  {
+   "text": "and the Wi-Fi",
+   "startFrame": 516,
+   "endFrame": 533,
+   "highlight": false
+  },
+  {
+   "text": "died completely.",
+   "startFrame": 533,
+   "endFrame": 558,
+   "highlight": false
+  },
+  {
+   "text": "He restarted it.",
+   "startFrame": 561,
+   "endFrame": 582,
+   "highlight": false
+  },
+  {
+   "text": "He unplugged it.",
+   "startFrame": 582,
+   "endFrame": 604,
+   "highlight": false
+  },
+  {
+   "text": "He held the",
+   "startFrame": 604,
+   "endFrame": 619,
+   "highlight": false
+  },
+  {
+   "text": "reset button and",
+   "startFrame": 619,
+   "endFrame": 642,
+   "highlight": false
+  },
+  {
+   "text": "whispered threats.",
+   "startFrame": 642,
+   "endFrame": 668,
+   "highlight": false
+  },
+  {
+   "text": "So he bought",
+   "startFrame": 670,
+   "endFrame": 688,
+   "highlight": false
+  },
+  {
+   "text": "a second router,",
+   "startFrame": 688,
+   "endFrame": 713,
+   "highlight": false
+  },
+  {
+   "text": "twice as expensive,",
+   "startFrame": 713,
+   "endFrame": 742,
+   "highlight": false
+  },
+  {
+   "text": "with no red",
+   "startFrame": 742,
+   "endFrame": 758,
+   "highlight": false
+  },
+  {
+   "text": "light at all.",
+   "startFrame": 758,
+   "endFrame": 775,
+   "highlight": false
+  },
+  {
+   "text": "And for one",
+   "startFrame": 778,
+   "endFrame": 793,
+   "highlight": false
+  },
+  {
+   "text": "glorious evening,",
+   "startFrame": 793,
+   "endFrame": 818,
+   "highlight": false
+  },
+  {
+   "text": "the internet flew.",
+   "startFrame": 818,
+   "endFrame": 843,
+   "highlight": false
+  },
+  {
+   "text": "Then the new",
+   "startFrame": 845,
+   "endFrame": 861,
+   "highlight": false
+  },
+  {
+   "text": "router updated",
+   "startFrame": 861,
+   "endFrame": 881,
+   "highlight": false
+  },
+  {
+   "text": "itself at midnight",
+   "startFrame": 881,
+   "endFrame": 906,
+   "highlight": false
+  },
+  {
+   "text": "and switched on",
+   "startFrame": 906,
+   "endFrame": 927,
+   "highlight": false
+  },
+  {
+   "text": "a blue light",
+   "startFrame": 927,
+   "endFrame": 944,
+   "highlight": false
+  },
+  {
+   "text": "bright enough",
+   "startFrame": 944,
+   "endFrame": 963,
+   "highlight": false
+  },
+  {
+   "text": "to land planes.",
+   "startFrame": 963,
+   "endFrame": 982,
+   "highlight": false
+  },
+  {
+   "text": "So he moved",
+   "startFrame": 984,
+   "endFrame": 1001,
+   "highlight": false
+  },
+  {
+   "text": "it into a",
+   "startFrame": 1001,
+   "endFrame": 1016,
+   "highlight": false
+  },
+  {
+   "text": "cupboard. Then",
+   "startFrame": 1016,
+   "endFrame": 1039,
+   "highlight": false
+  },
+  {
+   "text": "into a box.",
+   "startFrame": 1039,
+   "endFrame": 1056,
+   "highlight": false
+  },
+  {
+   "text": "Then into a",
+   "startFrame": 1056,
+   "endFrame": 1075,
+   "highlight": false
+  },
+  {
+   "text": "box inside the",
+   "startFrame": 1075,
+   "endFrame": 1097,
+   "highlight": false
+  },
+  {
+   "text": "cupboard, just",
+   "startFrame": 1097,
+   "endFrame": 1120,
+   "highlight": false
+  },
+  {
+   "text": "in case.",
+   "startFrame": 1120,
+   "endFrame": 1131,
+   "highlight": false
+  },
+  {
+   "text": "By Friday, the",
+   "startFrame": 1133,
+   "endFrame": 1151,
+   "highlight": false
+  },
+  {
+   "text": "cupboard door",
+   "startFrame": 1151,
+   "endFrame": 1170,
+   "highlight": false
+  },
+  {
+   "text": "glowed around",
+   "startFrame": 1170,
+   "endFrame": 1189,
+   "highlight": false
+  },
+  {
+   "text": "the edges, like",
+   "startFrame": 1189,
+   "endFrame": 1208,
+   "highlight": false
+  },
+  {
+   "text": "something radioactive",
+   "startFrame": 1208,
+   "endFrame": 1240,
+   "highlight": false
+  },
+  {
+   "text": "was being stored",
+   "startFrame": 1240,
+   "endFrame": 1263,
+   "highlight": false
+  },
+  {
+   "text": "for the government.",
+   "startFrame": 1263,
+   "endFrame": 1288,
+   "highlight": false
+  },
+  {
+   "text": "Luckily, the red",
+   "startFrame": 1290,
+   "endFrame": 1312,
+   "highlight": false
+  },
+  {
+   "text": "light was gone.",
+   "startFrame": 1312,
+   "endFrame": 1333,
+   "highlight": false
+  },
+  {
+   "text": "Unluckily, the",
+   "startFrame": 1333,
+   "endFrame": 1353,
+   "highlight": false
+  },
+  {
+   "text": "blue light had",
+   "startFrame": 1353,
+   "endFrame": 1373,
+   "highlight": false
+  },
+  {
+   "text": "brought friends,",
+   "startFrame": 1373,
+   "endFrame": 1397,
+   "highlight": false
+  },
+  {
+   "text": "and now the",
+   "startFrame": 1397,
+   "endFrame": 1412,
+   "highlight": false
+  },
+  {
+   "text": "whole shelf blinked",
+   "startFrame": 1412,
+   "endFrame": 1440,
+   "highlight": false
+  },
+  {
+   "text": "in formation.",
+   "startFrame": 1440,
+   "endFrame": 1459,
+   "highlight": false
+  },
+  {
+   "text": "You see, he",
+   "startFrame": 1461,
+   "endFrame": 1475,
+   "highlight": false
+  },
+  {
+   "text": "was not fixing",
+   "startFrame": 1475,
+   "endFrame": 1497,
+   "highlight": false
+  },
+  {
+   "text": "the Wi-Fi anymore.",
+   "startFrame": 1497,
+   "endFrame": 1522,
+   "highlight": false
+  },
+  {
+   "text": "He was negotiating",
+   "startFrame": 1522,
+   "endFrame": 1551,
+   "highlight": false
+  },
+  {
+   "text": "with a lighthouse.",
+   "startFrame": 1551,
+   "endFrame": 1580,
+   "highlight": false
+  },
+  {
+   "text": "So he did",
+   "startFrame": 1582,
+   "endFrame": 1594,
+   "highlight": false
+  },
+  {
+   "text": "the only sensible",
+   "startFrame": 1594,
+   "endFrame": 1622,
+   "highlight": false
+  },
+  {
+   "text": "thing left. He",
+   "startFrame": 1622,
+   "endFrame": 1642,
+   "highlight": false
+  },
+  {
+   "text": "slept in an",
+   "startFrame": 1642,
+   "endFrame": 1658,
+   "highlight": false
+  },
+  {
+   "text": "eye mask and",
+   "startFrame": 1658,
+   "endFrame": 1676,
+   "highlight": false
+  },
+  {
+   "text": "downloaded his",
+   "startFrame": 1676,
+   "endFrame": 1700,
+   "highlight": false
+  },
+  {
+   "text": "films at the",
+   "startFrame": 1700,
+   "endFrame": 1718,
+   "highlight": false
+  },
+  {
+   "text": "office.",
+   "startFrame": 1718,
+   "endFrame": 1729,
+   "highlight": false
+  },
+  {
+   "text": "Then the fridge",
+   "startFrame": 1731,
+   "endFrame": 1750,
+   "highlight": false
+  },
+  {
+   "text": "started blinking.",
+   "startFrame": 1750,
+   "endFrame": 1773,
+   "highlight": false
+  },
+  {
+   "text": "He never stood",
+   "startFrame": 1773,
+   "endFrame": 1791,
+   "highlight": false
+  },
+  {
+   "text": "a chance.",
+   "startFrame": 1791,
+   "endFrame": 1803,
+   "highlight": false
+  }
+ ]
+}

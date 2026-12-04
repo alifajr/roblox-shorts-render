@@ -1,0 +1,654 @@
+{
+ "fps": 30,
+ "durationInSeconds": 59.34,
+ "durationInFrames": 1781,
+ "lines": [
+  {
+   "id": "L01",
+   "beat": "hook",
+   "text": "He declared war on a dripping tap, and within a week, his bedroom had a dam.",
+   "startFrame": 3,
+   "endFrame": 107
+  },
+  {
+   "id": "L02",
+   "beat": "setting",
+   "text": "All he wanted was eight hours of sleep.",
+   "startFrame": 109,
+   "endFrame": 157
+  },
+  {
+   "id": "L03",
+   "beat": "problem",
+   "text": "The tap started dripping on Monday night. One drip every four seconds. Exactly every four seconds.",
+   "startFrame": 159,
+   "endFrame": 305
+  },
+  {
+   "id": "L04",
+   "beat": "beat1",
+   "text": "So he put a sponge under the tap to catch the sound.",
+   "startFrame": 307,
+   "endFrame": 370
+  },
+  {
+   "id": "L05",
+   "beat": "beat1b",
+   "text": "It worked perfectly. Too perfectly. The sponge drank all night, swelled up, and by morning it had eaten the toothbrush.",
+   "startFrame": 373,
+   "endFrame": 535
+  },
+  {
+   "id": "L06",
+   "beat": "list",
+   "text": "He tried a towel. He tried a bucket. He tried sleeping with the pillow over both ears.",
+   "startFrame": 537,
+   "endFrame": 661
+  },
+  {
+   "id": "L07",
+   "beat": "beat2",
+   "text": "So he called a plumber, who tightened the tap with the strength of ten men.",
+   "startFrame": 663,
+   "endFrame": 755
+  },
+  {
+   "id": "L08",
+   "beat": "calm",
+   "text": "And for one glorious night, the flat was completely silent.",
+   "startFrame": 757,
+   "endFrame": 837
+  },
+  {
+   "id": "L09",
+   "beat": "beat3",
+   "text": "Then the pressure found a new exit, and the pipe inside the wall began to sing.",
+   "startFrame": 839,
+   "endFrame": 943
+  },
+  {
+   "id": "L10",
+   "beat": "beat3b",
+   "text": "So he padded the wall. Then he padded the floor. Then he padded the entire bathroom, just in case.",
+   "startFrame": 945,
+   "endFrame": 1082
+  },
+  {
+   "id": "L11",
+   "beat": "snap",
+   "text": "By Friday, the drip had moved inside the wall, where it echoed through the pipes like a drum in a cave.",
+   "startFrame": 1084,
+   "endFrame": 1221
+  },
+  {
+   "id": "L12",
+   "beat": "deadpan",
+   "text": "Luckily, the tap no longer dripped. Unluckily, his bedroom now had its own weather system of tiny, rhythmic thunder.",
+   "startFrame": 1223,
+   "endFrame": 1390
+  },
+  {
+   "id": "L13",
+   "beat": "yousee",
+   "text": "You see, he was not fixing a leak anymore. The leak had been promoted, from a drip to a percussion section.",
+   "startFrame": 1392,
+   "endFrame": 1534
+  },
+  {
+   "id": "L14",
+   "beat": "consequence",
+   "text": "So he did the only sensible thing left. He learned to sleep in rhythm, four seconds at a time.",
+   "startFrame": 1536,
+   "endFrame": 1664
+  },
+  {
+   "id": "L15",
+   "beat": "callback",
+   "text": "Then the tap in the kitchen started dripping too, in harmony. He never stood a chance.",
+   "startFrame": 1666,
+   "endFrame": 1778
+  }
+ ],
+ "captions": [
+  {
+   "text": "He declared war",
+   "startFrame": 3,
+   "endFrame": 25,
+   "highlight": false
+  },
+  {
+   "text": "on a dripping",
+   "startFrame": 25,
+   "endFrame": 46,
+   "highlight": false
+  },
+  {
+   "text": "tap, and within",
+   "startFrame": 46,
+   "endFrame": 66,
+   "highlight": false
+  },
+  {
+   "text": "a week, his",
+   "startFrame": 66,
+   "endFrame": 82,
+   "highlight": false
+  },
+  {
+   "text": "bedroom had a",
+   "startFrame": 82,
+   "endFrame": 102,
+   "highlight": false
+  },
+  {
+   "text": "dam.",
+   "startFrame": 102,
+   "endFrame": 107,
+   "highlight": false
+  },
+  {
+   "text": "All he wanted",
+   "startFrame": 109,
+   "endFrame": 126,
+   "highlight": false
+  },
+  {
+   "text": "was eight hours",
+   "startFrame": 126,
+   "endFrame": 146,
+   "highlight": false
+  },
+  {
+   "text": "of sleep.",
+   "startFrame": 146,
+   "endFrame": 157,
+   "highlight": false
+  },
+  {
+   "text": "The tap started",
+   "startFrame": 159,
+   "endFrame": 183,
+   "highlight": false
+  },
+  {
+   "text": "dripping on Monday",
+   "startFrame": 183,
+   "endFrame": 212,
+   "highlight": false
+  },
+  {
+   "text": "night. One drip",
+   "startFrame": 212,
+   "endFrame": 234,
+   "highlight": false
+  },
+  {
+   "text": "every four seconds.",
+   "startFrame": 234,
+   "endFrame": 263,
+   "highlight": false
+  },
+  {
+   "text": "Exactly every",
+   "startFrame": 263,
+   "endFrame": 285,
+   "highlight": false
+  },
+  {
+   "text": "four seconds.",
+   "startFrame": 285,
+   "endFrame": 305,
+   "highlight": false
+  },
+  {
+   "text": "So he put",
+   "startFrame": 307,
+   "endFrame": 318,
+   "highlight": false
+  },
+  {
+   "text": "a sponge under",
+   "startFrame": 318,
+   "endFrame": 338,
+   "highlight": false
+  },
+  {
+   "text": "the tap to",
+   "startFrame": 338,
+   "endFrame": 350,
+   "highlight": false
+  },
+  {
+   "text": "catch the sound.",
+   "startFrame": 350,
+   "endFrame": 370,
+   "highlight": false
+  },
+  {
+   "text": "It worked perfectly.",
+   "startFrame": 373,
+   "endFrame": 402,
+   "highlight": false
+  },
+  {
+   "text": "Too perfectly.",
+   "startFrame": 402,
+   "endFrame": 422,
+   "highlight": false
+  },
+  {
+   "text": "The sponge drank",
+   "startFrame": 422,
+   "endFrame": 446,
+   "highlight": false
+  },
+  {
+   "text": "all night, swelled",
+   "startFrame": 446,
+   "endFrame": 472,
+   "highlight": false
+  },
+  {
+   "text": "up, and by",
+   "startFrame": 472,
+   "endFrame": 484,
+   "highlight": false
+  },
+  {
+   "text": "morning it had",
+   "startFrame": 484,
+   "endFrame": 504,
+   "highlight": false
+  },
+  {
+   "text": "eaten the toothbrush.",
+   "startFrame": 504,
+   "endFrame": 535,
+   "highlight": false
+  },
+  {
+   "text": "He tried a",
+   "startFrame": 537,
+   "endFrame": 553,
+   "highlight": false
+  },
+  {
+   "text": "towel. He tried",
+   "startFrame": 553,
+   "endFrame": 575,
+   "highlight": false
+  },
+  {
+   "text": "a bucket. He",
+   "startFrame": 575,
+   "endFrame": 593,
+   "highlight": false
+  },
+  {
+   "text": "tried sleeping",
+   "startFrame": 593,
+   "endFrame": 616,
+   "highlight": false
+  },
+  {
+   "text": "with the pillow",
+   "startFrame": 616,
+   "endFrame": 640,
+   "highlight": false
+  },
+  {
+   "text": "over both ears.",
+   "startFrame": 640,
+   "endFrame": 661,
+   "highlight": false
+  },
+  {
+   "text": "So he called",
+   "startFrame": 663,
+   "endFrame": 679,
+   "highlight": false
+  },
+  {
+   "text": "a plumber, who",
+   "startFrame": 679,
+   "endFrame": 697,
+   "highlight": false
+  },
+  {
+   "text": "tightened the",
+   "startFrame": 697,
+   "endFrame": 715,
+   "highlight": false
+  },
+  {
+   "text": "tap with the",
+   "startFrame": 715,
+   "endFrame": 731,
+   "highlight": false
+  },
+  {
+   "text": "strength of ten",
+   "startFrame": 731,
+   "endFrame": 750,
+   "highlight": false
+  },
+  {
+   "text": "men.",
+   "startFrame": 750,
+   "endFrame": 755,
+   "highlight": false
+  },
+  {
+   "text": "And for one",
+   "startFrame": 757,
+   "endFrame": 772,
+   "highlight": false
+  },
+  {
+   "text": "glorious night,",
+   "startFrame": 772,
+   "endFrame": 794,
+   "highlight": false
+  },
+  {
+   "text": "the flat was",
+   "startFrame": 794,
+   "endFrame": 810,
+   "highlight": false
+  },
+  {
+   "text": "completely silent.",
+   "startFrame": 810,
+   "endFrame": 837,
+   "highlight": false
+  },
+  {
+   "text": "Then the pressure",
+   "startFrame": 839,
+   "endFrame": 864,
+   "highlight": false
+  },
+  {
+   "text": "found a new",
+   "startFrame": 864,
+   "endFrame": 880,
+   "highlight": false
+  },
+  {
+   "text": "exit, and the",
+   "startFrame": 880,
+   "endFrame": 897,
+   "highlight": false
+  },
+  {
+   "text": "pipe inside the",
+   "startFrame": 897,
+   "endFrame": 918,
+   "highlight": false
+  },
+  {
+   "text": "wall began to",
+   "startFrame": 918,
+   "endFrame": 936,
+   "highlight": false
+  },
+  {
+   "text": "sing.",
+   "startFrame": 936,
+   "endFrame": 943,
+   "highlight": false
+  },
+  {
+   "text": "So he padded",
+   "startFrame": 945,
+   "endFrame": 963,
+   "highlight": false
+  },
+  {
+   "text": "the wall. Then",
+   "startFrame": 963,
+   "endFrame": 983,
+   "highlight": false
+  },
+  {
+   "text": "he padded the",
+   "startFrame": 983,
+   "endFrame": 1003,
+   "highlight": false
+  },
+  {
+   "text": "floor. Then he",
+   "startFrame": 1003,
+   "endFrame": 1023,
+   "highlight": false
+  },
+  {
+   "text": "padded the entire",
+   "startFrame": 1023,
+   "endFrame": 1050,
+   "highlight": false
+  },
+  {
+   "text": "bathroom, just",
+   "startFrame": 1050,
+   "endFrame": 1071,
+   "highlight": false
+  },
+  {
+   "text": "in case.",
+   "startFrame": 1071,
+   "endFrame": 1082,
+   "highlight": false
+  },
+  {
+   "text": "By Friday, the",
+   "startFrame": 1084,
+   "endFrame": 1103,
+   "highlight": false
+  },
+  {
+   "text": "drip had moved",
+   "startFrame": 1103,
+   "endFrame": 1123,
+   "highlight": false
+  },
+  {
+   "text": "inside the wall,",
+   "startFrame": 1123,
+   "endFrame": 1144,
+   "highlight": false
+  },
+  {
+   "text": "where it echoed",
+   "startFrame": 1144,
+   "endFrame": 1166,
+   "highlight": false
+  },
+  {
+   "text": "through the pipes",
+   "startFrame": 1166,
+   "endFrame": 1191,
+   "highlight": false
+  },
+  {
+   "text": "like a drum",
+   "startFrame": 1191,
+   "endFrame": 1208,
+   "highlight": false
+  },
+  {
+   "text": "in a cave.",
+   "startFrame": 1208,
+   "endFrame": 1221,
+   "highlight": false
+  },
+  {
+   "text": "Luckily, the tap",
+   "startFrame": 1223,
+   "endFrame": 1246,
+   "highlight": false
+  },
+  {
+   "text": "no longer dripped.",
+   "startFrame": 1246,
+   "endFrame": 1273,
+   "highlight": false
+  },
+  {
+   "text": "Unluckily, his",
+   "startFrame": 1273,
+   "endFrame": 1295,
+   "highlight": false
+  },
+  {
+   "text": "bedroom now had",
+   "startFrame": 1295,
+   "endFrame": 1318,
+   "highlight": false
+  },
+  {
+   "text": "its own weather",
+   "startFrame": 1318,
+   "endFrame": 1341,
+   "highlight": false
+  },
+  {
+   "text": "system of tiny,",
+   "startFrame": 1341,
+   "endFrame": 1363,
+   "highlight": false
+  },
+  {
+   "text": "rhythmic thunder.",
+   "startFrame": 1363,
+   "endFrame": 1390,
+   "highlight": false
+  },
+  {
+   "text": "You see, he",
+   "startFrame": 1392,
+   "endFrame": 1405,
+   "highlight": false
+  },
+  {
+   "text": "was not fixing",
+   "startFrame": 1405,
+   "endFrame": 1425,
+   "highlight": false
+  },
+  {
+   "text": "a leak anymore.",
+   "startFrame": 1425,
+   "endFrame": 1446,
+   "highlight": false
+  },
+  {
+   "text": "The leak had",
+   "startFrame": 1446,
+   "endFrame": 1463,
+   "highlight": false
+  },
+  {
+   "text": "been promoted,",
+   "startFrame": 1463,
+   "endFrame": 1482,
+   "highlight": false
+  },
+  {
+   "text": "from a drip",
+   "startFrame": 1482,
+   "endFrame": 1499,
+   "highlight": false
+  },
+  {
+   "text": "to a percussion",
+   "startFrame": 1499,
+   "endFrame": 1522,
+   "highlight": false
+  },
+  {
+   "text": "section.",
+   "startFrame": 1522,
+   "endFrame": 1534,
+   "highlight": false
+  },
+  {
+   "text": "So he did",
+   "startFrame": 1536,
+   "endFrame": 1548,
+   "highlight": false
+  },
+  {
+   "text": "the only sensible",
+   "startFrame": 1548,
+   "endFrame": 1574,
+   "highlight": false
+  },
+  {
+   "text": "thing left. He",
+   "startFrame": 1574,
+   "endFrame": 1593,
+   "highlight": false
+  },
+  {
+   "text": "learned to sleep",
+   "startFrame": 1593,
+   "endFrame": 1617,
+   "highlight": false
+  },
+  {
+   "text": "in rhythm, four",
+   "startFrame": 1617,
+   "endFrame": 1638,
+   "highlight": false
+  },
+  {
+   "text": "seconds at a",
+   "startFrame": 1638,
+   "endFrame": 1657,
+   "highlight": false
+  },
+  {
+   "text": "time.",
+   "startFrame": 1657,
+   "endFrame": 1664,
+   "highlight": false
+  },
+  {
+   "text": "Then the tap",
+   "startFrame": 1666,
+   "endFrame": 1682,
+   "highlight": false
+  },
+  {
+   "text": "in the kitchen",
+   "startFrame": 1682,
+   "endFrame": 1702,
+   "highlight": false
+  },
+  {
+   "text": "started dripping",
+   "startFrame": 1702,
+   "endFrame": 1726,
+   "highlight": false
+  },
+  {
+   "text": "too, in harmony.",
+   "startFrame": 1726,
+   "endFrame": 1746,
+   "highlight": false
+  },
+  {
+   "text": "He never stood",
+   "startFrame": 1746,
+   "endFrame": 1765,
+   "highlight": false
+  },
+  {
+   "text": "a chance.",
+   "startFrame": 1765,
+   "endFrame": 1778,
+   "highlight": false
+  }
+ ]
+}

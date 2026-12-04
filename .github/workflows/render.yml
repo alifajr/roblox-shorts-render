@@ -55,6 +55,11 @@ on:
           - StreetlightSecretsShort
           - BirthdayThiefShort
           - LastTrainShort
+          - AntSugar3DShort
+          - Cockroach3DShort
+          - Drip3DShort
+          - RedLight3DShort
+          - Remote3DShort
       chunks:
         description: "Parallel pieces (more pieces = faster, 1 = single machine)"
         required: true

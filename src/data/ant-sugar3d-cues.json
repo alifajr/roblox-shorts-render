@@ -1,0 +1,660 @@
+{
+ "fps": 30,
+ "durationInSeconds": 58.04,
+ "durationInFrames": 1742,
+ "lines": [
+  {
+   "id": "L01",
+   "beat": "hook",
+   "text": "He declared war on forty ants, and within a week, his kitchen had a moat.",
+   "startFrame": 3,
+   "endFrame": 98
+  },
+  {
+   "id": "L02",
+   "beat": "setting",
+   "text": "All he wanted was two sugars in his morning tea.",
+   "startFrame": 100,
+   "endFrame": 161
+  },
+  {
+   "id": "L03",
+   "beat": "problem",
+   "text": "The ants found the sugar jar on Monday. By Tuesday, they had built a highway across his counter.",
+   "startFrame": 163,
+   "endFrame": 295
+  },
+  {
+   "id": "L04",
+   "beat": "beat1",
+   "text": "So he sealed the jar in a steel vault with a combination lock.",
+   "startFrame": 297,
+   "endFrame": 379
+  },
+  {
+   "id": "L05",
+   "beat": "beat1b",
+   "text": "It worked perfectly. Too perfectly. The ants could not get in, and at six in the morning, neither could he.",
+   "startFrame": 381,
+   "endFrame": 518
+  },
+  {
+   "id": "L06",
+   "beat": "list",
+   "text": "He tried the code. He tried the spare code. He tried hitting it with a spoon.",
+   "startFrame": 521,
+   "endFrame": 626
+  },
+  {
+   "id": "L07",
+   "beat": "beat2",
+   "text": "So he built a moat around the counter and filled it with water.",
+   "startFrame": 628,
+   "endFrame": 709
+  },
+  {
+   "id": "L08",
+   "beat": "calm",
+   "text": "And for one glorious morning, his tea was sweet and ant-free.",
+   "startFrame": 711,
+   "endFrame": 792
+  },
+  {
+   "id": "L09",
+   "beat": "beat3",
+   "text": "Then the ants built a bridge out of a spaghetti noodle and crossed in single file.",
+   "startFrame": 794,
+   "endFrame": 900
+  },
+  {
+   "id": "L10",
+   "beat": "beat3b",
+   "text": "So he widened the moat. Then he added a second moat. Then a tiny navy of paper boats, just in case.",
+   "startFrame": 902,
+   "endFrame": 1046
+  },
+  {
+   "id": "L11",
+   "beat": "snap",
+   "text": "By Friday, the ants had opened a ferry service and were charging the cockroaches for rides.",
+   "startFrame": 1048,
+   "endFrame": 1178
+  },
+  {
+   "id": "L12",
+   "beat": "deadpan",
+   "text": "Luckily, his kitchen was now completely ant-proof. Unluckily, it was also him-proof, and the sugar was on the far side of two moats.",
+   "startFrame": 1180,
+   "endFrame": 1370
+  },
+  {
+   "id": "L13",
+   "beat": "yousee",
+   "text": "You see, he was not defending the sugar from the ants anymore. He was defending the ants' new island from himself.",
+   "startFrame": 1372,
+   "endFrame": 1521
+  },
+  {
+   "id": "L14",
+   "beat": "consequence",
+   "text": "So he did the only sensible thing left. He drank his tea without sugar, standing in the hallway.",
+   "startFrame": 1523,
+   "endFrame": 1651
+  },
+  {
+   "id": "L15",
+   "beat": "callback",
+   "text": "The ants moved into the tea tin next. He never stood a chance.",
+   "startFrame": 1653,
+   "endFrame": 1739
+  }
+ ],
+ "captions": [
+  {
+   "text": "He declared war",
+   "startFrame": 3,
+   "endFrame": 24,
+   "highlight": false
+  },
+  {
+   "text": "on forty ants,",
+   "startFrame": 24,
+   "endFrame": 42,
+   "highlight": false
+  },
+  {
+   "text": "and within a",
+   "startFrame": 42,
+   "endFrame": 60,
+   "highlight": false
+  },
+  {
+   "text": "week, his kitchen",
+   "startFrame": 60,
+   "endFrame": 83,
+   "highlight": false
+  },
+  {
+   "text": "had a moat.",
+   "startFrame": 83,
+   "endFrame": 98,
+   "highlight": false
+  },
+  {
+   "text": "All he wanted",
+   "startFrame": 100,
+   "endFrame": 118,
+   "highlight": false
+  },
+  {
+   "text": "was two sugars",
+   "startFrame": 118,
+   "endFrame": 137,
+   "highlight": false
+  },
+  {
+   "text": "in his morning",
+   "startFrame": 137,
+   "endFrame": 156,
+   "highlight": false
+  },
+  {
+   "text": "tea.",
+   "startFrame": 156,
+   "endFrame": 161,
+   "highlight": false
+  },
+  {
+   "text": "The ants found",
+   "startFrame": 163,
+   "endFrame": 184,
+   "highlight": false
+  },
+  {
+   "text": "the sugar jar",
+   "startFrame": 184,
+   "endFrame": 203,
+   "highlight": false
+  },
+  {
+   "text": "on Monday. By",
+   "startFrame": 203,
+   "endFrame": 220,
+   "highlight": false
+  },
+  {
+   "text": "Tuesday, they",
+   "startFrame": 220,
+   "endFrame": 239,
+   "highlight": false
+  },
+  {
+   "text": "had built a",
+   "startFrame": 239,
+   "endFrame": 256,
+   "highlight": false
+  },
+  {
+   "text": "highway across",
+   "startFrame": 256,
+   "endFrame": 278,
+   "highlight": false
+  },
+  {
+   "text": "his counter.",
+   "startFrame": 278,
+   "endFrame": 295,
+   "highlight": false
+  },
+  {
+   "text": "So he sealed",
+   "startFrame": 297,
+   "endFrame": 313,
+   "highlight": false
+  },
+  {
+   "text": "the jar in",
+   "startFrame": 313,
+   "endFrame": 326,
+   "highlight": false
+  },
+  {
+   "text": "a steel vault",
+   "startFrame": 326,
+   "endFrame": 345,
+   "highlight": false
+  },
+  {
+   "text": "with a combination",
+   "startFrame": 345,
+   "endFrame": 373,
+   "highlight": false
+  },
+  {
+   "text": "lock.",
+   "startFrame": 373,
+   "endFrame": 379,
+   "highlight": false
+  },
+  {
+   "text": "It worked perfectly.",
+   "startFrame": 381,
+   "endFrame": 409,
+   "highlight": false
+  },
+  {
+   "text": "Too perfectly.",
+   "startFrame": 409,
+   "endFrame": 429,
+   "highlight": false
+  },
+  {
+   "text": "The ants could",
+   "startFrame": 429,
+   "endFrame": 449,
+   "highlight": false
+  },
+  {
+   "text": "not get in,",
+   "startFrame": 449,
+   "endFrame": 462,
+   "highlight": false
+  },
+  {
+   "text": "and at six",
+   "startFrame": 462,
+   "endFrame": 475,
+   "highlight": false
+  },
+  {
+   "text": "in the morning,",
+   "startFrame": 475,
+   "endFrame": 495,
+   "highlight": false
+  },
+  {
+   "text": "neither could",
+   "startFrame": 495,
+   "endFrame": 515,
+   "highlight": false
+  },
+  {
+   "text": "he.",
+   "startFrame": 515,
+   "endFrame": 518,
+   "highlight": false
+  },
+  {
+   "text": "He tried the",
+   "startFrame": 521,
+   "endFrame": 538,
+   "highlight": false
+  },
+  {
+   "text": "code. He tried",
+   "startFrame": 538,
+   "endFrame": 557,
+   "highlight": false
+  },
+  {
+   "text": "the spare code.",
+   "startFrame": 557,
+   "endFrame": 578,
+   "highlight": false
+  },
+  {
+   "text": "He tried hitting",
+   "startFrame": 578,
+   "endFrame": 603,
+   "highlight": false
+  },
+  {
+   "text": "it with a",
+   "startFrame": 603,
+   "endFrame": 617,
+   "highlight": false
+  },
+  {
+   "text": "spoon.",
+   "startFrame": 617,
+   "endFrame": 626,
+   "highlight": false
+  },
+  {
+   "text": "So he built",
+   "startFrame": 628,
+   "endFrame": 642,
+   "highlight": false
+  },
+  {
+   "text": "a moat around",
+   "startFrame": 642,
+   "endFrame": 661,
+   "highlight": false
+  },
+  {
+   "text": "the counter and",
+   "startFrame": 661,
+   "endFrame": 682,
+   "highlight": false
+  },
+  {
+   "text": "filled it with",
+   "startFrame": 682,
+   "endFrame": 701,
+   "highlight": false
+  },
+  {
+   "text": "water.",
+   "startFrame": 701,
+   "endFrame": 709,
+   "highlight": false
+  },
+  {
+   "text": "And for one",
+   "startFrame": 711,
+   "endFrame": 727,
+   "highlight": false
+  },
+  {
+   "text": "glorious morning,",
+   "startFrame": 727,
+   "endFrame": 752,
+   "highlight": false
+  },
+  {
+   "text": "his tea was",
+   "startFrame": 752,
+   "endFrame": 767,
+   "highlight": false
+  },
+  {
+   "text": "sweet and ant-free.",
+   "startFrame": 767,
+   "endFrame": 792,
+   "highlight": false
+  },
+  {
+   "text": "Then the ants",
+   "startFrame": 794,
+   "endFrame": 811,
+   "highlight": false
+  },
+  {
+   "text": "built a bridge",
+   "startFrame": 811,
+   "endFrame": 831,
+   "highlight": false
+  },
+  {
+   "text": "out of a",
+   "startFrame": 831,
+   "endFrame": 842,
+   "highlight": false
+  },
+  {
+   "text": "spaghetti noodle",
+   "startFrame": 842,
+   "endFrame": 866,
+   "highlight": false
+  },
+  {
+   "text": "and crossed in",
+   "startFrame": 866,
+   "endFrame": 884,
+   "highlight": false
+  },
+  {
+   "text": "single file.",
+   "startFrame": 884,
+   "endFrame": 900,
+   "highlight": false
+  },
+  {
+   "text": "So he widened",
+   "startFrame": 902,
+   "endFrame": 922,
+   "highlight": false
+  },
+  {
+   "text": "the moat. Then",
+   "startFrame": 922,
+   "endFrame": 943,
+   "highlight": false
+  },
+  {
+   "text": "he added a",
+   "startFrame": 943,
+   "endFrame": 960,
+   "highlight": false
+  },
+  {
+   "text": "second moat. Then",
+   "startFrame": 960,
+   "endFrame": 986,
+   "highlight": false
+  },
+  {
+   "text": "a tiny navy",
+   "startFrame": 986,
+   "endFrame": 1005,
+   "highlight": false
+  },
+  {
+   "text": "of paper boats,",
+   "startFrame": 1005,
+   "endFrame": 1027,
+   "highlight": false
+  },
+  {
+   "text": "just in case.",
+   "startFrame": 1027,
+   "endFrame": 1046,
+   "highlight": false
+  },
+  {
+   "text": "By Friday, the",
+   "startFrame": 1048,
+   "endFrame": 1067,
+   "highlight": false
+  },
+  {
+   "text": "ants had opened",
+   "startFrame": 1067,
+   "endFrame": 1089,
+   "highlight": false
+  },
+  {
+   "text": "a ferry service",
+   "startFrame": 1089,
+   "endFrame": 1114,
+   "highlight": false
+  },
+  {
+   "text": "and were charging",
+   "startFrame": 1114,
+   "endFrame": 1140,
+   "highlight": false
+  },
+  {
+   "text": "the cockroaches",
+   "startFrame": 1140,
+   "endFrame": 1164,
+   "highlight": false
+  },
+  {
+   "text": "for rides.",
+   "startFrame": 1164,
+   "endFrame": 1178,
+   "highlight": false
+  },
+  {
+   "text": "Luckily, his kitchen",
+   "startFrame": 1180,
+   "endFrame": 1211,
+   "highlight": false
+  },
+  {
+   "text": "was now completely",
+   "startFrame": 1211,
+   "endFrame": 1241,
+   "highlight": false
+  },
+  {
+   "text": "ant-proof. Unluckily,",
+   "startFrame": 1241,
+   "endFrame": 1272,
+   "highlight": false
+  },
+  {
+   "text": "it was also",
+   "startFrame": 1272,
+   "endFrame": 1289,
+   "highlight": false
+  },
+  {
+   "text": "him-proof, and",
+   "startFrame": 1289,
+   "endFrame": 1309,
+   "highlight": false
+  },
+  {
+   "text": "the sugar was",
+   "startFrame": 1309,
+   "endFrame": 1330,
+   "highlight": false
+  },
+  {
+   "text": "on the far",
+   "startFrame": 1330,
+   "endFrame": 1344,
+   "highlight": false
+  },
+  {
+   "text": "side of two",
+   "startFrame": 1344,
+   "endFrame": 1361,
+   "highlight": false
+  },
+  {
+   "text": "moats.",
+   "startFrame": 1361,
+   "endFrame": 1370,
+   "highlight": false
+  },
+  {
+   "text": "You see, he",
+   "startFrame": 1372,
+   "endFrame": 1385,
+   "highlight": false
+  },
+  {
+   "text": "was not defending",
+   "startFrame": 1385,
+   "endFrame": 1410,
+   "highlight": false
+  },
+  {
+   "text": "the sugar from",
+   "startFrame": 1410,
+   "endFrame": 1430,
+   "highlight": false
+  },
+  {
+   "text": "the ants anymore.",
+   "startFrame": 1430,
+   "endFrame": 1453,
+   "highlight": false
+  },
+  {
+   "text": "He was defending",
+   "startFrame": 1453,
+   "endFrame": 1475,
+   "highlight": false
+  },
+  {
+   "text": "the ants' new",
+   "startFrame": 1475,
+   "endFrame": 1493,
+   "highlight": false
+  },
+  {
+   "text": "island from himself.",
+   "startFrame": 1493,
+   "endFrame": 1521,
+   "highlight": false
+  },
+  {
+   "text": "So he did",
+   "startFrame": 1523,
+   "endFrame": 1535,
+   "highlight": false
+  },
+  {
+   "text": "the only sensible",
+   "startFrame": 1535,
+   "endFrame": 1560,
+   "highlight": false
+  },
+  {
+   "text": "thing left. He",
+   "startFrame": 1560,
+   "endFrame": 1579,
+   "highlight": false
+  },
+  {
+   "text": "drank his tea",
+   "startFrame": 1579,
+   "endFrame": 1597,
+   "highlight": false
+  },
+  {
+   "text": "without sugar,",
+   "startFrame": 1597,
+   "endFrame": 1617,
+   "highlight": false
+  },
+  {
+   "text": "standing in the",
+   "startFrame": 1617,
+   "endFrame": 1639,
+   "highlight": false
+  },
+  {
+   "text": "hallway.",
+   "startFrame": 1639,
+   "endFrame": 1651,
+   "highlight": false
+  },
+  {
+   "text": "The ants moved",
+   "startFrame": 1653,
+   "endFrame": 1674,
+   "highlight": false
+  },
+  {
+   "text": "into the tea",
+   "startFrame": 1674,
+   "endFrame": 1692,
+   "highlight": false
+  },
+  {
+   "text": "tin next. He",
+   "startFrame": 1692,
+   "endFrame": 1707,
+   "highlight": false
+  },
+  {
+   "text": "never stood a",
+   "startFrame": 1707,
+   "endFrame": 1728,
+   "highlight": false
+  },
+  {
+   "text": "chance.",
+   "startFrame": 1728,
+   "endFrame": 1739,
+   "highlight": false
+  }
+ ]
+}
