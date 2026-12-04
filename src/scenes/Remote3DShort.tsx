@@ -126,12 +126,12 @@ const CAM_KEYS: CamKey[] = [
   {frame: L('L06').endFrame, pos: [-2.2, 3.8, 7.4], lookAt: [-5.8, 2.4, -2.2], fov: 45},
   {frame: L('L07').endFrame, pos: [1.4, 3.4, 5.6], lookAt: [0.3, 1.6, 3.0], fov: 42},
   {frame: L('L08').endFrame, pos: [2.8, 4.6, 9.4], lookAt: [0, 2.4, 0.8], fov: 46},
-  {frame: L('L09').endFrame, pos: [1.2, 1.5, 8.2], lookAt: [0.2, 0.5, 0.8], fov: 47},
+  {frame: L('L09').endFrame, pos: [1.6, 2.6, 8.6], lookAt: [0.9, 0.6, 0.6], fov: 47},
   {frame: L('L10').startFrame + 44, pos: [2.0, 3.6, 6.4], lookAt: [0.2, 1.7, 3.0], fov: 43},
   {frame: L('L10').startFrame + 88, pos: [1.2, 3.5, 5.8], lookAt: [0.2, 1.7, 3.0], fov: 43},
   {frame: L('L10').endFrame, pos: [2.6, 3.8, 6.8], lookAt: [0.4, 1.8, 3.0], fov: 44},
   {frame: L('L11').endFrame, pos: [4.6, 5.2, 10.5], lookAt: [0, 2.0, 0.8], fov: 47},
-  {frame: L('L12').endFrame, pos: [0.8, 1.3, 7.6], lookAt: [0, 0.7, 0.2], fov: 47},
+  {frame: L('L12').endFrame, pos: [0.8, 2.4, 8.0], lookAt: [0, 0.6, 0.4], fov: 47},
   {frame: L('L13').endFrame, pos: [2.2, 4.0, 8.6], lookAt: [0.2, 2.2, 0.6], fov: 45},
   {frame: L('L14').endFrame, pos: [-2.6, 3.4, 7.8], lookAt: [-3.4, 2.6, -2.6], fov: 44},
   {frame: L('L15').startFrame + 60, pos: [1.6, 3.9, 7.2], lookAt: [0.3, 2.6, 1.4], fov: 44},
@@ -159,7 +159,7 @@ export const Remote3DShort: React.FC = () => {
   else if (beat('L06')) { face = 'mocking'; pose = 'point'; heroPos = [-1.2, 0, 1.6]; heroRot = -0.8; }
   else if (beat('L07')) { face = 'proud'; pose = 'hold'; heroPos = [1.6, 0, 1.6]; heroRot = -0.5; }
   else if (beat('L08')) { face = 'proud'; pose = 'armsCrossed'; heroPos = [0.2, 0, 1.7]; }
-  else if (beat('L09')) { face = 'scared'; pose = 'point'; heroPos = [3.4, 0, 2.6]; heroRot = -1.0; sweat = true; }
+  else if (beat('L09')) { face = 'scared'; pose = 'point'; heroPos = [2.9, 0, 2.8]; heroRot = -1.0; sweat = true; }
   else if (beat('L10')) { face = 'tired'; pose = 'hold'; heroPos = [1.8, 0, 1.2]; heroRot = -0.5; }
   else if (beat('L11')) { face = 'shocked'; pose = 'hold'; heroPos = [0.4, 0, 1.8]; }
   else if (beat('L12')) { face = 'deadpan'; pose = 'idle'; heroPos = [0, -3.05, -1.5]; }
@@ -214,7 +214,7 @@ export const Remote3DShort: React.FC = () => {
             </mesh>
           ))}
 
-        <CoffeeTable position={[0.2, 1.05, 3.4]} />
+        {!(beat('L09') || beat('L12')) && <CoffeeTable position={[0.2, 1.05, 3.4]} />}
         <TVProp position={[-0.6, 0, -4.4]} label={beat('L02') ? 'NEWS' : beat('L05') ? 'CH 9' : undefined} screenColor="#27436e" />
 
         {/* side table (L02) */}
@@ -377,7 +377,8 @@ export const Remote3DShort: React.FC = () => {
                 <meshStandardMaterial color="#4c4238" roughness={1} transparent opacity={0.75} />
               </mesh>
             ))}
-            <Remote position={[0.1, 0.22, 0.9]} rotation={[Math.PI / 2, 0, 1.2]} />
+            <Remote position={[0.1, 0.22, 1.15]} rotation={[Math.PI / 2, 0, 1.2]} />
+            <pointLight position={[0, 1.1, 2.4]} color="#ffd9a0" intensity={9} distance={9} />
             <mesh position={[0.42, 0.3, 0.72]}>
               <sphereGeometry args={[0.05, 8, 8]} />
               <meshBasicMaterial color="#2a2d33" toneMapped={false} />
@@ -421,13 +422,14 @@ export const Remote3DShort: React.FC = () => {
         {beat('L12') && (
           <>
             {[-2.6, -1.6, -0.6, 0.5, 1.5, 2.5].map((x, i) => (
-              <Remote key={i} position={[x, 0.24, 0.75]} rotation={[Math.PI / 2, 0, (i % 3) * 0.22]} ledOn={i === 3 && trackerOn} />
+              <Remote key={i} position={[x, 0.24, 1.1]} rotation={[Math.PI / 2, 0, (i % 3) * 0.22]} ledOn={i === 3 && trackerOn} />
             ))}
             {[-2.0, -0.1, 1.9].map((x, i) => (
-              <Remote key={`b${i}`} position={[x, 0.24, 1.65]} rotation={[Math.PI / 2, 0, -0.15 + i * 0.2]} />
+              <Remote key={`b${i}`} position={[x, 0.24, 1.85]} rotation={[Math.PI / 2, 0, -0.15 + i * 0.2]} />
             ))}
+            <pointLight position={[0, 1.1, 2.6]} color="#ffd9a0" intensity={10} distance={10} />
             {[-1.2, 0.8].map((x, i) => (
-              <mesh key={`c${i}`} position={[x, 0.16, 1.2]}>
+              <mesh key={`c${i}`} position={[x, 0.16, 1.45]}>
                 <sphereGeometry args={[0.09, 8, 8]} />
                 <meshStandardMaterial color="#c9a86a" roughness={1} />
               </mesh>
