@@ -1,0 +1,1289 @@
+{
+ "fps": 30,
+ "sampleRate": 24000,
+ "durationInSeconds": 99.904,
+ "durationInFrames": 2997,
+ "voice": "am_adam",
+ "baseSpeed": 1.02,
+ "pitchSpeedFactor": 1.35,
+ "beatTimings": [
+  {
+   "id": "hook_1",
+   "scene": "hook",
+   "speaker": "narrator",
+   "text": "In this world, your birthday steals. Every year, at midnight on your birthday, one year is taken from a stranger's life \u2014 and added to yours.",
+   "startFrame": 5,
+   "endFrame": 174,
+   "startSec": 0.167,
+   "endSec": 5.812
+  },
+  {
+   "id": "hook_2",
+   "scene": "hook",
+   "speaker": "narrator",
+   "text": "There is one way to stop it. Spend your birthday with your family, and the law takes nothing. Most people never miss. Ren missed six years in a row.",
+   "startFrame": 176,
+   "endFrame": 349,
+   "startSec": 5.878,
+   "endSec": 11.632
+  },
+  {
+   "id": "world_1",
+   "scene": "world",
+   "speaker": "narrator",
+   "text": "Ren was a street musician who played in a new city every month. His birthdays happened on tour buses, in hotel rooms, at parties full of people whose names he learned that evening.",
+   "startFrame": 351,
+   "endFrame": 572,
+   "startSec": 11.699,
+   "endSec": 19.072
+  },
+  {
+   "id": "world_2",
+   "scene": "world",
+   "speaker": "narrator",
+   "text": "Six birthdays away. Six years taken from somebody. Ren never asked who. It was easier not to ask.",
+   "startFrame": 574,
+   "endFrame": 704,
+   "startSec": 19.139,
+   "endSec": 23.459
+  },
+  {
+   "id": "stakes_1",
+   "scene": "stakes",
+   "speaker": "narrator",
+   "text": "His family stopped asking him to come home. His mother's messages got shorter. His little sister sent him a cake emoji and nothing else. Ren told himself they had stopped caring.",
+   "startFrame": 706,
+   "endFrame": 931,
+   "startSec": 23.525,
+   "endSec": 31.03
+  },
+  {
+   "id": "stakes_2",
+   "scene": "stakes",
+   "speaker": "narrator",
+   "text": "Then he came home for his grandfather's funeral, and he saw Mr. Park \u2014 the neighbor who taught him his first chords, who had raised him like a second son.",
+   "startFrame": 933,
+   "endFrame": 1111,
+   "startSec": 31.097,
+   "endSec": 37.033
+  },
+  {
+   "id": "stakes_3",
+   "scene": "stakes",
+   "speaker": "narrator",
+   "text": "Mr. Park had been seventy-nine for six years. That is what everyone said as a joke. Ren stopped laughing when he did the math. Six birthdays. Six years. All of them his.",
+   "startFrame": 1113,
+   "endFrame": 1327,
+   "startSec": 37.1,
+   "endSec": 44.226
+  },
+  {
+   "id": "climax_1",
+   "scene": "climax",
+   "speaker": "narrator",
+   "text": "Because the law is not random. The year is taken from whoever is thinking of you at midnight \u2014 and Mr. Park thought of Ren every single birthday, and set an alarm to do it.",
+   "startFrame": 1329,
+   "endFrame": 1537,
+   "startSec": 44.293,
+   "endSec": 51.221
+  },
+  {
+   "id": "climax_2",
+   "scene": "climax",
+   "speaker": "narrator",
+   "text": "In a drawer, Ren found the birthday cards Park had written and never sent. The last one said: 'Another year gone. Worth it. Play something loud.'",
+   "startFrame": 1539,
+   "endFrame": 1715,
+   "startSec": 51.287,
+   "endSec": 57.181
+  },
+  {
+   "id": "climax_3",
+   "scene": "climax",
+   "speaker": "narrator",
+   "text": "Ren's twenty-fifth birthday was in three days. And that week, Mr. Park's heart \u2014 asked to be eighty-five years old \u2014 finally gave out. The hospital gave him days.",
+   "startFrame": 1717,
+   "endFrame": 1926,
+   "startSec": 57.248,
+   "endSec": 64.185
+  },
+  {
+   "id": "climax_4",
+   "scene": "climax",
+   "speaker": "park",
+   "text": "Happy early birthday, son. Don't you dare come home just for an old man's alarm clock.",
+   "startFrame": 1928,
+   "endFrame": 2031,
+   "startSec": 64.252,
+   "endSec": 67.71
+  },
+  {
+   "id": "twist_1",
+   "scene": "twist",
+   "speaker": "narrator",
+   "text": "Ren understood the whole of it then. If he stayed away, midnight would come for the man who was thinking of him \u2014 and it would take the last year Mr. Park had.",
+   "startFrame": 2033,
+   "endFrame": 2217,
+   "startSec": 67.777,
+   "endSec": 73.896
+  },
+  {
+   "id": "twist_2",
+   "scene": "twist",
+   "speaker": "narrator",
+   "text": "So Ren did the one thing the law cannot argue with. At eleven fifty-eight on his birthday, the adoption papers were signed. Mr. Park was, in the eyes of the law, his grandfather.",
+   "startFrame": 2219,
+   "endFrame": 2444,
+   "startSec": 73.962,
+   "endSec": 81.482
+  },
+  {
+   "id": "finale_1",
+   "scene": "finale",
+   "speaker": "narrator",
+   "text": "Midnight came and went in a hospital room full of family \u2014 his mother, his sister, and his brand-new grandfather, holding the pen like a drumstick.",
+   "startFrame": 2446,
+   "endFrame": 2621,
+   "startSec": 81.549,
+   "endSec": 87.373
+  },
+  {
+   "id": "finale_2",
+   "scene": "finale",
+   "speaker": "narrator",
+   "text": "The law took nothing. For the first time in six years, Ren had a birthday that cost nobody anything \u2014 and he didn't gain a day.",
+   "startFrame": 2623,
+   "endFrame": 2775,
+   "startSec": 87.439,
+   "endSec": 92.515
+  },
+  {
+   "id": "finale_3",
+   "scene": "finale",
+   "speaker": "narrator",
+   "text": "Mr. Park turned eighty that spring. Really turned it. He says it's his favorite one so far \u2014 the first year nobody stole from him was the year he got a grandson.",
+   "startFrame": 2777,
+   "endFrame": 2980,
+   "startSec": 92.581,
+   "endSec": 99.337
+  }
+ ],
+ "captions": [
+  {
+   "text": "In this world,",
+   "startFrame": 5,
+   "endFrame": 23,
+   "highlight": false
+  },
+  {
+   "text": "your birthday",
+   "startFrame": 23,
+   "endFrame": 40,
+   "highlight": false
+  },
+  {
+   "text": "steals. Every",
+   "startFrame": 40,
+   "endFrame": 57,
+   "highlight": false
+  },
+  {
+   "text": "year, at",
+   "startFrame": 57,
+   "endFrame": 67,
+   "highlight": false
+  },
+  {
+   "text": "midnight on",
+   "startFrame": 67,
+   "endFrame": 81,
+   "highlight": false
+  },
+  {
+   "text": "your birthday,",
+   "startFrame": 81,
+   "endFrame": 99,
+   "highlight": false
+  },
+  {
+   "text": "one year is",
+   "startFrame": 99,
+   "endFrame": 113,
+   "highlight": false
+  },
+  {
+   "text": "taken from",
+   "startFrame": 113,
+   "endFrame": 126,
+   "highlight": false
+  },
+  {
+   "text": "a stranger's life",
+   "startFrame": 126,
+   "endFrame": 148,
+   "highlight": false
+  },
+  {
+   "text": "\u2014 and added",
+   "startFrame": 148,
+   "endFrame": 162,
+   "highlight": false
+  },
+  {
+   "text": "to yours.",
+   "startFrame": 162,
+   "endFrame": 174,
+   "highlight": false
+  },
+  {
+   "text": "There is",
+   "startFrame": 176,
+   "endFrame": 186,
+   "highlight": false
+  },
+  {
+   "text": "one way to",
+   "startFrame": 186,
+   "endFrame": 199,
+   "highlight": false
+  },
+  {
+   "text": "stop it.",
+   "startFrame": 199,
+   "endFrame": 209,
+   "highlight": false
+  },
+  {
+   "text": "Spend your",
+   "startFrame": 209,
+   "endFrame": 222,
+   "highlight": false
+  },
+  {
+   "text": "birthday with",
+   "startFrame": 222,
+   "endFrame": 238,
+   "highlight": false
+  },
+  {
+   "text": "your family,",
+   "startFrame": 238,
+   "endFrame": 254,
+   "highlight": false
+  },
+  {
+   "text": "and the law",
+   "startFrame": 254,
+   "endFrame": 268,
+   "highlight": false
+  },
+  {
+   "text": "takes nothing.",
+   "startFrame": 268,
+   "endFrame": 285,
+   "highlight": false
+  },
+  {
+   "text": "Most people",
+   "startFrame": 285,
+   "endFrame": 299,
+   "highlight": false
+  },
+  {
+   "text": "never miss.",
+   "startFrame": 299,
+   "endFrame": 313,
+   "highlight": false
+  },
+  {
+   "text": "Ren missed six",
+   "startFrame": 313,
+   "endFrame": 331,
+   "highlight": false
+  },
+  {
+   "text": "years in",
+   "startFrame": 331,
+   "endFrame": 341,
+   "highlight": false
+  },
+  {
+   "text": "a row.",
+   "startFrame": 341,
+   "endFrame": 349,
+   "highlight": false
+  },
+  {
+   "text": "Ren was a",
+   "startFrame": 351,
+   "endFrame": 363,
+   "highlight": false
+  },
+  {
+   "text": "street musician",
+   "startFrame": 363,
+   "endFrame": 383,
+   "highlight": false
+  },
+  {
+   "text": "who played in",
+   "startFrame": 383,
+   "endFrame": 400,
+   "highlight": false
+  },
+  {
+   "text": "a new city",
+   "startFrame": 400,
+   "endFrame": 413,
+   "highlight": false
+  },
+  {
+   "text": "every month.",
+   "startFrame": 413,
+   "endFrame": 429,
+   "highlight": false
+  },
+  {
+   "text": "His birthdays happened",
+   "startFrame": 429,
+   "endFrame": 458,
+   "highlight": false
+  },
+  {
+   "text": "on tour buses,",
+   "startFrame": 458,
+   "endFrame": 476,
+   "highlight": false
+  },
+  {
+   "text": "in hotel rooms,",
+   "startFrame": 476,
+   "endFrame": 496,
+   "highlight": false
+  },
+  {
+   "text": "at parties full",
+   "startFrame": 496,
+   "endFrame": 515,
+   "highlight": false
+  },
+  {
+   "text": "of people whose",
+   "startFrame": 515,
+   "endFrame": 535,
+   "highlight": false
+  },
+  {
+   "text": "names he",
+   "startFrame": 535,
+   "endFrame": 546,
+   "highlight": false
+  },
+  {
+   "text": "learned that",
+   "startFrame": 546,
+   "endFrame": 561,
+   "highlight": false
+  },
+  {
+   "text": "evening.",
+   "startFrame": 561,
+   "endFrame": 572,
+   "highlight": false
+  },
+  {
+   "text": "Six birthdays away.",
+   "startFrame": 574,
+   "endFrame": 601,
+   "highlight": false
+  },
+  {
+   "text": "Six years taken",
+   "startFrame": 601,
+   "endFrame": 623,
+   "highlight": false
+  },
+  {
+   "text": "from somebody.",
+   "startFrame": 623,
+   "endFrame": 643,
+   "highlight": false
+  },
+  {
+   "text": "Ren never asked",
+   "startFrame": 643,
+   "endFrame": 664,
+   "highlight": false
+  },
+  {
+   "text": "who. It",
+   "startFrame": 664,
+   "endFrame": 674,
+   "highlight": false
+  },
+  {
+   "text": "was easier not",
+   "startFrame": 674,
+   "endFrame": 694,
+   "highlight": false
+  },
+  {
+   "text": "to ask.",
+   "startFrame": 694,
+   "endFrame": 704,
+   "highlight": false
+  },
+  {
+   "text": "His family stopped",
+   "startFrame": 706,
+   "endFrame": 730,
+   "highlight": false
+  },
+  {
+   "text": "asking him",
+   "startFrame": 730,
+   "endFrame": 744,
+   "highlight": false
+  },
+  {
+   "text": "to come home.",
+   "startFrame": 744,
+   "endFrame": 761,
+   "highlight": false
+  },
+  {
+   "text": "His mother's messages",
+   "startFrame": 761,
+   "endFrame": 790,
+   "highlight": false
+  },
+  {
+   "text": "got shorter. His",
+   "startFrame": 790,
+   "endFrame": 811,
+   "highlight": false
+  },
+  {
+   "text": "little sister",
+   "startFrame": 811,
+   "endFrame": 829,
+   "highlight": false
+  },
+  {
+   "text": "sent him",
+   "startFrame": 829,
+   "endFrame": 839,
+   "highlight": false
+  },
+  {
+   "text": "a cake emoji",
+   "startFrame": 839,
+   "endFrame": 856,
+   "highlight": false
+  },
+  {
+   "text": "and nothing else.",
+   "startFrame": 856,
+   "endFrame": 878,
+   "highlight": false
+  },
+  {
+   "text": "Ren told himself",
+   "startFrame": 878,
+   "endFrame": 900,
+   "highlight": false
+  },
+  {
+   "text": "they had",
+   "startFrame": 900,
+   "endFrame": 911,
+   "highlight": false
+  },
+  {
+   "text": "stopped caring.",
+   "startFrame": 911,
+   "endFrame": 931,
+   "highlight": false
+  },
+  {
+   "text": "Then he",
+   "startFrame": 933,
+   "endFrame": 942,
+   "highlight": false
+  },
+  {
+   "text": "came home",
+   "startFrame": 942,
+   "endFrame": 953,
+   "highlight": false
+  },
+  {
+   "text": "for his grandfather's",
+   "startFrame": 953,
+   "endFrame": 979,
+   "highlight": false
+  },
+  {
+   "text": "funeral, and",
+   "startFrame": 979,
+   "endFrame": 994,
+   "highlight": false
+  },
+  {
+   "text": "he saw Mr.",
+   "startFrame": 994,
+   "endFrame": 1006,
+   "highlight": false
+  },
+  {
+   "text": "Park \u2014",
+   "startFrame": 1006,
+   "endFrame": 1014,
+   "highlight": false
+  },
+  {
+   "text": "the neighbor who",
+   "startFrame": 1014,
+   "endFrame": 1034,
+   "highlight": false
+  },
+  {
+   "text": "taught him",
+   "startFrame": 1034,
+   "endFrame": 1046,
+   "highlight": false
+  },
+  {
+   "text": "his first chords,",
+   "startFrame": 1046,
+   "endFrame": 1067,
+   "highlight": false
+  },
+  {
+   "text": "who had raised",
+   "startFrame": 1067,
+   "endFrame": 1085,
+   "highlight": false
+  },
+  {
+   "text": "him like a",
+   "startFrame": 1085,
+   "endFrame": 1097,
+   "highlight": false
+  },
+  {
+   "text": "second son.",
+   "startFrame": 1097,
+   "endFrame": 1111,
+   "highlight": false
+  },
+  {
+   "text": "Mr. Park had",
+   "startFrame": 1113,
+   "endFrame": 1129,
+   "highlight": false
+  },
+  {
+   "text": "been seventy-nine",
+   "startFrame": 1129,
+   "endFrame": 1153,
+   "highlight": false
+  },
+  {
+   "text": "for six years.",
+   "startFrame": 1153,
+   "endFrame": 1172,
+   "highlight": false
+  },
+  {
+   "text": "That is",
+   "startFrame": 1172,
+   "endFrame": 1181,
+   "highlight": false
+  },
+  {
+   "text": "what everyone",
+   "startFrame": 1181,
+   "endFrame": 1199,
+   "highlight": false
+  },
+  {
+   "text": "said as",
+   "startFrame": 1199,
+   "endFrame": 1208,
+   "highlight": false
+  },
+  {
+   "text": "a joke. Ren",
+   "startFrame": 1208,
+   "endFrame": 1223,
+   "highlight": false
+  },
+  {
+   "text": "stopped laughing",
+   "startFrame": 1223,
+   "endFrame": 1245,
+   "highlight": false
+  },
+  {
+   "text": "when he",
+   "startFrame": 1245,
+   "endFrame": 1255,
+   "highlight": false
+  },
+  {
+   "text": "did the math.",
+   "startFrame": 1255,
+   "endFrame": 1272,
+   "highlight": false
+  },
+  {
+   "text": "Six birthdays. Six",
+   "startFrame": 1272,
+   "endFrame": 1297,
+   "highlight": false
+  },
+  {
+   "text": "years. All",
+   "startFrame": 1297,
+   "endFrame": 1311,
+   "highlight": false
+  },
+  {
+   "text": "of them his.",
+   "startFrame": 1311,
+   "endFrame": 1327,
+   "highlight": false
+  },
+  {
+   "text": "Because the",
+   "startFrame": 1329,
+   "endFrame": 1343,
+   "highlight": false
+  },
+  {
+   "text": "law is not",
+   "startFrame": 1343,
+   "endFrame": 1357,
+   "highlight": false
+  },
+  {
+   "text": "random. The",
+   "startFrame": 1357,
+   "endFrame": 1371,
+   "highlight": false
+  },
+  {
+   "text": "year is",
+   "startFrame": 1371,
+   "endFrame": 1380,
+   "highlight": false
+  },
+  {
+   "text": "taken from",
+   "startFrame": 1380,
+   "endFrame": 1394,
+   "highlight": false
+  },
+  {
+   "text": "whoever is",
+   "startFrame": 1394,
+   "endFrame": 1407,
+   "highlight": false
+  },
+  {
+   "text": "thinking of",
+   "startFrame": 1407,
+   "endFrame": 1421,
+   "highlight": false
+  },
+  {
+   "text": "you at midnight",
+   "startFrame": 1421,
+   "endFrame": 1441,
+   "highlight": false
+  },
+  {
+   "text": "\u2014 and Mr.",
+   "startFrame": 1441,
+   "endFrame": 1453,
+   "highlight": false
+  },
+  {
+   "text": "Park thought",
+   "startFrame": 1453,
+   "endFrame": 1469,
+   "highlight": false
+  },
+  {
+   "text": "of Ren every",
+   "startFrame": 1469,
+   "endFrame": 1484,
+   "highlight": false
+  },
+  {
+   "text": "single birthday,",
+   "startFrame": 1484,
+   "endFrame": 1505,
+   "highlight": false
+  },
+  {
+   "text": "and set an",
+   "startFrame": 1505,
+   "endFrame": 1519,
+   "highlight": false
+  },
+  {
+   "text": "alarm to",
+   "startFrame": 1519,
+   "endFrame": 1529,
+   "highlight": false
+  },
+  {
+   "text": "do it.",
+   "startFrame": 1529,
+   "endFrame": 1537,
+   "highlight": false
+  },
+  {
+   "text": "In a drawer,",
+   "startFrame": 1539,
+   "endFrame": 1555,
+   "highlight": false
+  },
+  {
+   "text": "Ren found the",
+   "startFrame": 1555,
+   "endFrame": 1572,
+   "highlight": false
+  },
+  {
+   "text": "birthday cards",
+   "startFrame": 1572,
+   "endFrame": 1590,
+   "highlight": false
+  },
+  {
+   "text": "Park had",
+   "startFrame": 1590,
+   "endFrame": 1601,
+   "highlight": false
+  },
+  {
+   "text": "written and",
+   "startFrame": 1601,
+   "endFrame": 1615,
+   "highlight": false
+  },
+  {
+   "text": "never sent.",
+   "startFrame": 1615,
+   "endFrame": 1630,
+   "highlight": false
+  },
+  {
+   "text": "The last one",
+   "startFrame": 1630,
+   "endFrame": 1645,
+   "highlight": false
+  },
+  {
+   "text": "said: 'Another",
+   "startFrame": 1645,
+   "endFrame": 1664,
+   "highlight": false
+  },
+  {
+   "text": "year gone.",
+   "startFrame": 1664,
+   "endFrame": 1677,
+   "highlight": false
+  },
+  {
+   "text": "Worth it.",
+   "startFrame": 1677,
+   "endFrame": 1689,
+   "highlight": false
+  },
+  {
+   "text": "Play something",
+   "startFrame": 1689,
+   "endFrame": 1707,
+   "highlight": false
+  },
+  {
+   "text": "loud.'",
+   "startFrame": 1707,
+   "endFrame": 1715,
+   "highlight": false
+  },
+  {
+   "text": "Ren's twenty-fifth",
+   "startFrame": 1717,
+   "endFrame": 1742,
+   "highlight": false
+  },
+  {
+   "text": "birthday was",
+   "startFrame": 1742,
+   "endFrame": 1758,
+   "highlight": false
+  },
+  {
+   "text": "in three days.",
+   "startFrame": 1758,
+   "endFrame": 1778,
+   "highlight": false
+  },
+  {
+   "text": "And that week,",
+   "startFrame": 1778,
+   "endFrame": 1797,
+   "highlight": false
+  },
+  {
+   "text": "Mr. Park's heart",
+   "startFrame": 1797,
+   "endFrame": 1819,
+   "highlight": false
+  },
+  {
+   "text": "\u2014 asked to",
+   "startFrame": 1819,
+   "endFrame": 1832,
+   "highlight": false
+  },
+  {
+   "text": "be eighty-five years",
+   "startFrame": 1832,
+   "endFrame": 1860,
+   "highlight": false
+  },
+  {
+   "text": "old \u2014 finally",
+   "startFrame": 1860,
+   "endFrame": 1878,
+   "highlight": false
+  },
+  {
+   "text": "gave out.",
+   "startFrame": 1878,
+   "endFrame": 1890,
+   "highlight": false
+  },
+  {
+   "text": "The hospital gave",
+   "startFrame": 1890,
+   "endFrame": 1914,
+   "highlight": false
+  },
+  {
+   "text": "him days.",
+   "startFrame": 1914,
+   "endFrame": 1926,
+   "highlight": false
+  },
+  {
+   "text": "Happy early",
+   "startFrame": 1928,
+   "endFrame": 1942,
+   "highlight": false
+  },
+  {
+   "text": "birthday, son.",
+   "startFrame": 1942,
+   "endFrame": 1961,
+   "highlight": false
+  },
+  {
+   "text": "Don't you",
+   "startFrame": 1961,
+   "endFrame": 1972,
+   "highlight": false
+  },
+  {
+   "text": "dare come",
+   "startFrame": 1972,
+   "endFrame": 1984,
+   "highlight": false
+  },
+  {
+   "text": "home just",
+   "startFrame": 1984,
+   "endFrame": 1996,
+   "highlight": false
+  },
+  {
+   "text": "for an old",
+   "startFrame": 1996,
+   "endFrame": 2009,
+   "highlight": false
+  },
+  {
+   "text": "man's alarm",
+   "startFrame": 2009,
+   "endFrame": 2023,
+   "highlight": false
+  },
+  {
+   "text": "clock.",
+   "startFrame": 2023,
+   "endFrame": 2031,
+   "highlight": false
+  },
+  {
+   "text": "Ren understood the",
+   "startFrame": 2033,
+   "endFrame": 2055,
+   "highlight": false
+  },
+  {
+   "text": "whole of",
+   "startFrame": 2055,
+   "endFrame": 2065,
+   "highlight": false
+  },
+  {
+   "text": "it then. If",
+   "startFrame": 2065,
+   "endFrame": 2079,
+   "highlight": false
+  },
+  {
+   "text": "he stayed away,",
+   "startFrame": 2079,
+   "endFrame": 2098,
+   "highlight": false
+  },
+  {
+   "text": "midnight would",
+   "startFrame": 2098,
+   "endFrame": 2115,
+   "highlight": false
+  },
+  {
+   "text": "come for",
+   "startFrame": 2115,
+   "endFrame": 2125,
+   "highlight": false
+  },
+  {
+   "text": "the man who",
+   "startFrame": 2125,
+   "endFrame": 2139,
+   "highlight": false
+  },
+  {
+   "text": "was thinking of",
+   "startFrame": 2139,
+   "endFrame": 2157,
+   "highlight": false
+  },
+  {
+   "text": "him \u2014 and",
+   "startFrame": 2157,
+   "endFrame": 2169,
+   "highlight": false
+  },
+  {
+   "text": "it would take",
+   "startFrame": 2169,
+   "endFrame": 2185,
+   "highlight": false
+  },
+  {
+   "text": "the last year",
+   "startFrame": 2185,
+   "endFrame": 2201,
+   "highlight": false
+  },
+  {
+   "text": "Mr. Park had.",
+   "startFrame": 2201,
+   "endFrame": 2217,
+   "highlight": false
+  },
+  {
+   "text": "So Ren did",
+   "startFrame": 2219,
+   "endFrame": 2232,
+   "highlight": false
+  },
+  {
+   "text": "the one thing",
+   "startFrame": 2232,
+   "endFrame": 2250,
+   "highlight": false
+  },
+  {
+   "text": "the law cannot",
+   "startFrame": 2250,
+   "endFrame": 2269,
+   "highlight": false
+  },
+  {
+   "text": "argue with.",
+   "startFrame": 2269,
+   "endFrame": 2284,
+   "highlight": false
+  },
+  {
+   "text": "At eleven fifty-eight",
+   "startFrame": 2284,
+   "endFrame": 2312,
+   "highlight": false
+  },
+  {
+   "text": "on his birthday,",
+   "startFrame": 2312,
+   "endFrame": 2334,
+   "highlight": false
+  },
+  {
+   "text": "the adoption papers",
+   "startFrame": 2334,
+   "endFrame": 2359,
+   "highlight": false
+  },
+  {
+   "text": "were signed.",
+   "startFrame": 2359,
+   "endFrame": 2375,
+   "highlight": false
+  },
+  {
+   "text": "Mr. Park was,",
+   "startFrame": 2375,
+   "endFrame": 2393,
+   "highlight": false
+  },
+  {
+   "text": "in the eyes",
+   "startFrame": 2393,
+   "endFrame": 2408,
+   "highlight": false
+  },
+  {
+   "text": "of the law,",
+   "startFrame": 2408,
+   "endFrame": 2422,
+   "highlight": false
+  },
+  {
+   "text": "his grandfather.",
+   "startFrame": 2422,
+   "endFrame": 2444,
+   "highlight": false
+  },
+  {
+   "text": "Midnight came",
+   "startFrame": 2446,
+   "endFrame": 2463,
+   "highlight": false
+  },
+  {
+   "text": "and went in",
+   "startFrame": 2463,
+   "endFrame": 2477,
+   "highlight": false
+  },
+  {
+   "text": "a hospital room",
+   "startFrame": 2477,
+   "endFrame": 2496,
+   "highlight": false
+  },
+  {
+   "text": "full of",
+   "startFrame": 2496,
+   "endFrame": 2505,
+   "highlight": false
+  },
+  {
+   "text": "family \u2014",
+   "startFrame": 2505,
+   "endFrame": 2515,
+   "highlight": false
+  },
+  {
+   "text": "his mother, his",
+   "startFrame": 2515,
+   "endFrame": 2534,
+   "highlight": false
+  },
+  {
+   "text": "sister, and",
+   "startFrame": 2534,
+   "endFrame": 2548,
+   "highlight": false
+  },
+  {
+   "text": "his brand-new grandfather,",
+   "startFrame": 2548,
+   "endFrame": 2581,
+   "highlight": false
+  },
+  {
+   "text": "holding the",
+   "startFrame": 2581,
+   "endFrame": 2595,
+   "highlight": false
+  },
+  {
+   "text": "pen like a",
+   "startFrame": 2595,
+   "endFrame": 2608,
+   "highlight": false
+  },
+  {
+   "text": "drumstick.",
+   "startFrame": 2608,
+   "endFrame": 2621,
+   "highlight": false
+  },
+  {
+   "text": "The law took",
+   "startFrame": 2623,
+   "endFrame": 2639,
+   "highlight": false
+  },
+  {
+   "text": "nothing. For",
+   "startFrame": 2639,
+   "endFrame": 2654,
+   "highlight": false
+  },
+  {
+   "text": "the first time",
+   "startFrame": 2654,
+   "endFrame": 2672,
+   "highlight": false
+  },
+  {
+   "text": "in six years,",
+   "startFrame": 2672,
+   "endFrame": 2689,
+   "highlight": false
+  },
+  {
+   "text": "Ren had a",
+   "startFrame": 2689,
+   "endFrame": 2701,
+   "highlight": false
+  },
+  {
+   "text": "birthday that",
+   "startFrame": 2701,
+   "endFrame": 2718,
+   "highlight": false
+  },
+  {
+   "text": "cost nobody",
+   "startFrame": 2718,
+   "endFrame": 2732,
+   "highlight": false
+  },
+  {
+   "text": "anything \u2014",
+   "startFrame": 2732,
+   "endFrame": 2745,
+   "highlight": false
+  },
+  {
+   "text": "and he didn't",
+   "startFrame": 2745,
+   "endFrame": 2762,
+   "highlight": false
+  },
+  {
+   "text": "gain a",
+   "startFrame": 2762,
+   "endFrame": 2770,
+   "highlight": false
+  },
+  {
+   "text": "day.",
+   "startFrame": 2770,
+   "endFrame": 2775,
+   "highlight": false
+  },
+  {
+   "text": "Mr. Park turned",
+   "startFrame": 2777,
+   "endFrame": 2797,
+   "highlight": false
+  },
+  {
+   "text": "eighty that",
+   "startFrame": 2797,
+   "endFrame": 2812,
+   "highlight": false
+  },
+  {
+   "text": "spring. Really",
+   "startFrame": 2812,
+   "endFrame": 2831,
+   "highlight": false
+  },
+  {
+   "text": "turned it.",
+   "startFrame": 2831,
+   "endFrame": 2845,
+   "highlight": false
+  },
+  {
+   "text": "He says it's",
+   "startFrame": 2845,
+   "endFrame": 2861,
+   "highlight": false
+  },
+  {
+   "text": "his favorite one",
+   "startFrame": 2861,
+   "endFrame": 2883,
+   "highlight": false
+  },
+  {
+   "text": "so far \u2014",
+   "startFrame": 2883,
+   "endFrame": 2894,
+   "highlight": false
+  },
+  {
+   "text": "the first year",
+   "startFrame": 2894,
+   "endFrame": 2913,
+   "highlight": false
+  },
+  {
+   "text": "nobody stole",
+   "startFrame": 2913,
+   "endFrame": 2930,
+   "highlight": false
+  },
+  {
+   "text": "from him",
+   "startFrame": 2930,
+   "endFrame": 2940,
+   "highlight": false
+  },
+  {
+   "text": "was the year",
+   "startFrame": 2940,
+   "endFrame": 2957,
+   "highlight": false
+  },
+  {
+   "text": "he got a",
+   "startFrame": 2957,
+   "endFrame": 2968,
+   "highlight": false
+  },
+  {
+   "text": "grandson.",
+   "startFrame": 2968,
+   "endFrame": 2980,
+   "highlight": false
+  }
+ ]
+}

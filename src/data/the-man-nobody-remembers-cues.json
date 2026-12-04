@@ -1,0 +1,777 @@
+{
+ "fps": 30,
+ "sampleRate": 24000,
+ "durationInSeconds": 88.6,
+ "durationInFrames": 2658,
+ "voice": "am_adam",
+ "baseSpeed": 1.02,
+ "pitchSpeedFactor": 1.35,
+ "captions": [
+  {
+   "text": "In this world,",
+   "startFrame": 5,
+   "endFrame": 28,
+   "highlight": false
+  },
+  {
+   "text": "everyone leaves",
+   "startFrame": 28,
+   "endFrame": 53,
+   "highlight": false
+  },
+  {
+   "text": "glowing footprints",
+   "startFrame": 53,
+   "endFrame": 83,
+   "highlight": true
+  },
+  {
+   "text": "behind them, everywhere",
+   "startFrame": 83,
+   "endFrame": 121,
+   "highlight": false
+  },
+  {
+   "text": "they walk.",
+   "startFrame": 121,
+   "endFrame": 138,
+   "highlight": false
+  },
+  {
+   "text": "And your footprints",
+   "startFrame": 140,
+   "endFrame": 169,
+   "highlight": true
+  },
+  {
+   "text": "fade as people",
+   "startFrame": 169,
+   "endFrame": 191,
+   "highlight": false
+  },
+  {
+   "text": "forget you. When",
+   "startFrame": 191,
+   "endFrame": 215,
+   "highlight": false
+  },
+  {
+   "text": "your last one",
+   "startFrame": 215,
+   "endFrame": 235,
+   "highlight": false
+  },
+  {
+   "text": "fades, it's like",
+   "startFrame": 235,
+   "endFrame": 260,
+   "highlight": false
+  },
+  {
+   "text": "you were never",
+   "startFrame": 260,
+   "endFrame": 281,
+   "highlight": false
+  },
+  {
+   "text": "here at all.",
+   "startFrame": 281,
+   "endFrame": 300,
+   "highlight": false
+  },
+  {
+   "text": "The old man",
+   "startFrame": 302,
+   "endFrame": 322,
+   "highlight": false
+  },
+  {
+   "text": "across our street,",
+   "startFrame": 322,
+   "endFrame": 355,
+   "highlight": false
+  },
+  {
+   "text": "Mr. Ferris, has",
+   "startFrame": 355,
+   "endFrame": 382,
+   "highlight": false
+  },
+  {
+   "text": "almost no footprints",
+   "startFrame": 382,
+   "endFrame": 419,
+   "highlight": true
+  },
+  {
+   "text": "left. Just a",
+   "startFrame": 419,
+   "endFrame": 441,
+   "highlight": false
+  },
+  {
+   "text": "few dim ones,",
+   "startFrame": 441,
+   "endFrame": 465,
+   "highlight": false
+  },
+  {
+   "text": "circling his porch,",
+   "startFrame": 465,
+   "endFrame": 499,
+   "highlight": false
+  },
+  {
+   "text": "like a lighthouse",
+   "startFrame": 499,
+   "endFrame": 530,
+   "highlight": false
+  },
+  {
+   "text": "going dark.",
+   "startFrame": 530,
+   "endFrame": 550,
+   "highlight": false
+  },
+  {
+   "text": "Nobody visits",
+   "startFrame": 553,
+   "endFrame": 575,
+   "highlight": false
+  },
+  {
+   "text": "him. Kids say",
+   "startFrame": 575,
+   "endFrame": 598,
+   "highlight": false
+  },
+  {
+   "text": "he's grumpy. Grown-ups",
+   "startFrame": 598,
+   "endFrame": 636,
+   "highlight": false
+  },
+  {
+   "text": "say he likes",
+   "startFrame": 636,
+   "endFrame": 656,
+   "highlight": false
+  },
+  {
+   "text": "being alone. I",
+   "startFrame": 656,
+   "endFrame": 681,
+   "highlight": false
+  },
+  {
+   "text": "crossed the street",
+   "startFrame": 681,
+   "endFrame": 712,
+   "highlight": false
+  },
+  {
+   "text": "to avoid his",
+   "startFrame": 712,
+   "endFrame": 733,
+   "highlight": false
+  },
+  {
+   "text": "house, like everyone else.",
+   "startFrame": 733,
+   "endFrame": 778,
+   "highlight": false
+  },
+  {
+   "text": "His own porch",
+   "startFrame": 780,
+   "endFrame": 801,
+   "highlight": false
+  },
+  {
+   "text": "prints were so",
+   "startFrame": 801,
+   "endFrame": 823,
+   "highlight": false
+  },
+  {
+   "text": "faint you could",
+   "startFrame": 823,
+   "endFrame": 847,
+   "highlight": false
+  },
+  {
+   "text": "only see them",
+   "startFrame": 847,
+   "endFrame": 868,
+   "highlight": false
+  },
+  {
+   "text": "at midnight. I",
+   "startFrame": 868,
+   "endFrame": 891,
+   "highlight": false
+  },
+  {
+   "text": "know, because",
+   "startFrame": 891,
+   "endFrame": 911,
+   "highlight": false
+  },
+  {
+   "text": "that's when I",
+   "startFrame": 911,
+   "endFrame": 932,
+   "highlight": false
+  },
+  {
+   "text": "used to sneak looks.",
+   "startFrame": 932,
+   "endFrame": 965,
+   "highlight": false
+  },
+  {
+   "text": "But one footprint",
+   "startFrame": 967,
+   "endFrame": 995,
+   "highlight": true
+  },
+  {
+   "text": "of his still",
+   "startFrame": 995,
+   "endFrame": 1015,
+   "highlight": false
+  },
+  {
+   "text": "burns bright \u2014",
+   "startFrame": 1015,
+   "endFrame": 1038,
+   "highlight": false
+  },
+  {
+   "text": "on the crossing",
+   "startFrame": 1038,
+   "endFrame": 1063,
+   "highlight": false
+  },
+  {
+   "text": "outside my school.",
+   "startFrame": 1063,
+   "endFrame": 1093,
+   "highlight": false
+  },
+  {
+   "text": "Decades old, and",
+   "startFrame": 1093,
+   "endFrame": 1119,
+   "highlight": false
+  },
+  {
+   "text": "brighter than",
+   "startFrame": 1119,
+   "endFrame": 1141,
+   "highlight": false
+  },
+  {
+   "text": "prints made yesterday.",
+   "startFrame": 1141,
+   "endFrame": 1177,
+   "highlight": false
+  },
+  {
+   "text": "I asked my",
+   "startFrame": 1179,
+   "endFrame": 1197,
+   "highlight": false
+  },
+  {
+   "text": "mom about it.",
+   "startFrame": 1197,
+   "endFrame": 1221,
+   "highlight": false
+  },
+  {
+   "text": "She went quiet",
+   "startFrame": 1221,
+   "endFrame": 1246,
+   "highlight": false
+  },
+  {
+   "text": "for a long time.",
+   "startFrame": 1246,
+   "endFrame": 1274,
+   "highlight": false
+  },
+  {
+   "text": "Before you were",
+   "startFrame": 1277,
+   "endFrame": 1303,
+   "highlight": false
+  },
+  {
+   "text": "born, every child",
+   "startFrame": 1303,
+   "endFrame": 1333,
+   "highlight": false
+  },
+  {
+   "text": "in this town",
+   "startFrame": 1333,
+   "endFrame": 1354,
+   "highlight": false
+  },
+  {
+   "text": "crossed that street",
+   "startFrame": 1354,
+   "endFrame": 1387,
+   "highlight": false
+  },
+  {
+   "text": "holding his hand.",
+   "startFrame": 1387,
+   "endFrame": 1417,
+   "highlight": false
+  },
+  {
+   "text": "Forty years. Rain,",
+   "startFrame": 1417,
+   "endFrame": 1448,
+   "highlight": true
+  },
+  {
+   "text": "snow, strikes,",
+   "startFrame": 1448,
+   "endFrame": 1473,
+   "highlight": false
+  },
+  {
+   "text": "fevers. He never",
+   "startFrame": 1473,
+   "endFrame": 1501,
+   "highlight": false
+  },
+  {
+   "text": "missed a morning.",
+   "startFrame": 1501,
+   "endFrame": 1531,
+   "highlight": false
+  },
+  {
+   "text": "He carried your",
+   "startFrame": 1533,
+   "endFrame": 1557,
+   "highlight": false
+  },
+  {
+   "text": "sister across",
+   "startFrame": 1557,
+   "endFrame": 1578,
+   "highlight": false
+  },
+  {
+   "text": "when she was",
+   "startFrame": 1578,
+   "endFrame": 1598,
+   "highlight": false
+  },
+  {
+   "text": "four. He carried",
+   "startFrame": 1598,
+   "endFrame": 1624,
+   "highlight": false
+  },
+  {
+   "text": "me across when",
+   "startFrame": 1624,
+   "endFrame": 1647,
+   "highlight": false
+  },
+  {
+   "text": "I was six.",
+   "startFrame": 1647,
+   "endFrame": 1663,
+   "highlight": false
+  },
+  {
+   "text": "That week, the",
+   "startFrame": 1666,
+   "endFrame": 1690,
+   "highlight": false
+  },
+  {
+   "text": "town council voted",
+   "startFrame": 1690,
+   "endFrame": 1722,
+   "highlight": false
+  },
+  {
+   "text": "to tear up",
+   "startFrame": 1722,
+   "endFrame": 1739,
+   "highlight": false
+  },
+  {
+   "text": "the old sidewalk",
+   "startFrame": 1739,
+   "endFrame": 1767,
+   "highlight": false
+  },
+  {
+   "text": "and pave the",
+   "startFrame": 1767,
+   "endFrame": 1788,
+   "highlight": false
+  },
+  {
+   "text": "crossing. The",
+   "startFrame": 1788,
+   "endFrame": 1811,
+   "highlight": false
+  },
+  {
+   "text": "last bright footprint",
+   "startFrame": 1811,
+   "endFrame": 1848,
+   "highlight": true
+  },
+  {
+   "text": "in town had",
+   "startFrame": 1848,
+   "endFrame": 1867,
+   "highlight": false
+  },
+  {
+   "text": "seven days left.",
+   "startFrame": 1867,
+   "endFrame": 1895,
+   "highlight": false
+  },
+  {
+   "text": "So I did",
+   "startFrame": 1897,
+   "endFrame": 1911,
+   "highlight": false
+  },
+  {
+   "text": "the only thing",
+   "startFrame": 1911,
+   "endFrame": 1935,
+   "highlight": false
+  },
+  {
+   "text": "I could think",
+   "startFrame": 1935,
+   "endFrame": 1957,
+   "highlight": false
+  },
+  {
+   "text": "of. I knocked",
+   "startFrame": 1957,
+   "endFrame": 1979,
+   "highlight": false
+  },
+  {
+   "text": "on the door",
+   "startFrame": 1979,
+   "endFrame": 1998,
+   "highlight": false
+  },
+  {
+   "text": "nobody knocks",
+   "startFrame": 1998,
+   "endFrame": 2020,
+   "highlight": false
+  },
+  {
+   "text": "on, and I",
+   "startFrame": 2020,
+   "endFrame": 2035,
+   "highlight": false
+  },
+  {
+   "text": "asked him to",
+   "startFrame": 2035,
+   "endFrame": 2056,
+   "highlight": false
+  },
+  {
+   "text": "tell me everything.",
+   "startFrame": 2056,
+   "endFrame": 2088,
+   "highlight": false
+  },
+  {
+   "text": "He talked for",
+   "startFrame": 2090,
+   "endFrame": 2114,
+   "highlight": false
+  },
+  {
+   "text": "six hours. Forty",
+   "startFrame": 2114,
+   "endFrame": 2142,
+   "highlight": false
+  },
+  {
+   "text": "years of names.",
+   "startFrame": 2142,
+   "endFrame": 2169,
+   "highlight": false
+  },
+  {
+   "text": "Every kid. Every",
+   "startFrame": 2169,
+   "endFrame": 2198,
+   "highlight": false
+  },
+  {
+   "text": "dog. Every morning.",
+   "startFrame": 2198,
+   "endFrame": 2232,
+   "highlight": false
+  },
+  {
+   "text": "I told his",
+   "startFrame": 2234,
+   "endFrame": 2251,
+   "highlight": false
+  },
+  {
+   "text": "stories at school.",
+   "startFrame": 2251,
+   "endFrame": 2282,
+   "highlight": false
+  },
+  {
+   "text": "Then the whole",
+   "startFrame": 2282,
+   "endFrame": 2306,
+   "highlight": false
+  },
+  {
+   "text": "town told them.",
+   "startFrame": 2306,
+   "endFrame": 2332,
+   "highlight": false
+  },
+  {
+   "text": "And one by",
+   "startFrame": 2332,
+   "endFrame": 2349,
+   "highlight": false
+  },
+  {
+   "text": "one, the old",
+   "startFrame": 2349,
+   "endFrame": 2369,
+   "highlight": false
+  },
+  {
+   "text": "footprints on",
+   "startFrame": 2369,
+   "endFrame": 2391,
+   "highlight": true
+  },
+  {
+   "text": "his street started",
+   "startFrame": 2391,
+   "endFrame": 2422,
+   "highlight": false
+  },
+  {
+   "text": "glowing again.",
+   "startFrame": 2422,
+   "endFrame": 2446,
+   "highlight": false
+  },
+  {
+   "text": "Now his street",
+   "startFrame": 2448,
+   "endFrame": 2472,
+   "highlight": false
+  },
+  {
+   "text": "is the brightest",
+   "startFrame": 2472,
+   "endFrame": 2498,
+   "highlight": true
+  },
+  {
+   "text": "on our block.",
+   "startFrame": 2498,
+   "endFrame": 2520,
+   "highlight": false
+  },
+  {
+   "text": "Not like before.",
+   "startFrame": 2520,
+   "endFrame": 2547,
+   "highlight": false
+  },
+  {
+   "text": "Brighter. This",
+   "startFrame": 2547,
+   "endFrame": 2570,
+   "highlight": false
+  },
+  {
+   "text": "time, somebody",
+   "startFrame": 2570,
+   "endFrame": 2594,
+   "highlight": false
+  },
+  {
+   "text": "is walking it",
+   "startFrame": 2594,
+   "endFrame": 2615,
+   "highlight": false
+  },
+  {
+   "text": "with him.",
+   "startFrame": 2615,
+   "endFrame": 2630,
+   "highlight": false
+  }
+ ],
+ "beatTimings": [
+  {
+   "id": "hook_1",
+   "scene": "hook",
+   "speaker": "narrator",
+   "text": "In this world, everyone leaves glowing footprints behind them, everywhere they walk.",
+   "startFrame": 5,
+   "endFrame": 138,
+   "startSec": 0.16,
+   "endSec": 4.602
+  },
+  {
+   "id": "hook_2",
+   "scene": "hook",
+   "speaker": "narrator",
+   "text": "And your footprints fade as people forget you. When your last one fades, it's like you were never here at all.",
+   "startFrame": 140,
+   "endFrame": 300,
+   "startSec": 4.672,
+   "endSec": 9.993
+  },
+  {
+   "id": "world_1",
+   "scene": "world",
+   "speaker": "narrator",
+   "text": "The old man across our street, Mr. Ferris, has almost no footprints left. Just a few dim ones, circling his porch, like a lighthouse going dark.",
+   "startFrame": 302,
+   "endFrame": 550,
+   "startSec": 10.063,
+   "endSec": 18.348
+  },
+  {
+   "id": "stakes_1",
+   "scene": "stakes",
+   "speaker": "narrator",
+   "text": "Nobody visits him. Kids say he's grumpy. Grown-ups say he likes being alone. I crossed the street to avoid his house, like everyone else.",
+   "startFrame": 553,
+   "endFrame": 778,
+   "startSec": 18.418,
+   "endSec": 25.922
+  },
+  {
+   "id": "stakes_2",
+   "scene": "stakes",
+   "speaker": "narrator",
+   "text": "His own porch prints were so faint you could only see them at midnight. I know, because that's when I used to sneak looks.",
+   "startFrame": 780,
+   "endFrame": 965,
+   "startSec": 25.992,
+   "endSec": 32.15
+  },
+  {
+   "id": "clues_1",
+   "scene": "clues",
+   "speaker": "narrator",
+   "text": "But one footprint of his still burns bright \u2014 on the crossing outside my school. Decades old, and brighter than prints made yesterday.",
+   "startFrame": 967,
+   "endFrame": 1177,
+   "startSec": 32.22,
+   "endSec": 39.241
+  },
+  {
+   "id": "clues_2",
+   "scene": "clues",
+   "speaker": "narrator",
+   "text": "I asked my mom about it. She went quiet for a long time.",
+   "startFrame": 1179,
+   "endFrame": 1274,
+   "startSec": 39.311,
+   "endSec": 42.483
+  },
+  {
+   "id": "twist_1",
+   "scene": "twist",
+   "speaker": "mom",
+   "text": "Before you were born, every child in this town crossed that street holding his hand. Forty years. Rain, snow, strikes, fevers. He never missed a morning.",
+   "startFrame": 1277,
+   "endFrame": 1531,
+   "startSec": 42.553,
+   "endSec": 51.022
+  },
+  {
+   "id": "twist_2",
+   "scene": "twist",
+   "speaker": "mom",
+   "text": "He carried your sister across when she was four. He carried me across when I was six.",
+   "startFrame": 1533,
+   "endFrame": 1663,
+   "startSec": 51.092,
+   "endSec": 55.447
+  },
+  {
+   "id": "climax_1",
+   "scene": "climax",
+   "speaker": "narrator",
+   "text": "That week, the town council voted to tear up the old sidewalk and pave the crossing. The last bright footprint in town had seven days left.",
+   "startFrame": 1666,
+   "endFrame": 1895,
+   "startSec": 55.517,
+   "endSec": 63.171
+  },
+  {
+   "id": "climax_2",
+   "scene": "climax",
+   "speaker": "me",
+   "text": "So I did the only thing I could think of. I knocked on the door nobody knocks on, and I asked him to tell me everything.",
+   "startFrame": 1897,
+   "endFrame": 2088,
+   "startSec": 63.241,
+   "endSec": 69.604
+  },
+  {
+   "id": "climax_3",
+   "scene": "climax",
+   "speaker": "narrator",
+   "text": "He talked for six hours. Forty years of names. Every kid. Every dog. Every morning.",
+   "startFrame": 2090,
+   "endFrame": 2232,
+   "startSec": 69.674,
+   "endSec": 74.395
+  },
+  {
+   "id": "finale_1",
+   "scene": "finale",
+   "speaker": "narrator",
+   "text": "I told his stories at school. Then the whole town told them. And one by one, the old footprints on his street started glowing again.",
+   "startFrame": 2234,
+   "endFrame": 2446,
+   "startSec": 74.465,
+   "endSec": 81.539
+  },
+  {
+   "id": "finale_2",
+   "scene": "finale",
+   "speaker": "me",
+   "text": "Now his street is the brightest on our block. Not like before. Brighter. This time, somebody is walking it with him.",
+   "startFrame": 2448,
+   "endFrame": 2630,
+   "startSec": 81.609,
+   "endSec": 87.68
+  }
+ ]
+}

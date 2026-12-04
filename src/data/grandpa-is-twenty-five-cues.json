@@ -1,0 +1,841 @@
+{
+ "fps": 30,
+ "sampleRate": 24000,
+ "durationInSeconds": 94.713,
+ "durationInFrames": 2841,
+ "voice": "am_adam",
+ "baseSpeed": 1.02,
+ "pitchSpeedFactor": 1.35,
+ "captions": [
+  {
+   "text": "In this world,",
+   "startFrame": 5,
+   "endFrame": 32,
+   "highlight": false
+  },
+  {
+   "text": "nobody ages. Your",
+   "startFrame": 32,
+   "endFrame": 64,
+   "highlight": false
+  },
+  {
+   "text": "reflection ages",
+   "startFrame": 64,
+   "endFrame": 93,
+   "highlight": false
+  },
+  {
+   "text": "for you.",
+   "startFrame": 93,
+   "endFrame": 108,
+   "highlight": false
+  },
+  {
+   "text": "Every wrinkle,",
+   "startFrame": 110,
+   "endFrame": 135,
+   "highlight": false
+  },
+  {
+   "text": "every gray hair,",
+   "startFrame": 135,
+   "endFrame": 163,
+   "highlight": false
+  },
+  {
+   "text": "goes to the",
+   "startFrame": 163,
+   "endFrame": 182,
+   "highlight": false
+  },
+  {
+   "text": "person in the",
+   "startFrame": 182,
+   "endFrame": 204,
+   "highlight": false
+  },
+  {
+   "text": "mirror. But when",
+   "startFrame": 204,
+   "endFrame": 232,
+   "highlight": true
+  },
+  {
+   "text": "your reflection",
+   "startFrame": 232,
+   "endFrame": 258,
+   "highlight": false
+  },
+  {
+   "text": "dies of old",
+   "startFrame": 258,
+   "endFrame": 278,
+   "highlight": false
+  },
+  {
+   "text": "age, all of",
+   "startFrame": 278,
+   "endFrame": 297,
+   "highlight": false
+  },
+  {
+   "text": "its years come",
+   "startFrame": 297,
+   "endFrame": 321,
+   "highlight": true
+  },
+  {
+   "text": "back to you.",
+   "startFrame": 321,
+   "endFrame": 342,
+   "highlight": false
+  },
+  {
+   "text": "In one day.",
+   "startFrame": 342,
+   "endFrame": 361,
+   "highlight": false
+  },
+  {
+   "text": "My grandpa Aldo",
+   "startFrame": 363,
+   "endFrame": 392,
+   "highlight": false
+  },
+  {
+   "text": "is ninety-six",
+   "startFrame": 392,
+   "endFrame": 417,
+   "highlight": false
+  },
+  {
+   "text": "years old. He",
+   "startFrame": 417,
+   "endFrame": 442,
+   "highlight": true
+  },
+  {
+   "text": "looks twenty-five.",
+   "startFrame": 442,
+   "endFrame": 477,
+   "highlight": false
+  },
+  {
+   "text": "He wins the",
+   "startFrame": 479,
+   "endFrame": 497,
+   "highlight": false
+  },
+  {
+   "text": "parents' race",
+   "startFrame": 497,
+   "endFrame": 520,
+   "highlight": false
+  },
+  {
+   "text": "at my school",
+   "startFrame": 520,
+   "endFrame": 540,
+   "highlight": false
+  },
+  {
+   "text": "every year. The",
+   "startFrame": 540,
+   "endFrame": 565,
+   "highlight": false
+  },
+  {
+   "text": "other grandpas",
+   "startFrame": 565,
+   "endFrame": 589,
+   "highlight": false
+  },
+  {
+   "text": "hate him.",
+   "startFrame": 589,
+   "endFrame": 604,
+   "highlight": false
+  },
+  {
+   "text": "But Grandpa never",
+   "startFrame": 606,
+   "endFrame": 636,
+   "highlight": false
+  },
+  {
+   "text": "looks in mirrors.",
+   "startFrame": 636,
+   "endFrame": 665,
+   "highlight": true
+  },
+  {
+   "text": "Not at home,",
+   "startFrame": 665,
+   "endFrame": 685,
+   "highlight": false
+  },
+  {
+   "text": "not at the",
+   "startFrame": 685,
+   "endFrame": 702,
+   "highlight": false
+  },
+  {
+   "text": "barber, not anywhere.",
+   "startFrame": 702,
+   "endFrame": 738,
+   "highlight": false
+  },
+  {
+   "text": "People say he's",
+   "startFrame": 738,
+   "endFrame": 764,
+   "highlight": false
+  },
+  {
+   "text": "too proud of",
+   "startFrame": 764,
+   "endFrame": 785,
+   "highlight": false
+  },
+  {
+   "text": "his young face",
+   "startFrame": 785,
+   "endFrame": 809,
+   "highlight": false
+  },
+  {
+   "text": "to face the",
+   "startFrame": 809,
+   "endFrame": 828,
+   "highlight": false
+  },
+  {
+   "text": "old one.",
+   "startFrame": 828,
+   "endFrame": 841,
+   "highlight": false
+  },
+  {
+   "text": "I believed them.",
+   "startFrame": 843,
+   "endFrame": 871,
+   "highlight": false
+  },
+  {
+   "text": "I once held",
+   "startFrame": 871,
+   "endFrame": 890,
+   "highlight": false
+  },
+  {
+   "text": "up my phone",
+   "startFrame": 890,
+   "endFrame": 909,
+   "highlight": false
+  },
+  {
+   "text": "to show him",
+   "startFrame": 909,
+   "endFrame": 928,
+   "highlight": false
+  },
+  {
+   "text": "a photo of",
+   "startFrame": 928,
+   "endFrame": 946,
+   "highlight": false
+  },
+  {
+   "text": "us \u2014 and",
+   "startFrame": 946,
+   "endFrame": 959,
+   "highlight": false
+  },
+  {
+   "text": "he turned away",
+   "startFrame": 959,
+   "endFrame": 984,
+   "highlight": false
+  },
+  {
+   "text": "from the front",
+   "startFrame": 984,
+   "endFrame": 1008,
+   "highlight": false
+  },
+  {
+   "text": "camera like it burned.",
+   "startFrame": 1008,
+   "endFrame": 1046,
+   "highlight": false
+  },
+  {
+   "text": "But every morning",
+   "startFrame": 1048,
+   "endFrame": 1077,
+   "highlight": false
+  },
+  {
+   "text": "at five, before",
+   "startFrame": 1077,
+   "endFrame": 1103,
+   "highlight": false
+  },
+  {
+   "text": "anyone wakes,",
+   "startFrame": 1103,
+   "endFrame": 1125,
+   "highlight": false
+  },
+  {
+   "text": "Grandpa stands",
+   "startFrame": 1125,
+   "endFrame": 1149,
+   "highlight": false
+  },
+  {
+   "text": "at the bathroom",
+   "startFrame": 1149,
+   "endFrame": 1174,
+   "highlight": false
+  },
+  {
+   "text": "mirror. For exactly",
+   "startFrame": 1174,
+   "endFrame": 1207,
+   "highlight": true
+  },
+  {
+   "text": "one hour. Talking.",
+   "startFrame": 1207,
+   "endFrame": 1238,
+   "highlight": false
+  },
+  {
+   "text": "I listened at",
+   "startFrame": 1240,
+   "endFrame": 1262,
+   "highlight": false
+  },
+  {
+   "text": "the door once.",
+   "startFrame": 1262,
+   "endFrame": 1286,
+   "highlight": false
+  },
+  {
+   "text": "He was telling",
+   "startFrame": 1286,
+   "endFrame": 1311,
+   "highlight": false
+  },
+  {
+   "text": "the old man",
+   "startFrame": 1311,
+   "endFrame": 1330,
+   "highlight": false
+  },
+  {
+   "text": "in the mirror",
+   "startFrame": 1330,
+   "endFrame": 1352,
+   "highlight": true
+  },
+  {
+   "text": "all his stories.",
+   "startFrame": 1352,
+   "endFrame": 1380,
+   "highlight": false
+  },
+  {
+   "text": "About Grandma.",
+   "startFrame": 1380,
+   "endFrame": 1404,
+   "highlight": false
+  },
+  {
+   "text": "About the war.",
+   "startFrame": 1404,
+   "endFrame": 1429,
+   "highlight": false
+  },
+  {
+   "text": "About me.",
+   "startFrame": 1429,
+   "endFrame": 1444,
+   "highlight": false
+  },
+  {
+   "text": "The old man",
+   "startFrame": 1446,
+   "endFrame": 1466,
+   "highlight": false
+  },
+  {
+   "text": "in the mirror",
+   "startFrame": 1466,
+   "endFrame": 1490,
+   "highlight": true
+  },
+  {
+   "text": "is the only",
+   "startFrame": 1490,
+   "endFrame": 1510,
+   "highlight": false
+  },
+  {
+   "text": "person alive who",
+   "startFrame": 1510,
+   "endFrame": 1539,
+   "highlight": false
+  },
+  {
+   "text": "knows his real",
+   "startFrame": 1539,
+   "endFrame": 1564,
+   "highlight": false
+  },
+  {
+   "text": "age. He's been",
+   "startFrame": 1564,
+   "endFrame": 1590,
+   "highlight": false
+  },
+  {
+   "text": "keeping Grandpa's",
+   "startFrame": 1590,
+   "endFrame": 1620,
+   "highlight": false
+  },
+  {
+   "text": "years safe for him.",
+   "startFrame": 1620,
+   "endFrame": 1655,
+   "highlight": true
+  },
+  {
+   "text": "On Grandpa's ninety-seventh",
+   "startFrame": 1657,
+   "endFrame": 1705,
+   "highlight": true
+  },
+  {
+   "text": "birthday, Aunt",
+   "startFrame": 1705,
+   "endFrame": 1729,
+   "highlight": false
+  },
+  {
+   "text": "Vera bought him",
+   "startFrame": 1729,
+   "endFrame": 1756,
+   "highlight": false
+  },
+  {
+   "text": "a surprise. The",
+   "startFrame": 1756,
+   "endFrame": 1782,
+   "highlight": false
+  },
+  {
+   "text": "biggest mirror",
+   "startFrame": 1782,
+   "endFrame": 1807,
+   "highlight": true
+  },
+  {
+   "text": "in the shop,",
+   "startFrame": 1807,
+   "endFrame": 1828,
+   "highlight": false
+  },
+  {
+   "text": "wrapped in gold",
+   "startFrame": 1828,
+   "endFrame": 1855,
+   "highlight": false
+  },
+  {
+   "text": "paper, waiting",
+   "startFrame": 1855,
+   "endFrame": 1880,
+   "highlight": false
+  },
+  {
+   "text": "in the living room.",
+   "startFrame": 1880,
+   "endFrame": 1913,
+   "highlight": false
+  },
+  {
+   "text": "His reflection",
+   "startFrame": 1915,
+   "endFrame": 1940,
+   "highlight": false
+  },
+  {
+   "text": "had turned ninety-seven",
+   "startFrame": 1940,
+   "endFrame": 1980,
+   "highlight": true
+  },
+  {
+   "text": "that morning.",
+   "startFrame": 1980,
+   "endFrame": 2003,
+   "highlight": false
+  },
+  {
+   "text": "One year left.",
+   "startFrame": 2003,
+   "endFrame": 2027,
+   "highlight": false
+  },
+  {
+   "text": "Maybe less. And",
+   "startFrame": 2027,
+   "endFrame": 2053,
+   "highlight": false
+  },
+  {
+   "text": "the whole family",
+   "startFrame": 2053,
+   "endFrame": 2081,
+   "highlight": false
+  },
+  {
+   "text": "was about to",
+   "startFrame": 2081,
+   "endFrame": 2102,
+   "highlight": false
+  },
+  {
+   "text": "make him face",
+   "startFrame": 2102,
+   "endFrame": 2124,
+   "highlight": false
+  },
+  {
+   "text": "it in front",
+   "startFrame": 2124,
+   "endFrame": 2144,
+   "highlight": false
+  },
+  {
+   "text": "of everyone.",
+   "startFrame": 2144,
+   "endFrame": 2165,
+   "highlight": false
+  },
+  {
+   "text": "But Grandpa didn't",
+   "startFrame": 2167,
+   "endFrame": 2196,
+   "highlight": false
+  },
+  {
+   "text": "run. He unwrapped",
+   "startFrame": 2196,
+   "endFrame": 2224,
+   "highlight": false
+  },
+  {
+   "text": "the mirror himself,",
+   "startFrame": 2224,
+   "endFrame": 2256,
+   "highlight": true
+  },
+  {
+   "text": "looked at the",
+   "startFrame": 2256,
+   "endFrame": 2277,
+   "highlight": false
+  },
+  {
+   "text": "old man, and",
+   "startFrame": 2277,
+   "endFrame": 2297,
+   "highlight": false
+  },
+  {
+   "text": "smiled like he",
+   "startFrame": 2297,
+   "endFrame": 2320,
+   "highlight": false
+  },
+  {
+   "text": "was meeting his",
+   "startFrame": 2320,
+   "endFrame": 2344,
+   "highlight": false
+  },
+  {
+   "text": "best friend.",
+   "startFrame": 2344,
+   "endFrame": 2364,
+   "highlight": false
+  },
+  {
+   "text": "Thank you for",
+   "startFrame": 2366,
+   "endFrame": 2385,
+   "highlight": false
+  },
+  {
+   "text": "carrying them.",
+   "startFrame": 2385,
+   "endFrame": 2406,
+   "highlight": false
+  },
+  {
+   "text": "I'll take it",
+   "startFrame": 2406,
+   "endFrame": 2423,
+   "highlight": false
+  },
+  {
+   "text": "from here.",
+   "startFrame": 2423,
+   "endFrame": 2438,
+   "highlight": false
+  },
+  {
+   "text": "That night, the",
+   "startFrame": 2440,
+   "endFrame": 2466,
+   "highlight": false
+  },
+  {
+   "text": "old man in",
+   "startFrame": 2466,
+   "endFrame": 2483,
+   "highlight": false
+  },
+  {
+   "text": "the mirror closed",
+   "startFrame": 2483,
+   "endFrame": 2512,
+   "highlight": true
+  },
+  {
+   "text": "his eyes, smiling.",
+   "startFrame": 2512,
+   "endFrame": 2544,
+   "highlight": false
+  },
+  {
+   "text": "In the morning,",
+   "startFrame": 2544,
+   "endFrame": 2569,
+   "highlight": false
+  },
+  {
+   "text": "Grandpa woke up",
+   "startFrame": 2569,
+   "endFrame": 2595,
+   "highlight": false
+  },
+  {
+   "text": "ninety-seven years old.",
+   "startFrame": 2595,
+   "endFrame": 2635,
+   "highlight": true
+  },
+  {
+   "text": "He still runs",
+   "startFrame": 2637,
+   "endFrame": 2661,
+   "highlight": false
+  },
+  {
+   "text": "the parents' race",
+   "startFrame": 2661,
+   "endFrame": 2692,
+   "highlight": false
+  },
+  {
+   "text": "at my school.",
+   "startFrame": 2692,
+   "endFrame": 2716,
+   "highlight": false
+  },
+  {
+   "text": "He comes last",
+   "startFrame": 2716,
+   "endFrame": 2740,
+   "highlight": false
+  },
+  {
+   "text": "now. Everybody",
+   "startFrame": 2740,
+   "endFrame": 2766,
+   "highlight": false
+  },
+  {
+   "text": "cheers the loudest",
+   "startFrame": 2766,
+   "endFrame": 2799,
+   "highlight": false
+  },
+  {
+   "text": "for him.",
+   "startFrame": 2799,
+   "endFrame": 2814,
+   "highlight": false
+  }
+ ],
+ "beatTimings": [
+  {
+   "id": "hook_1",
+   "scene": "hook",
+   "speaker": "narrator",
+   "text": "In this world, nobody ages. Your reflection ages for you.",
+   "startFrame": 5,
+   "endFrame": 108,
+   "startSec": 0.16,
+   "endSec": 3.606
+  },
+  {
+   "id": "hook_2",
+   "scene": "hook",
+   "speaker": "narrator",
+   "text": "Every wrinkle, every gray hair, goes to the person in the mirror. But when your reflection dies of old age, all of its years come back to you. In one day.",
+   "startFrame": 110,
+   "endFrame": 361,
+   "startSec": 3.676,
+   "endSec": 12.037
+  },
+  {
+   "id": "world_1",
+   "scene": "world",
+   "speaker": "narrator",
+   "text": "My grandpa Aldo is ninety-six years old. He looks twenty-five.",
+   "startFrame": 363,
+   "endFrame": 477,
+   "startSec": 12.107,
+   "endSec": 15.89
+  },
+  {
+   "id": "world_2",
+   "scene": "world",
+   "speaker": "narrator",
+   "text": "He wins the parents' race at my school every year. The other grandpas hate him.",
+   "startFrame": 479,
+   "endFrame": 604,
+   "startSec": 15.96,
+   "endSec": 20.144
+  },
+  {
+   "id": "stakes_1",
+   "scene": "stakes",
+   "speaker": "narrator",
+   "text": "But Grandpa never looks in mirrors. Not at home, not at the barber, not anywhere. People say he's too proud of his young face to face the old one.",
+   "startFrame": 606,
+   "endFrame": 841,
+   "startSec": 20.214,
+   "endSec": 28.045
+  },
+  {
+   "id": "stakes_2",
+   "scene": "stakes",
+   "speaker": "narrator",
+   "text": "I believed them. I once held up my phone to show him a photo of us \u2014 and he turned away from the front camera like it burned.",
+   "startFrame": 843,
+   "endFrame": 1046,
+   "startSec": 28.115,
+   "endSec": 34.87
+  },
+  {
+   "id": "clues_1",
+   "scene": "clues",
+   "speaker": "narrator",
+   "text": "But every morning at five, before anyone wakes, Grandpa stands at the bathroom mirror. For exactly one hour. Talking.",
+   "startFrame": 1048,
+   "endFrame": 1238,
+   "startSec": 34.94,
+   "endSec": 41.253
+  },
+  {
+   "id": "clues_2",
+   "scene": "clues",
+   "speaker": "narrator",
+   "text": "I listened at the door once. He was telling the old man in the mirror all his stories. About Grandma. About the war. About me.",
+   "startFrame": 1240,
+   "endFrame": 1444,
+   "startSec": 41.323,
+   "endSec": 48.14
+  },
+  {
+   "id": "clues_3",
+   "scene": "clues",
+   "speaker": "narrator",
+   "text": "The old man in the mirror is the only person alive who knows his real age. He's been keeping Grandpa's years safe for him.",
+   "startFrame": 1446,
+   "endFrame": 1655,
+   "startSec": 48.21,
+   "endSec": 55.163
+  },
+  {
+   "id": "climax_1",
+   "scene": "climax",
+   "speaker": "narrator",
+   "text": "On Grandpa's ninety-seventh birthday, Aunt Vera bought him a surprise. The biggest mirror in the shop, wrapped in gold paper, waiting in the living room.",
+   "startFrame": 1657,
+   "endFrame": 1913,
+   "startSec": 55.233,
+   "endSec": 63.777
+  },
+  {
+   "id": "climax_2",
+   "scene": "climax",
+   "speaker": "narrator",
+   "text": "His reflection had turned ninety-seven that morning. One year left. Maybe less. And the whole family was about to make him face it in front of everyone.",
+   "startFrame": 1915,
+   "endFrame": 2165,
+   "startSec": 63.847,
+   "endSec": 72.15
+  },
+  {
+   "id": "twist_1",
+   "scene": "twist",
+   "speaker": "narrator",
+   "text": "But Grandpa didn't run. He unwrapped the mirror himself, looked at the old man, and smiled like he was meeting his best friend.",
+   "startFrame": 2167,
+   "endFrame": 2364,
+   "startSec": 72.22,
+   "endSec": 78.805
+  },
+  {
+   "id": "twist_2",
+   "scene": "twist",
+   "speaker": "grandpa",
+   "text": "Thank you for carrying them. I'll take it from here.",
+   "startFrame": 2366,
+   "endFrame": 2438,
+   "startSec": 78.875,
+   "endSec": 81.262
+  },
+  {
+   "id": "finale_1",
+   "scene": "finale",
+   "speaker": "narrator",
+   "text": "That night, the old man in the mirror closed his eyes, smiling. In the morning, Grandpa woke up ninety-seven years old.",
+   "startFrame": 2440,
+   "endFrame": 2635,
+   "startSec": 81.332,
+   "endSec": 87.833
+  },
+  {
+   "id": "finale_2",
+   "scene": "finale",
+   "speaker": "me",
+   "text": "He still runs the parents' race at my school. He comes last now. Everybody cheers the loudest for him.",
+   "startFrame": 2637,
+   "endFrame": 2814,
+   "startSec": 87.903,
+   "endSec": 93.793
+  }
+ ]
+}

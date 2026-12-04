@@ -1,0 +1,821 @@
+{
+ "fps": 30,
+ "sampleRate": 24000,
+ "durationInSeconds": 90.594,
+ "durationInFrames": 2718,
+ "voice": "am_adam",
+ "baseSpeed": 1.02,
+ "pitchSpeedFactor": 1.35,
+ "captions": [
+  {
+   "text": "In this world,",
+   "startFrame": 5,
+   "endFrame": 30,
+   "highlight": false
+  },
+  {
+   "text": "everyone is born",
+   "startFrame": 30,
+   "endFrame": 58,
+   "highlight": false
+  },
+  {
+   "text": "with a glowing",
+   "startFrame": 58,
+   "endFrame": 83,
+   "highlight": false
+  },
+  {
+   "text": "counter on their",
+   "startFrame": 83,
+   "endFrame": 112,
+   "highlight": false
+  },
+  {
+   "text": "wrist. It shows",
+   "startFrame": 112,
+   "endFrame": 138,
+   "highlight": false
+  },
+  {
+   "text": "exactly how many",
+   "startFrame": 138,
+   "endFrame": 167,
+   "highlight": false
+  },
+  {
+   "text": "words you get",
+   "startFrame": 167,
+   "endFrame": 190,
+   "highlight": false
+  },
+  {
+   "text": "to say in",
+   "startFrame": 190,
+   "endFrame": 206,
+   "highlight": false
+  },
+  {
+   "text": "your entire life.",
+   "startFrame": 206,
+   "endFrame": 236,
+   "highlight": false
+  },
+  {
+   "text": "Most people are",
+   "startFrame": 238,
+   "endFrame": 264,
+   "highlight": false
+  },
+  {
+   "text": "born with millions,",
+   "startFrame": 264,
+   "endFrame": 297,
+   "highlight": false
+  },
+  {
+   "text": "so nobody ever",
+   "startFrame": 297,
+   "endFrame": 322,
+   "highlight": false
+  },
+  {
+   "text": "thinks about it.",
+   "startFrame": 322,
+   "endFrame": 350,
+   "highlight": false
+  },
+  {
+   "text": "But when your",
+   "startFrame": 350,
+   "endFrame": 372,
+   "highlight": false
+  },
+  {
+   "text": "counter hits zero,",
+   "startFrame": 372,
+   "endFrame": 404,
+   "highlight": true
+  },
+  {
+   "text": "your voice is",
+   "startFrame": 404,
+   "endFrame": 426,
+   "highlight": false
+  },
+  {
+   "text": "gone. Forever.",
+   "startFrame": 426,
+   "endFrame": 451,
+   "highlight": false
+  },
+  {
+   "text": "My grandma Rose",
+   "startFrame": 453,
+   "endFrame": 480,
+   "highlight": false
+  },
+  {
+   "text": "used to be",
+   "startFrame": 480,
+   "endFrame": 498,
+   "highlight": false
+  },
+  {
+   "text": "the loudest person",
+   "startFrame": 498,
+   "endFrame": 530,
+   "highlight": false
+  },
+  {
+   "text": "in town. She",
+   "startFrame": 530,
+   "endFrame": 552,
+   "highlight": false
+  },
+  {
+   "text": "sang at every",
+   "startFrame": 552,
+   "endFrame": 575,
+   "highlight": false
+  },
+  {
+   "text": "wedding and told",
+   "startFrame": 575,
+   "endFrame": 604,
+   "highlight": false
+  },
+  {
+   "text": "stories until midnight.",
+   "startFrame": 604,
+   "endFrame": 646,
+   "highlight": false
+  },
+  {
+   "text": "Then, one winter,",
+   "startFrame": 648,
+   "endFrame": 677,
+   "highlight": false
+  },
+  {
+   "text": "she just stopped.",
+   "startFrame": 677,
+   "endFrame": 705,
+   "highlight": false
+  },
+  {
+   "text": "No songs. No",
+   "startFrame": 705,
+   "endFrame": 725,
+   "highlight": false
+  },
+  {
+   "text": "stories. Nothing.",
+   "startFrame": 725,
+   "endFrame": 754,
+   "highlight": false
+  },
+  {
+   "text": "I first saw",
+   "startFrame": 756,
+   "endFrame": 774,
+   "highlight": false
+  },
+  {
+   "text": "her counter when",
+   "startFrame": 774,
+   "endFrame": 800,
+   "highlight": false
+  },
+  {
+   "text": "I was seven.",
+   "startFrame": 800,
+   "endFrame": 820,
+   "highlight": false
+  },
+  {
+   "text": "It said eight.",
+   "startFrame": 820,
+   "endFrame": 843,
+   "highlight": true
+  },
+  {
+   "text": "Eight words left,",
+   "startFrame": 843,
+   "endFrame": 871,
+   "highlight": true
+  },
+  {
+   "text": "in her whole life.",
+   "startFrame": 871,
+   "endFrame": 900,
+   "highlight": false
+  },
+  {
+   "text": "At my soccer",
+   "startFrame": 902,
+   "endFrame": 923,
+   "highlight": false
+  },
+  {
+   "text": "game, she never",
+   "startFrame": 923,
+   "endFrame": 948,
+   "highlight": false
+  },
+  {
+   "text": "cheered. She just",
+   "startFrame": 948,
+   "endFrame": 977,
+   "highlight": false
+  },
+  {
+   "text": "clapped, silently,",
+   "startFrame": 977,
+   "endFrame": 1008,
+   "highlight": false
+  },
+  {
+   "text": "until her hands",
+   "startFrame": 1008,
+   "endFrame": 1034,
+   "highlight": false
+  },
+  {
+   "text": "turned red.",
+   "startFrame": 1034,
+   "endFrame": 1053,
+   "highlight": false
+  },
+  {
+   "text": "When I called",
+   "startFrame": 1055,
+   "endFrame": 1075,
+   "highlight": false
+  },
+  {
+   "text": "her name across",
+   "startFrame": 1075,
+   "endFrame": 1099,
+   "highlight": false
+  },
+  {
+   "text": "the market, she",
+   "startFrame": 1099,
+   "endFrame": 1123,
+   "highlight": false
+  },
+  {
+   "text": "never called back.",
+   "startFrame": 1123,
+   "endFrame": 1152,
+   "highlight": false
+  },
+  {
+   "text": "She only waved.",
+   "startFrame": 1152,
+   "endFrame": 1176,
+   "highlight": false
+  },
+  {
+   "text": "At my school",
+   "startFrame": 1178,
+   "endFrame": 1198,
+   "highlight": false
+  },
+  {
+   "text": "play, she sat",
+   "startFrame": 1198,
+   "endFrame": 1220,
+   "highlight": false
+  },
+  {
+   "text": "in the front",
+   "startFrame": 1220,
+   "endFrame": 1240,
+   "highlight": false
+  },
+  {
+   "text": "row, mouthing",
+   "startFrame": 1240,
+   "endFrame": 1262,
+   "highlight": false
+  },
+  {
+   "text": "every word of",
+   "startFrame": 1262,
+   "endFrame": 1284,
+   "highlight": false
+  },
+  {
+   "text": "my lines \u2014",
+   "startFrame": 1284,
+   "endFrame": 1300,
+   "highlight": false
+  },
+  {
+   "text": "and said none",
+   "startFrame": 1300,
+   "endFrame": 1322,
+   "highlight": false
+  },
+  {
+   "text": "of them out loud.",
+   "startFrame": 1322,
+   "endFrame": 1351,
+   "highlight": false
+  },
+  {
+   "text": "I stopped visiting",
+   "startFrame": 1353,
+   "endFrame": 1381,
+   "highlight": false
+  },
+  {
+   "text": "her. I thought",
+   "startFrame": 1381,
+   "endFrame": 1403,
+   "highlight": false
+  },
+  {
+   "text": "getting old had",
+   "startFrame": 1403,
+   "endFrame": 1427,
+   "highlight": false
+  },
+  {
+   "text": "made her cold.",
+   "startFrame": 1427,
+   "endFrame": 1449,
+   "highlight": false
+  },
+  {
+   "text": "But every night,",
+   "startFrame": 1451,
+   "endFrame": 1480,
+   "highlight": false
+  },
+  {
+   "text": "she sat by",
+   "startFrame": 1480,
+   "endFrame": 1498,
+   "highlight": false
+  },
+  {
+   "text": "my baby sister's",
+   "startFrame": 1498,
+   "endFrame": 1527,
+   "highlight": false
+  },
+  {
+   "text": "crib and mouthed",
+   "startFrame": 1527,
+   "endFrame": 1555,
+   "highlight": false
+  },
+  {
+   "text": "whole fairy tales,",
+   "startFrame": 1555,
+   "endFrame": 1588,
+   "highlight": false
+  },
+  {
+   "text": "beginning to end,",
+   "startFrame": 1588,
+   "endFrame": 1618,
+   "highlight": false
+  },
+  {
+   "text": "without spending",
+   "startFrame": 1618,
+   "endFrame": 1647,
+   "highlight": false
+  },
+  {
+   "text": "a single word.",
+   "startFrame": 1647,
+   "endFrame": 1672,
+   "highlight": false
+  },
+  {
+   "text": "Your grandma was",
+   "startFrame": 1674,
+   "endFrame": 1701,
+   "highlight": false
+  },
+  {
+   "text": "the voice of",
+   "startFrame": 1701,
+   "endFrame": 1721,
+   "highlight": false
+  },
+  {
+   "text": "this town for",
+   "startFrame": 1721,
+   "endFrame": 1743,
+   "highlight": false
+  },
+  {
+   "text": "forty years, Max.",
+   "startFrame": 1743,
+   "endFrame": 1772,
+   "highlight": false
+  },
+  {
+   "text": "She read the",
+   "startFrame": 1772,
+   "endFrame": 1792,
+   "highlight": false
+  },
+  {
+   "text": "news. She announced",
+   "startFrame": 1792,
+   "endFrame": 1824,
+   "highlight": false
+  },
+  {
+   "text": "the lost children.",
+   "startFrame": 1824,
+   "endFrame": 1854,
+   "highlight": false
+  },
+  {
+   "text": "She talked us",
+   "startFrame": 1854,
+   "endFrame": 1876,
+   "highlight": false
+  },
+  {
+   "text": "through the great",
+   "startFrame": 1876,
+   "endFrame": 1904,
+   "highlight": false
+  },
+  {
+   "text": "storm, all night,",
+   "startFrame": 1904,
+   "endFrame": 1933,
+   "highlight": false
+  },
+  {
+   "text": "so nobody would",
+   "startFrame": 1933,
+   "endFrame": 1958,
+   "highlight": false
+  },
+  {
+   "text": "be afraid.",
+   "startFrame": 1958,
+   "endFrame": 1975,
+   "highlight": false
+  },
+  {
+   "text": "On my tenth",
+   "startFrame": 1977,
+   "endFrame": 1996,
+   "highlight": false
+  },
+  {
+   "text": "birthday, Uncle",
+   "startFrame": 1996,
+   "endFrame": 2022,
+   "highlight": false
+  },
+  {
+   "text": "Pete stood up",
+   "startFrame": 2022,
+   "endFrame": 2045,
+   "highlight": false
+  },
+  {
+   "text": "and asked Grandma",
+   "startFrame": 2045,
+   "endFrame": 2074,
+   "highlight": false
+  },
+  {
+   "text": "to say the",
+   "startFrame": 2074,
+   "endFrame": 2092,
+   "highlight": false
+  },
+  {
+   "text": "birthday blessing,",
+   "startFrame": 2092,
+   "endFrame": 2123,
+   "highlight": false
+  },
+  {
+   "text": "like she always",
+   "startFrame": 2123,
+   "endFrame": 2149,
+   "highlight": false
+  },
+  {
+   "text": "used to.",
+   "startFrame": 2149,
+   "endFrame": 2163,
+   "highlight": false
+  },
+  {
+   "text": "The whole table",
+   "startFrame": 2165,
+   "endFrame": 2189,
+   "highlight": false
+  },
+  {
+   "text": "went quiet. Everyone",
+   "startFrame": 2189,
+   "endFrame": 2222,
+   "highlight": false
+  },
+  {
+   "text": "stared at her",
+   "startFrame": 2222,
+   "endFrame": 2244,
+   "highlight": false
+  },
+  {
+   "text": "wrist. Eight.",
+   "startFrame": 2244,
+   "endFrame": 2265,
+   "highlight": true
+  },
+  {
+   "text": "She looked at",
+   "startFrame": 2267,
+   "endFrame": 2287,
+   "highlight": false
+  },
+  {
+   "text": "me for a",
+   "startFrame": 2287,
+   "endFrame": 2299,
+   "highlight": false
+  },
+  {
+   "text": "long time. Then",
+   "startFrame": 2299,
+   "endFrame": 2323,
+   "highlight": false
+  },
+  {
+   "text": "she stood up,",
+   "startFrame": 2323,
+   "endFrame": 2343,
+   "highlight": false
+  },
+  {
+   "text": "smiled, and spent",
+   "startFrame": 2343,
+   "endFrame": 2369,
+   "highlight": false
+  },
+  {
+   "text": "them all.",
+   "startFrame": 2369,
+   "endFrame": 2383,
+   "highlight": false
+  },
+  {
+   "text": "I was saving",
+   "startFrame": 2385,
+   "endFrame": 2404,
+   "highlight": false
+  },
+  {
+   "text": "every one for",
+   "startFrame": 2404,
+   "endFrame": 2425,
+   "highlight": false
+  },
+  {
+   "text": "you, Max.",
+   "startFrame": 2425,
+   "endFrame": 2439,
+   "highlight": false
+  },
+  {
+   "text": "Her counter turned",
+   "startFrame": 2441,
+   "endFrame": 2473,
+   "highlight": false
+  },
+  {
+   "text": "to zero, and",
+   "startFrame": 2473,
+   "endFrame": 2494,
+   "highlight": true
+  },
+  {
+   "text": "she never spoke",
+   "startFrame": 2494,
+   "endFrame": 2520,
+   "highlight": false
+  },
+  {
+   "text": "again. She didn't",
+   "startFrame": 2520,
+   "endFrame": 2549,
+   "highlight": false
+  },
+  {
+   "text": "need to. Now",
+   "startFrame": 2549,
+   "endFrame": 2570,
+   "highlight": false
+  },
+  {
+   "text": "I visit every",
+   "startFrame": 2570,
+   "endFrame": 2593,
+   "highlight": false
+  },
+  {
+   "text": "day, and we",
+   "startFrame": 2593,
+   "endFrame": 2612,
+   "highlight": false
+  },
+  {
+   "text": "talk for hours.",
+   "startFrame": 2612,
+   "endFrame": 2638,
+   "highlight": false
+  },
+  {
+   "text": "She just does",
+   "startFrame": 2638,
+   "endFrame": 2661,
+   "highlight": false
+  },
+  {
+   "text": "it without words.",
+   "startFrame": 2661,
+   "endFrame": 2690,
+   "highlight": false
+  }
+ ],
+ "beatTimings": [
+  {
+   "id": "hook_1",
+   "scene": "hook",
+   "speaker": "narrator",
+   "text": "In this world, everyone is born with a glowing counter on their wrist. It shows exactly how many words you get to say in your entire life.",
+   "startFrame": 5,
+   "endFrame": 236,
+   "startSec": 0.16,
+   "endSec": 7.866
+  },
+  {
+   "id": "hook_2",
+   "scene": "hook",
+   "speaker": "narrator",
+   "text": "Most people are born with millions, so nobody ever thinks about it. But when your counter hits zero, your voice is gone. Forever.",
+   "startFrame": 238,
+   "endFrame": 451,
+   "startSec": 7.936,
+   "endSec": 15.018
+  },
+  {
+   "id": "world_1",
+   "scene": "world",
+   "speaker": "narrator",
+   "text": "My grandma Rose used to be the loudest person in town. She sang at every wedding and told stories until midnight.",
+   "startFrame": 453,
+   "endFrame": 646,
+   "startSec": 15.088,
+   "endSec": 21.531
+  },
+  {
+   "id": "world_2",
+   "scene": "world",
+   "speaker": "narrator",
+   "text": "Then, one winter, she just stopped. No songs. No stories. Nothing.",
+   "startFrame": 648,
+   "endFrame": 754,
+   "startSec": 21.601,
+   "endSec": 25.13
+  },
+  {
+   "id": "stakes_1",
+   "scene": "stakes",
+   "speaker": "narrator",
+   "text": "I first saw her counter when I was seven. It said eight. Eight words left, in her whole life.",
+   "startFrame": 756,
+   "endFrame": 900,
+   "startSec": 25.2,
+   "endSec": 30.009
+  },
+  {
+   "id": "stakes_2",
+   "scene": "stakes",
+   "speaker": "narrator",
+   "text": "At my soccer game, she never cheered. She just clapped, silently, until her hands turned red.",
+   "startFrame": 902,
+   "endFrame": 1053,
+   "startSec": 30.079,
+   "endSec": 35.084
+  },
+  {
+   "id": "stakes_3",
+   "scene": "stakes",
+   "speaker": "narrator",
+   "text": "When I called her name across the market, she never called back. She only waved.",
+   "startFrame": 1055,
+   "endFrame": 1176,
+   "startSec": 35.154,
+   "endSec": 39.199
+  },
+  {
+   "id": "stakes_4",
+   "scene": "stakes",
+   "speaker": "narrator",
+   "text": "At my school play, she sat in the front row, mouthing every word of my lines \u2014 and said none of them out loud.",
+   "startFrame": 1178,
+   "endFrame": 1351,
+   "startSec": 39.269,
+   "endSec": 45.026
+  },
+  {
+   "id": "stakes_5",
+   "scene": "stakes",
+   "speaker": "narrator",
+   "text": "I stopped visiting her. I thought getting old had made her cold.",
+   "startFrame": 1353,
+   "endFrame": 1449,
+   "startSec": 45.096,
+   "endSec": 48.303
+  },
+  {
+   "id": "clues_1",
+   "scene": "clues",
+   "speaker": "narrator",
+   "text": "But every night, she sat by my baby sister's crib and mouthed whole fairy tales, beginning to end, without spending a single word.",
+   "startFrame": 1451,
+   "endFrame": 1672,
+   "startSec": 48.373,
+   "endSec": 55.735
+  },
+  {
+   "id": "clues_2",
+   "scene": "clues",
+   "speaker": "mom",
+   "text": "Your grandma was the voice of this town for forty years, Max. She read the news. She announced the lost children. She talked us through the great storm, all night, so nobody would be afraid.",
+   "startFrame": 1674,
+   "endFrame": 1975,
+   "startSec": 55.805,
+   "endSec": 65.833
+  },
+  {
+   "id": "climax_1",
+   "scene": "climax",
+   "speaker": "narrator",
+   "text": "On my tenth birthday, Uncle Pete stood up and asked Grandma to say the birthday blessing, like she always used to.",
+   "startFrame": 1977,
+   "endFrame": 2163,
+   "startSec": 65.903,
+   "endSec": 72.091
+  },
+  {
+   "id": "climax_2",
+   "scene": "climax",
+   "speaker": "narrator",
+   "text": "The whole table went quiet. Everyone stared at her wrist. Eight.",
+   "startFrame": 2165,
+   "endFrame": 2265,
+   "startSec": 72.161,
+   "endSec": 75.499
+  },
+  {
+   "id": "twist_1",
+   "scene": "twist",
+   "speaker": "narrator",
+   "text": "She looked at me for a long time. Then she stood up, smiled, and spent them all.",
+   "startFrame": 2267,
+   "endFrame": 2383,
+   "startSec": 75.569,
+   "endSec": 79.423
+  },
+  {
+   "id": "finale_1",
+   "scene": "finale",
+   "speaker": "grandma",
+   "text": "I was saving every one for you, Max.",
+   "startFrame": 2385,
+   "endFrame": 2439,
+   "startSec": 79.493,
+   "endSec": 81.309
+  },
+  {
+   "id": "finale_2",
+   "scene": "finale",
+   "speaker": "me",
+   "text": "Her counter turned to zero, and she never spoke again. She didn't need to. Now I visit every day, and we talk for hours. She just does it without words.",
+   "startFrame": 2441,
+   "endFrame": 2690,
+   "startSec": 81.379,
+   "endSec": 89.674
+  }
+ ]
+}

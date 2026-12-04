@@ -1,0 +1,723 @@
+{
+ "fps": 30,
+ "sampleRate": 24000,
+ "durationInSeconds": 81.084,
+ "durationInFrames": 2433,
+ "voice": "am_adam",
+ "baseSpeed": 1.02,
+ "pitchSpeedFactor": 1.35,
+ "captions": [
+  {
+   "text": "In this world,",
+   "startFrame": 5,
+   "endFrame": 28,
+   "highlight": false
+  },
+  {
+   "text": "every tear you",
+   "startFrame": 28,
+   "endFrame": 51,
+   "highlight": false
+  },
+  {
+   "text": "cry turns into",
+   "startFrame": 51,
+   "endFrame": 74,
+   "highlight": false
+  },
+  {
+   "text": "a bead of",
+   "startFrame": 74,
+   "endFrame": 88,
+   "highlight": false
+  },
+  {
+   "text": "glass. And you",
+   "startFrame": 88,
+   "endFrame": 111,
+   "highlight": true
+  },
+  {
+   "text": "have to keep",
+   "startFrame": 111,
+   "endFrame": 131,
+   "highlight": false
+  },
+  {
+   "text": "it forever.",
+   "startFrame": 131,
+   "endFrame": 149,
+   "highlight": false
+  },
+  {
+   "text": "Because inside",
+   "startFrame": 151,
+   "endFrame": 176,
+   "highlight": false
+  },
+  {
+   "text": "every bead is",
+   "startFrame": 176,
+   "endFrame": 199,
+   "highlight": false
+  },
+  {
+   "text": "the memory of",
+   "startFrame": 199,
+   "endFrame": 222,
+   "highlight": false
+  },
+  {
+   "text": "the moment that",
+   "startFrame": 222,
+   "endFrame": 249,
+   "highlight": false
+  },
+  {
+   "text": "made you cry.",
+   "startFrame": 249,
+   "endFrame": 273,
+   "highlight": false
+  },
+  {
+   "text": "Lose the bead,",
+   "startFrame": 273,
+   "endFrame": 298,
+   "highlight": false
+  },
+  {
+   "text": "and the memory",
+   "startFrame": 298,
+   "endFrame": 323,
+   "highlight": false
+  },
+  {
+   "text": "is gone. Forever.",
+   "startFrame": 323,
+   "endFrame": 353,
+   "highlight": false
+  },
+  {
+   "text": "My mom has",
+   "startFrame": 355,
+   "endFrame": 373,
+   "highlight": false
+  },
+  {
+   "text": "thousands of beads.",
+   "startFrame": 373,
+   "endFrame": 408,
+   "highlight": false
+  },
+  {
+   "text": "A whole wooden",
+   "startFrame": 408,
+   "endFrame": 433,
+   "highlight": false
+  },
+  {
+   "text": "chest of them,",
+   "startFrame": 433,
+   "endFrame": 459,
+   "highlight": false
+  },
+  {
+   "text": "from before I",
+   "startFrame": 459,
+   "endFrame": 483,
+   "highlight": false
+  },
+  {
+   "text": "was born.",
+   "startFrame": 483,
+   "endFrame": 499,
+   "highlight": false
+  },
+  {
+   "text": "But I have",
+   "startFrame": 501,
+   "endFrame": 520,
+   "highlight": false
+  },
+  {
+   "text": "never once seen",
+   "startFrame": 520,
+   "endFrame": 548,
+   "highlight": false
+  },
+  {
+   "text": "her make one.",
+   "startFrame": 548,
+   "endFrame": 572,
+   "highlight": false
+  },
+  {
+   "text": "Not at Grandpa's",
+   "startFrame": 572,
+   "endFrame": 602,
+   "highlight": false
+  },
+  {
+   "text": "funeral. Not when",
+   "startFrame": 602,
+   "endFrame": 633,
+   "highlight": false
+  },
+  {
+   "text": "Dad lost his job.",
+   "startFrame": 633,
+   "endFrame": 665,
+   "highlight": false
+  },
+  {
+   "text": "She polished one",
+   "startFrame": 667,
+   "endFrame": 694,
+   "highlight": false
+  },
+  {
+   "text": "bead every Sunday,",
+   "startFrame": 694,
+   "endFrame": 724,
+   "highlight": false
+  },
+  {
+   "text": "though. The biggest",
+   "startFrame": 724,
+   "endFrame": 756,
+   "highlight": true
+  },
+  {
+   "text": "one. She kept",
+   "startFrame": 756,
+   "endFrame": 777,
+   "highlight": false
+  },
+  {
+   "text": "it in a",
+   "startFrame": 777,
+   "endFrame": 789,
+   "highlight": false
+  },
+  {
+   "text": "locket, apart",
+   "startFrame": 789,
+   "endFrame": 811,
+   "highlight": true
+  },
+  {
+   "text": "from all the rest.",
+   "startFrame": 811,
+   "endFrame": 841,
+   "highlight": false
+  },
+  {
+   "text": "Not even when",
+   "startFrame": 843,
+   "endFrame": 866,
+   "highlight": false
+  },
+  {
+   "text": "I broke my",
+   "startFrame": 866,
+   "endFrame": 883,
+   "highlight": false
+  },
+  {
+   "text": "arm and screamed",
+   "startFrame": 883,
+   "endFrame": 911,
+   "highlight": false
+  },
+  {
+   "text": "the whole way",
+   "startFrame": 911,
+   "endFrame": 933,
+   "highlight": false
+  },
+  {
+   "text": "to the hospital.",
+   "startFrame": 933,
+   "endFrame": 961,
+   "highlight": false
+  },
+  {
+   "text": "She just fixed",
+   "startFrame": 961,
+   "endFrame": 985,
+   "highlight": false
+  },
+  {
+   "text": "everything, calm",
+   "startFrame": 985,
+   "endFrame": 1013,
+   "highlight": false
+  },
+  {
+   "text": "as glass.",
+   "startFrame": 1013,
+   "endFrame": 1029,
+   "highlight": true
+  },
+  {
+   "text": "Kids said my",
+   "startFrame": 1031,
+   "endFrame": 1053,
+   "highlight": false
+  },
+  {
+   "text": "mom had a",
+   "startFrame": 1053,
+   "endFrame": 1070,
+   "highlight": false
+  },
+  {
+   "text": "heart of glass.",
+   "startFrame": 1070,
+   "endFrame": 1099,
+   "highlight": true
+  },
+  {
+   "text": "Cold. Smooth.",
+   "startFrame": 1099,
+   "endFrame": 1123,
+   "highlight": false
+  },
+  {
+   "text": "Impossible to",
+   "startFrame": 1123,
+   "endFrame": 1148,
+   "highlight": false
+  },
+  {
+   "text": "crack. I started",
+   "startFrame": 1148,
+   "endFrame": 1178,
+   "highlight": false
+  },
+  {
+   "text": "to believe them.",
+   "startFrame": 1178,
+   "endFrame": 1208,
+   "highlight": false
+  },
+  {
+   "text": "The day we",
+   "startFrame": 1210,
+   "endFrame": 1227,
+   "highlight": false
+  },
+  {
+   "text": "moved house, the",
+   "startFrame": 1227,
+   "endFrame": 1254,
+   "highlight": false
+  },
+  {
+   "text": "chest slipped",
+   "startFrame": 1254,
+   "endFrame": 1276,
+   "highlight": false
+  },
+  {
+   "text": "off the truck.",
+   "startFrame": 1276,
+   "endFrame": 1300,
+   "highlight": false
+  },
+  {
+   "text": "Ten thousand beads",
+   "startFrame": 1300,
+   "endFrame": 1331,
+   "highlight": false
+  },
+  {
+   "text": "exploded across",
+   "startFrame": 1331,
+   "endFrame": 1356,
+   "highlight": false
+  },
+  {
+   "text": "the street like rain.",
+   "startFrame": 1356,
+   "endFrame": 1392,
+   "highlight": false
+  },
+  {
+   "text": "Mom didn't grab",
+   "startFrame": 1394,
+   "endFrame": 1420,
+   "highlight": false
+  },
+  {
+   "text": "the handfuls.",
+   "startFrame": 1420,
+   "endFrame": 1443,
+   "highlight": false
+  },
+  {
+   "text": "She didn't grab",
+   "startFrame": 1443,
+   "endFrame": 1469,
+   "highlight": false
+  },
+  {
+   "text": "the rare ones.",
+   "startFrame": 1469,
+   "endFrame": 1493,
+   "highlight": false
+  },
+  {
+   "text": "She ran, screaming,",
+   "startFrame": 1493,
+   "endFrame": 1526,
+   "highlight": false
+  },
+  {
+   "text": "for one single",
+   "startFrame": 1526,
+   "endFrame": 1551,
+   "highlight": false
+  },
+  {
+   "text": "bead rolling toward",
+   "startFrame": 1551,
+   "endFrame": 1584,
+   "highlight": false
+  },
+  {
+   "text": "the drain.",
+   "startFrame": 1584,
+   "endFrame": 1601,
+   "highlight": false
+  },
+  {
+   "text": "This one is",
+   "startFrame": 1603,
+   "endFrame": 1623,
+   "highlight": false
+  },
+  {
+   "text": "from the night",
+   "startFrame": 1623,
+   "endFrame": 1648,
+   "highlight": false
+  },
+  {
+   "text": "you were born,",
+   "startFrame": 1648,
+   "endFrame": 1673,
+   "highlight": false
+  },
+  {
+   "text": "Max. You came",
+   "startFrame": 1673,
+   "endFrame": 1696,
+   "highlight": false
+  },
+  {
+   "text": "out silent. No",
+   "startFrame": 1696,
+   "endFrame": 1721,
+   "highlight": false
+  },
+  {
+   "text": "cry. The doctors",
+   "startFrame": 1721,
+   "endFrame": 1750,
+   "highlight": false
+  },
+  {
+   "text": "ran, and I",
+   "startFrame": 1750,
+   "endFrame": 1768,
+   "highlight": false
+  },
+  {
+   "text": "cried enough tears",
+   "startFrame": 1768,
+   "endFrame": 1800,
+   "highlight": false
+  },
+  {
+   "text": "for both of us.",
+   "startFrame": 1800,
+   "endFrame": 1827,
+   "highlight": false
+  },
+  {
+   "text": "Then you screamed",
+   "startFrame": 1829,
+   "endFrame": 1859,
+   "highlight": false
+  },
+  {
+   "text": "\u2014 and I",
+   "startFrame": 1859,
+   "endFrame": 1871,
+   "highlight": false
+  },
+  {
+   "text": "laughed and cried",
+   "startFrame": 1871,
+   "endFrame": 1901,
+   "highlight": false
+  },
+  {
+   "text": "at the same",
+   "startFrame": 1901,
+   "endFrame": 1920,
+   "highlight": false
+  },
+  {
+   "text": "time. This bead",
+   "startFrame": 1920,
+   "endFrame": 1946,
+   "highlight": false
+  },
+  {
+   "text": "is the moment",
+   "startFrame": 1946,
+   "endFrame": 1968,
+   "highlight": false
+  },
+  {
+   "text": "I knew you",
+   "startFrame": 1968,
+   "endFrame": 1986,
+   "highlight": false
+  },
+  {
+   "text": "would live. It's",
+   "startFrame": 1986,
+   "endFrame": 2014,
+   "highlight": false
+  },
+  {
+   "text": "the only memory",
+   "startFrame": 2014,
+   "endFrame": 2040,
+   "highlight": false
+  },
+  {
+   "text": "I can't lose.",
+   "startFrame": 2040,
+   "endFrame": 2062,
+   "highlight": false
+  },
+  {
+   "text": "At the station,",
+   "startFrame": 2064,
+   "endFrame": 2094,
+   "highlight": false
+  },
+  {
+   "text": "saying goodbye,",
+   "startFrame": 2094,
+   "endFrame": 2124,
+   "highlight": false
+  },
+  {
+   "text": "my mom finally",
+   "startFrame": 2124,
+   "endFrame": 2152,
+   "highlight": false
+  },
+  {
+   "text": "cried. One tear.",
+   "startFrame": 2152,
+   "endFrame": 2183,
+   "highlight": false
+  },
+  {
+   "text": "One small, perfect bead.",
+   "startFrame": 2183,
+   "endFrame": 2231,
+   "highlight": false
+  },
+  {
+   "text": "Keep this one.",
+   "startFrame": 2233,
+   "endFrame": 2256,
+   "highlight": false
+  },
+  {
+   "text": "So you never",
+   "startFrame": 2256,
+   "endFrame": 2275,
+   "highlight": false
+  },
+  {
+   "text": "forget today.",
+   "startFrame": 2275,
+   "endFrame": 2296,
+   "highlight": false
+  },
+  {
+   "text": "It's the smallest",
+   "startFrame": 2298,
+   "endFrame": 2327,
+   "highlight": false
+  },
+  {
+   "text": "bead I own.",
+   "startFrame": 2327,
+   "endFrame": 2346,
+   "highlight": false
+  },
+  {
+   "text": "It's the biggest",
+   "startFrame": 2346,
+   "endFrame": 2374,
+   "highlight": true
+  },
+  {
+   "text": "one she ever made.",
+   "startFrame": 2374,
+   "endFrame": 2405,
+   "highlight": false
+  }
+ ],
+ "beatTimings": [
+  {
+   "id": "hook_1",
+   "scene": "hook",
+   "speaker": "narrator",
+   "text": "In this world, every tear you cry turns into a bead of glass. And you have to keep it forever.",
+   "startFrame": 5,
+   "endFrame": 149,
+   "startSec": 0.16,
+   "endSec": 4.96
+  },
+  {
+   "id": "hook_2",
+   "scene": "hook",
+   "speaker": "narrator",
+   "text": "Because inside every bead is the memory of the moment that made you cry. Lose the bead, and the memory is gone. Forever.",
+   "startFrame": 151,
+   "endFrame": 353,
+   "startSec": 5.03,
+   "endSec": 11.766
+  },
+  {
+   "id": "world_1",
+   "scene": "world",
+   "speaker": "narrator",
+   "text": "My mom has thousands of beads. A whole wooden chest of them, from before I was born.",
+   "startFrame": 355,
+   "endFrame": 499,
+   "startSec": 11.836,
+   "endSec": 16.635
+  },
+  {
+   "id": "world_2",
+   "scene": "world",
+   "speaker": "narrator",
+   "text": "But I have never once seen her make one. Not at Grandpa's funeral. Not when Dad lost his job.",
+   "startFrame": 501,
+   "endFrame": 665,
+   "startSec": 16.705,
+   "endSec": 22.167
+  },
+  {
+   "id": "world_3",
+   "scene": "world",
+   "speaker": "narrator",
+   "text": "She polished one bead every Sunday, though. The biggest one. She kept it in a locket, apart from all the rest.",
+   "startFrame": 667,
+   "endFrame": 841,
+   "startSec": 22.237,
+   "endSec": 28.033
+  },
+  {
+   "id": "stakes_1",
+   "scene": "stakes",
+   "speaker": "narrator",
+   "text": "Not even when I broke my arm and screamed the whole way to the hospital. She just fixed everything, calm as glass.",
+   "startFrame": 843,
+   "endFrame": 1029,
+   "startSec": 28.103,
+   "endSec": 34.289
+  },
+  {
+   "id": "stakes_2",
+   "scene": "stakes",
+   "speaker": "narrator",
+   "text": "Kids said my mom had a heart of glass. Cold. Smooth. Impossible to crack. I started to believe them.",
+   "startFrame": 1031,
+   "endFrame": 1208,
+   "startSec": 34.359,
+   "endSec": 40.261
+  },
+  {
+   "id": "climax_1",
+   "scene": "climax",
+   "speaker": "narrator",
+   "text": "The day we moved house, the chest slipped off the truck. Ten thousand beads exploded across the street like rain.",
+   "startFrame": 1210,
+   "endFrame": 1392,
+   "startSec": 40.331,
+   "endSec": 46.392
+  },
+  {
+   "id": "climax_2",
+   "scene": "climax",
+   "speaker": "narrator",
+   "text": "Mom didn't grab the handfuls. She didn't grab the rare ones. She ran, screaming, for one single bead rolling toward the drain.",
+   "startFrame": 1394,
+   "endFrame": 1601,
+   "startSec": 46.462,
+   "endSec": 53.367
+  },
+  {
+   "id": "twist_1",
+   "scene": "twist",
+   "speaker": "mom",
+   "text": "This one is from the night you were born, Max. You came out silent. No cry. The doctors ran, and I cried enough tears for both of us.",
+   "startFrame": 1603,
+   "endFrame": 1827,
+   "startSec": 53.437,
+   "endSec": 60.909
+  },
+  {
+   "id": "twist_2",
+   "scene": "twist",
+   "speaker": "mom",
+   "text": "Then you screamed \u2014 and I laughed and cried at the same time. This bead is the moment I knew you would live. It's the only memory I can't lose.",
+   "startFrame": 1829,
+   "endFrame": 2062,
+   "startSec": 60.979,
+   "endSec": 68.742
+  },
+  {
+   "id": "finale_1",
+   "scene": "finale",
+   "speaker": "narrator",
+   "text": "At the station, saying goodbye, my mom finally cried. One tear. One small, perfect bead.",
+   "startFrame": 2064,
+   "endFrame": 2231,
+   "startSec": 68.812,
+   "endSec": 74.364
+  },
+  {
+   "id": "finale_2",
+   "scene": "finale",
+   "speaker": "mom",
+   "text": "Keep this one. So you never forget today.",
+   "startFrame": 2233,
+   "endFrame": 2296,
+   "startSec": 74.434,
+   "endSec": 76.536
+  },
+  {
+   "id": "finale_3",
+   "scene": "finale",
+   "speaker": "me",
+   "text": "It's the smallest bead I own. It's the biggest one she ever made.",
+   "startFrame": 2298,
+   "endFrame": 2405,
+   "startSec": 76.606,
+   "endSec": 80.164
+  }
+ ]
+}

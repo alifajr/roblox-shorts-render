@@ -25,10 +25,40 @@ on:
           - PartyLawShort
           - OneDollarLawShort
           - SmileLawShort
+          - EightWordsShort
+          - SixYearsOldShort
+          - HeartOfGlassShort
+          - UnluckiestKidShort
+          - GrandpaTwentyFiveShort
+          - ManNobodyRemembersShort
+          - NeverStopsComplainingShort
+          - NineOClockShort
+          - QuietHeartShort
+          - ChefLostTasteShort
+          - ParentBatteryShort
+          - HugMinutesShort
+          - MemoryTradeShort
+          - SharedHealthBarShort
+          - LastDinnersShort
+          - PromiseStarsShort
+          - YourBruisesShort
+          - OneSentenceShort
+          - SorryJarShort
+          - MothersFlowerShort
+          - SkipTokensShort
+          - RainOnLiarsShort
+          - MidnightMinutesShort
+          - LastOpeningsShort
+          - PhotoMemoryShort
+          - MoonRentShort
+          - TheFadingShort
+          - StreetlightSecretsShort
+          - BirthdayThiefShort
+          - LastTrainShort
       chunks:
         description: "Parallel pieces (more pieces = faster, 1 = single machine)"
         required: true
-        default: "6"
+        default: "3"
         type: choice
         options:
           - "1"
@@ -36,7 +66,6 @@ on:
           - "3"
           - "4"
           - "6"
-          - "8"
 
 jobs:
   plan:

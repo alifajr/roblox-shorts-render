@@ -1,0 +1,1221 @@
+{
+ "fps": 30,
+ "sampleRate": 24000,
+ "durationInSeconds": 90.882,
+ "durationInFrames": 2726,
+ "voice": "am_adam",
+ "baseSpeed": 1.02,
+ "pitchSpeedFactor": 1.35,
+ "beatTimings": [
+  {
+   "id": "hook_1",
+   "scene": "hook",
+   "speaker": "narrator",
+   "text": "In this world, every door shows a glowing number: how many more times it will ever open for you.",
+   "startFrame": 5,
+   "endFrame": 117,
+   "startSec": 0.167,
+   "endSec": 3.91
+  },
+  {
+   "id": "hook_2",
+   "scene": "hook",
+   "speaker": "narrator",
+   "text": "Open it, and the number drops. When it reaches zero, that door will never open for you again. Not for knocking. Not for begging. Not ever.",
+   "startFrame": 119,
+   "endFrame": 286,
+   "startSec": 3.977,
+   "endSec": 9.534
+  },
+  {
+   "id": "world_1",
+   "scene": "world",
+   "speaker": "narrator",
+   "text": "Ana's school door said one hundred and eighty \u2014 exactly the days left until summer. The dentist's door said two, and Ana was very careful with her teeth.",
+   "startFrame": 288,
+   "endFrame": 485,
+   "startSec": 9.601,
+   "endSec": 16.152
+  },
+  {
+   "id": "world_2",
+   "scene": "world",
+   "speaker": "narrator",
+   "text": "Nobody wasted openings. People climbed through windows at parties and passed the baby out over the garden fence, and grandmothers counted every single swing of the gate.",
+   "startFrame": 487,
+   "endFrame": 695,
+   "startSec": 16.219,
+   "endSec": 23.176
+  },
+  {
+   "id": "stakes_1",
+   "scene": "stakes",
+   "speaker": "narrator",
+   "text": "Ana's best friend Zoe was moving to another country in June. The number over Zoe's front door \u2014 the number only Ana could see \u2014 said two.",
+   "startFrame": 697,
+   "endFrame": 874,
+   "startSec": 23.242,
+   "endSec": 29.131
+  },
+  {
+   "id": "stakes_2",
+   "scene": "stakes",
+   "speaker": "narrator",
+   "text": "Two more times. Ana planned them like treasure. The first one, she wasted \u2014 she spent the whole visit on her phone, arguing about a game, and left early.",
+   "startFrame": 876,
+   "endFrame": 1058,
+   "startSec": 29.198,
+   "endSec": 35.252
+  },
+  {
+   "id": "stakes_3",
+   "scene": "stakes",
+   "speaker": "narrator",
+   "text": "That night the number said one. And Zoe \u2014 Zoe had stopped coming to Ana's house weeks ago. She never called. She never cried about leaving. Ana decided her best friend didn't care.",
+   "startFrame": 1060,
+   "endFrame": 1280,
+   "startSec": 35.319,
+   "endSec": 42.671
+  },
+  {
+   "id": "climax_1",
+   "scene": "climax",
+   "speaker": "nico",
+   "text": "Why does Zoe always meet you at the park now? Why doesn't she come in anymore?",
+   "startFrame": 1282,
+   "endFrame": 1370,
+   "startSec": 42.738,
+   "endSec": 45.683
+  },
+  {
+   "id": "climax_2",
+   "scene": "climax",
+   "speaker": "narrator",
+   "text": "Ana ran to her own front door and looked up. She had never once checked what Zoe saw there. The number over Ana's door \u2014 Zoe's number \u2014 said one.",
+   "startFrame": 1372,
+   "endFrame": 1553,
+   "startSec": 45.75,
+   "endSec": 51.758
+  },
+  {
+   "id": "climax_3",
+   "scene": "climax",
+   "speaker": "narrator",
+   "text": "Zoe had been saving it. Every park bench, every video call, every rainy walk home \u2014 Zoe had spent nothing. She was keeping her last opening for goodbye.",
+   "startFrame": 1555,
+   "endFrame": 1754,
+   "startSec": 51.824,
+   "endSec": 58.471
+  },
+  {
+   "id": "climax_4",
+   "scene": "climax",
+   "speaker": "narrator",
+   "text": "The moving truck came on a Saturday. Ana stood across the street from Zoe's house with her heart pounding, watching the number over the door. One.",
+   "startFrame": 1756,
+   "endFrame": 1929,
+   "startSec": 58.538,
+   "endSec": 64.314
+  },
+  {
+   "id": "twist_1",
+   "scene": "twist",
+   "speaker": "narrator",
+   "text": "That evening, Ana's doorbell rang. Zoe stood on the step with a backpack and a sleeping bag \u2014 and the number above Ana's door ticked, one, to zero.",
+   "startFrame": 1931,
+   "endFrame": 2114,
+   "startSec": 64.381,
+   "endSec": 70.482
+  },
+  {
+   "id": "twist_2",
+   "scene": "twist",
+   "speaker": "zoe",
+   "text": "Your turn.",
+   "startFrame": 2116,
+   "endFrame": 2133,
+   "startSec": 70.549,
+   "endSec": 71.084
+  },
+  {
+   "id": "finale_1",
+   "scene": "finale",
+   "speaker": "narrator",
+   "text": "So Ana packed her bag, walked across the street, and pushed open Zoe's door. One \u2014 to zero.",
+   "startFrame": 2135,
+   "endFrame": 2249,
+   "startSec": 71.151,
+   "endSec": 74.957
+  },
+  {
+   "id": "finale_2",
+   "scene": "finale",
+   "speaker": "narrator",
+   "text": "They spent the last night in Zoe's empty house, eating noodles on the floor where the couch used to be, while the moving boxes watched like furniture.",
+   "startFrame": 2251,
+   "endFrame": 2428,
+   "startSec": 75.024,
+   "endSec": 80.921
+  },
+  {
+   "id": "finale_3",
+   "scene": "finale",
+   "speaker": "narrator",
+   "text": "In the morning, Zoe's family drove away. The number over her door said zero. The number over Ana's door said zero.",
+   "startFrame": 2430,
+   "endFrame": 2576,
+   "startSec": 80.987,
+   "endSec": 85.853
+  },
+  {
+   "id": "finale_4",
+   "scene": "finale",
+   "speaker": "narrator",
+   "text": "But the porch between the two houses had never had a door at all. Some places, the numbers can't follow you.",
+   "startFrame": 2578,
+   "endFrame": 2709,
+   "startSec": 85.92,
+   "endSec": 90.315
+  }
+ ],
+ "captions": [
+  {
+   "text": "In this world,",
+   "startFrame": 5,
+   "endFrame": 23,
+   "highlight": false
+  },
+  {
+   "text": "every door",
+   "startFrame": 23,
+   "endFrame": 36,
+   "highlight": false
+  },
+  {
+   "text": "shows a",
+   "startFrame": 36,
+   "endFrame": 44,
+   "highlight": false
+  },
+  {
+   "text": "glowing number:",
+   "startFrame": 44,
+   "endFrame": 64,
+   "highlight": false
+  },
+  {
+   "text": "how many more",
+   "startFrame": 64,
+   "endFrame": 80,
+   "highlight": false
+  },
+  {
+   "text": "times it",
+   "startFrame": 80,
+   "endFrame": 90,
+   "highlight": false
+  },
+  {
+   "text": "will ever",
+   "startFrame": 90,
+   "endFrame": 102,
+   "highlight": false
+  },
+  {
+   "text": "open for",
+   "startFrame": 102,
+   "endFrame": 112,
+   "highlight": false
+  },
+  {
+   "text": "you.",
+   "startFrame": 112,
+   "endFrame": 117,
+   "highlight": false
+  },
+  {
+   "text": "Open it,",
+   "startFrame": 119,
+   "endFrame": 129,
+   "highlight": false
+  },
+  {
+   "text": "and the number",
+   "startFrame": 129,
+   "endFrame": 148,
+   "highlight": false
+  },
+  {
+   "text": "drops. When",
+   "startFrame": 148,
+   "endFrame": 162,
+   "highlight": false
+  },
+  {
+   "text": "it reaches zero,",
+   "startFrame": 162,
+   "endFrame": 183,
+   "highlight": false
+  },
+  {
+   "text": "that door",
+   "startFrame": 183,
+   "endFrame": 195,
+   "highlight": false
+  },
+  {
+   "text": "will never",
+   "startFrame": 195,
+   "endFrame": 208,
+   "highlight": false
+  },
+  {
+   "text": "open for",
+   "startFrame": 208,
+   "endFrame": 218,
+   "highlight": false
+  },
+  {
+   "text": "you again. Not",
+   "startFrame": 218,
+   "endFrame": 236,
+   "highlight": false
+  },
+  {
+   "text": "for knocking. Not",
+   "startFrame": 236,
+   "endFrame": 259,
+   "highlight": false
+  },
+  {
+   "text": "for begging. Not",
+   "startFrame": 259,
+   "endFrame": 279,
+   "highlight": false
+  },
+  {
+   "text": "ever.",
+   "startFrame": 279,
+   "endFrame": 286,
+   "highlight": false
+  },
+  {
+   "text": "Ana's school",
+   "startFrame": 288,
+   "endFrame": 305,
+   "highlight": false
+  },
+  {
+   "text": "door said",
+   "startFrame": 305,
+   "endFrame": 317,
+   "highlight": false
+  },
+  {
+   "text": "one hundred and",
+   "startFrame": 317,
+   "endFrame": 338,
+   "highlight": false
+  },
+  {
+   "text": "eighty \u2014",
+   "startFrame": 338,
+   "endFrame": 349,
+   "highlight": false
+  },
+  {
+   "text": "exactly the",
+   "startFrame": 349,
+   "endFrame": 365,
+   "highlight": false
+  },
+  {
+   "text": "days left",
+   "startFrame": 365,
+   "endFrame": 377,
+   "highlight": false
+  },
+  {
+   "text": "until summer.",
+   "startFrame": 377,
+   "endFrame": 396,
+   "highlight": false
+  },
+  {
+   "text": "The dentist's door",
+   "startFrame": 396,
+   "endFrame": 421,
+   "highlight": false
+  },
+  {
+   "text": "said two,",
+   "startFrame": 421,
+   "endFrame": 433,
+   "highlight": false
+  },
+  {
+   "text": "and Ana was",
+   "startFrame": 433,
+   "endFrame": 449,
+   "highlight": false
+  },
+  {
+   "text": "very careful",
+   "startFrame": 449,
+   "endFrame": 465,
+   "highlight": false
+  },
+  {
+   "text": "with her",
+   "startFrame": 465,
+   "endFrame": 477,
+   "highlight": false
+  },
+  {
+   "text": "teeth.",
+   "startFrame": 477,
+   "endFrame": 485,
+   "highlight": false
+  },
+  {
+   "text": "Nobody wasted",
+   "startFrame": 487,
+   "endFrame": 504,
+   "highlight": false
+  },
+  {
+   "text": "openings. People",
+   "startFrame": 504,
+   "endFrame": 525,
+   "highlight": false
+  },
+  {
+   "text": "climbed through",
+   "startFrame": 525,
+   "endFrame": 545,
+   "highlight": false
+  },
+  {
+   "text": "windows at",
+   "startFrame": 545,
+   "endFrame": 559,
+   "highlight": false
+  },
+  {
+   "text": "parties and",
+   "startFrame": 559,
+   "endFrame": 573,
+   "highlight": false
+  },
+  {
+   "text": "passed the",
+   "startFrame": 573,
+   "endFrame": 586,
+   "highlight": false
+  },
+  {
+   "text": "baby out",
+   "startFrame": 586,
+   "endFrame": 597,
+   "highlight": false
+  },
+  {
+   "text": "over the",
+   "startFrame": 597,
+   "endFrame": 608,
+   "highlight": false
+  },
+  {
+   "text": "garden fence,",
+   "startFrame": 608,
+   "endFrame": 625,
+   "highlight": false
+  },
+  {
+   "text": "and grandmothers counted",
+   "startFrame": 625,
+   "endFrame": 657,
+   "highlight": false
+  },
+  {
+   "text": "every single",
+   "startFrame": 657,
+   "endFrame": 672,
+   "highlight": false
+  },
+  {
+   "text": "swing of",
+   "startFrame": 672,
+   "endFrame": 683,
+   "highlight": false
+  },
+  {
+   "text": "the gate.",
+   "startFrame": 683,
+   "endFrame": 695,
+   "highlight": false
+  },
+  {
+   "text": "Ana's best",
+   "startFrame": 697,
+   "endFrame": 711,
+   "highlight": false
+  },
+  {
+   "text": "friend Zoe",
+   "startFrame": 711,
+   "endFrame": 725,
+   "highlight": false
+  },
+  {
+   "text": "was moving to",
+   "startFrame": 725,
+   "endFrame": 743,
+   "highlight": false
+  },
+  {
+   "text": "another country",
+   "startFrame": 743,
+   "endFrame": 764,
+   "highlight": false
+  },
+  {
+   "text": "in June. The",
+   "startFrame": 764,
+   "endFrame": 781,
+   "highlight": false
+  },
+  {
+   "text": "number over",
+   "startFrame": 781,
+   "endFrame": 796,
+   "highlight": false
+  },
+  {
+   "text": "Zoe's front",
+   "startFrame": 796,
+   "endFrame": 811,
+   "highlight": false
+  },
+  {
+   "text": "door \u2014",
+   "startFrame": 811,
+   "endFrame": 820,
+   "highlight": false
+  },
+  {
+   "text": "the number only",
+   "startFrame": 820,
+   "endFrame": 841,
+   "highlight": false
+  },
+  {
+   "text": "Ana could see",
+   "startFrame": 841,
+   "endFrame": 859,
+   "highlight": false
+  },
+  {
+   "text": "\u2014 said two.",
+   "startFrame": 859,
+   "endFrame": 874,
+   "highlight": false
+  },
+  {
+   "text": "Two more times.",
+   "startFrame": 876,
+   "endFrame": 895,
+   "highlight": false
+  },
+  {
+   "text": "Ana planned them",
+   "startFrame": 895,
+   "endFrame": 915,
+   "highlight": false
+  },
+  {
+   "text": "like treasure.",
+   "startFrame": 915,
+   "endFrame": 933,
+   "highlight": false
+  },
+  {
+   "text": "The first one,",
+   "startFrame": 933,
+   "endFrame": 951,
+   "highlight": false
+  },
+  {
+   "text": "she wasted \u2014",
+   "startFrame": 951,
+   "endFrame": 966,
+   "highlight": false
+  },
+  {
+   "text": "she spent the",
+   "startFrame": 966,
+   "endFrame": 983,
+   "highlight": false
+  },
+  {
+   "text": "whole visit",
+   "startFrame": 983,
+   "endFrame": 997,
+   "highlight": false
+  },
+  {
+   "text": "on her phone,",
+   "startFrame": 997,
+   "endFrame": 1013,
+   "highlight": false
+  },
+  {
+   "text": "arguing about",
+   "startFrame": 1013,
+   "endFrame": 1030,
+   "highlight": false
+  },
+  {
+   "text": "a game, and",
+   "startFrame": 1030,
+   "endFrame": 1044,
+   "highlight": false
+  },
+  {
+   "text": "left early.",
+   "startFrame": 1044,
+   "endFrame": 1058,
+   "highlight": false
+  },
+  {
+   "text": "That night",
+   "startFrame": 1060,
+   "endFrame": 1073,
+   "highlight": false
+  },
+  {
+   "text": "the number said",
+   "startFrame": 1073,
+   "endFrame": 1093,
+   "highlight": false
+  },
+  {
+   "text": "one. And",
+   "startFrame": 1093,
+   "endFrame": 1103,
+   "highlight": false
+  },
+  {
+   "text": "Zoe \u2014 Zoe",
+   "startFrame": 1103,
+   "endFrame": 1115,
+   "highlight": false
+  },
+  {
+   "text": "had stopped coming",
+   "startFrame": 1115,
+   "endFrame": 1139,
+   "highlight": false
+  },
+  {
+   "text": "to Ana's house",
+   "startFrame": 1139,
+   "endFrame": 1157,
+   "highlight": false
+  },
+  {
+   "text": "weeks ago.",
+   "startFrame": 1157,
+   "endFrame": 1170,
+   "highlight": false
+  },
+  {
+   "text": "She never called.",
+   "startFrame": 1170,
+   "endFrame": 1192,
+   "highlight": false
+  },
+  {
+   "text": "She never cried",
+   "startFrame": 1192,
+   "endFrame": 1212,
+   "highlight": false
+  },
+  {
+   "text": "about leaving.",
+   "startFrame": 1212,
+   "endFrame": 1230,
+   "highlight": false
+  },
+  {
+   "text": "Ana decided her",
+   "startFrame": 1230,
+   "endFrame": 1250,
+   "highlight": false
+  },
+  {
+   "text": "best friend",
+   "startFrame": 1250,
+   "endFrame": 1264,
+   "highlight": false
+  },
+  {
+   "text": "didn't care.",
+   "startFrame": 1264,
+   "endFrame": 1280,
+   "highlight": false
+  },
+  {
+   "text": "Why does Zoe",
+   "startFrame": 1282,
+   "endFrame": 1297,
+   "highlight": false
+  },
+  {
+   "text": "always meet",
+   "startFrame": 1297,
+   "endFrame": 1310,
+   "highlight": false
+  },
+  {
+   "text": "you at the",
+   "startFrame": 1310,
+   "endFrame": 1322,
+   "highlight": false
+  },
+  {
+   "text": "park now?",
+   "startFrame": 1322,
+   "endFrame": 1333,
+   "highlight": false
+  },
+  {
+   "text": "Why doesn't she",
+   "startFrame": 1333,
+   "endFrame": 1352,
+   "highlight": false
+  },
+  {
+   "text": "come in",
+   "startFrame": 1352,
+   "endFrame": 1360,
+   "highlight": false
+  },
+  {
+   "text": "anymore?",
+   "startFrame": 1360,
+   "endFrame": 1370,
+   "highlight": false
+  },
+  {
+   "text": "Ana ran to",
+   "startFrame": 1372,
+   "endFrame": 1386,
+   "highlight": false
+  },
+  {
+   "text": "her own front",
+   "startFrame": 1386,
+   "endFrame": 1403,
+   "highlight": false
+  },
+  {
+   "text": "door and",
+   "startFrame": 1403,
+   "endFrame": 1414,
+   "highlight": false
+  },
+  {
+   "text": "looked up.",
+   "startFrame": 1414,
+   "endFrame": 1427,
+   "highlight": false
+  },
+  {
+   "text": "She had never",
+   "startFrame": 1427,
+   "endFrame": 1445,
+   "highlight": false
+  },
+  {
+   "text": "once checked",
+   "startFrame": 1445,
+   "endFrame": 1461,
+   "highlight": false
+  },
+  {
+   "text": "what Zoe",
+   "startFrame": 1461,
+   "endFrame": 1472,
+   "highlight": false
+  },
+  {
+   "text": "saw there. The",
+   "startFrame": 1472,
+   "endFrame": 1491,
+   "highlight": false
+  },
+  {
+   "text": "number over",
+   "startFrame": 1491,
+   "endFrame": 1506,
+   "highlight": false
+  },
+  {
+   "text": "Ana's door",
+   "startFrame": 1506,
+   "endFrame": 1519,
+   "highlight": false
+  },
+  {
+   "text": "\u2014 Zoe's number",
+   "startFrame": 1519,
+   "endFrame": 1538,
+   "highlight": false
+  },
+  {
+   "text": "\u2014 said one.",
+   "startFrame": 1538,
+   "endFrame": 1553,
+   "highlight": false
+  },
+  {
+   "text": "Zoe had been",
+   "startFrame": 1555,
+   "endFrame": 1572,
+   "highlight": false
+  },
+  {
+   "text": "saving it.",
+   "startFrame": 1572,
+   "endFrame": 1586,
+   "highlight": false
+  },
+  {
+   "text": "Every park",
+   "startFrame": 1586,
+   "endFrame": 1600,
+   "highlight": false
+  },
+  {
+   "text": "bench, every",
+   "startFrame": 1600,
+   "endFrame": 1617,
+   "highlight": false
+  },
+  {
+   "text": "video call,",
+   "startFrame": 1617,
+   "endFrame": 1633,
+   "highlight": false
+  },
+  {
+   "text": "every rainy",
+   "startFrame": 1633,
+   "endFrame": 1648,
+   "highlight": false
+  },
+  {
+   "text": "walk home",
+   "startFrame": 1648,
+   "endFrame": 1661,
+   "highlight": false
+  },
+  {
+   "text": "\u2014 Zoe had",
+   "startFrame": 1661,
+   "endFrame": 1674,
+   "highlight": false
+  },
+  {
+   "text": "spent nothing.",
+   "startFrame": 1674,
+   "endFrame": 1693,
+   "highlight": false
+  },
+  {
+   "text": "She was keeping",
+   "startFrame": 1693,
+   "endFrame": 1714,
+   "highlight": false
+  },
+  {
+   "text": "her last opening",
+   "startFrame": 1714,
+   "endFrame": 1737,
+   "highlight": false
+  },
+  {
+   "text": "for goodbye.",
+   "startFrame": 1737,
+   "endFrame": 1754,
+   "highlight": false
+  },
+  {
+   "text": "The moving truck",
+   "startFrame": 1756,
+   "endFrame": 1776,
+   "highlight": false
+  },
+  {
+   "text": "came on",
+   "startFrame": 1776,
+   "endFrame": 1785,
+   "highlight": false
+  },
+  {
+   "text": "a Saturday. Ana",
+   "startFrame": 1785,
+   "endFrame": 1804,
+   "highlight": false
+  },
+  {
+   "text": "stood across",
+   "startFrame": 1804,
+   "endFrame": 1820,
+   "highlight": false
+  },
+  {
+   "text": "the street from",
+   "startFrame": 1820,
+   "endFrame": 1839,
+   "highlight": false
+  },
+  {
+   "text": "Zoe's house",
+   "startFrame": 1839,
+   "endFrame": 1853,
+   "highlight": false
+  },
+  {
+   "text": "with her",
+   "startFrame": 1853,
+   "endFrame": 1863,
+   "highlight": false
+  },
+  {
+   "text": "heart pounding,",
+   "startFrame": 1863,
+   "endFrame": 1882,
+   "highlight": false
+  },
+  {
+   "text": "watching the",
+   "startFrame": 1882,
+   "endFrame": 1897,
+   "highlight": false
+  },
+  {
+   "text": "number over",
+   "startFrame": 1897,
+   "endFrame": 1911,
+   "highlight": false
+  },
+  {
+   "text": "the door. One.",
+   "startFrame": 1911,
+   "endFrame": 1929,
+   "highlight": false
+  },
+  {
+   "text": "That evening,",
+   "startFrame": 1931,
+   "endFrame": 1948,
+   "highlight": false
+  },
+  {
+   "text": "Ana's doorbell",
+   "startFrame": 1948,
+   "endFrame": 1967,
+   "highlight": false
+  },
+  {
+   "text": "rang. Zoe",
+   "startFrame": 1967,
+   "endFrame": 1979,
+   "highlight": false
+  },
+  {
+   "text": "stood on",
+   "startFrame": 1979,
+   "endFrame": 1990,
+   "highlight": false
+  },
+  {
+   "text": "the step with",
+   "startFrame": 1990,
+   "endFrame": 2008,
+   "highlight": false
+  },
+  {
+   "text": "a backpack and",
+   "startFrame": 2008,
+   "endFrame": 2027,
+   "highlight": false
+  },
+  {
+   "text": "a sleeping bag",
+   "startFrame": 2027,
+   "endFrame": 2045,
+   "highlight": false
+  },
+  {
+   "text": "\u2014 and the",
+   "startFrame": 2045,
+   "endFrame": 2057,
+   "highlight": false
+  },
+  {
+   "text": "number above",
+   "startFrame": 2057,
+   "endFrame": 2074,
+   "highlight": false
+  },
+  {
+   "text": "Ana's door",
+   "startFrame": 2074,
+   "endFrame": 2087,
+   "highlight": false
+  },
+  {
+   "text": "ticked, one,",
+   "startFrame": 2087,
+   "endFrame": 2103,
+   "highlight": false
+  },
+  {
+   "text": "to zero.",
+   "startFrame": 2103,
+   "endFrame": 2114,
+   "highlight": false
+  },
+  {
+   "text": "Your turn.",
+   "startFrame": 2116,
+   "endFrame": 2133,
+   "highlight": false
+  },
+  {
+   "text": "So Ana packed",
+   "startFrame": 2135,
+   "endFrame": 2153,
+   "highlight": false
+  },
+  {
+   "text": "her bag, walked",
+   "startFrame": 2153,
+   "endFrame": 2173,
+   "highlight": false
+  },
+  {
+   "text": "across the",
+   "startFrame": 2173,
+   "endFrame": 2187,
+   "highlight": false
+  },
+  {
+   "text": "street, and",
+   "startFrame": 2187,
+   "endFrame": 2202,
+   "highlight": false
+  },
+  {
+   "text": "pushed open",
+   "startFrame": 2202,
+   "endFrame": 2216,
+   "highlight": false
+  },
+  {
+   "text": "Zoe's door.",
+   "startFrame": 2216,
+   "endFrame": 2231,
+   "highlight": false
+  },
+  {
+   "text": "One \u2014 to",
+   "startFrame": 2231,
+   "endFrame": 2242,
+   "highlight": false
+  },
+  {
+   "text": "zero.",
+   "startFrame": 2242,
+   "endFrame": 2249,
+   "highlight": false
+  },
+  {
+   "text": "They spent",
+   "startFrame": 2251,
+   "endFrame": 2264,
+   "highlight": false
+  },
+  {
+   "text": "the last night",
+   "startFrame": 2264,
+   "endFrame": 2281,
+   "highlight": false
+  },
+  {
+   "text": "in Zoe's empty",
+   "startFrame": 2281,
+   "endFrame": 2299,
+   "highlight": false
+  },
+  {
+   "text": "house, eating",
+   "startFrame": 2299,
+   "endFrame": 2315,
+   "highlight": false
+  },
+  {
+   "text": "noodles on",
+   "startFrame": 2315,
+   "endFrame": 2328,
+   "highlight": false
+  },
+  {
+   "text": "the floor where",
+   "startFrame": 2328,
+   "endFrame": 2347,
+   "highlight": false
+  },
+  {
+   "text": "the couch used",
+   "startFrame": 2347,
+   "endFrame": 2365,
+   "highlight": false
+  },
+  {
+   "text": "to be, while",
+   "startFrame": 2365,
+   "endFrame": 2380,
+   "highlight": false
+  },
+  {
+   "text": "the moving boxes",
+   "startFrame": 2380,
+   "endFrame": 2400,
+   "highlight": false
+  },
+  {
+   "text": "watched like",
+   "startFrame": 2400,
+   "endFrame": 2415,
+   "highlight": false
+  },
+  {
+   "text": "furniture.",
+   "startFrame": 2415,
+   "endFrame": 2428,
+   "highlight": false
+  },
+  {
+   "text": "In the morning,",
+   "startFrame": 2430,
+   "endFrame": 2451,
+   "highlight": false
+  },
+  {
+   "text": "Zoe's family",
+   "startFrame": 2451,
+   "endFrame": 2467,
+   "highlight": false
+  },
+  {
+   "text": "drove away.",
+   "startFrame": 2467,
+   "endFrame": 2482,
+   "highlight": false
+  },
+  {
+   "text": "The number over",
+   "startFrame": 2482,
+   "endFrame": 2503,
+   "highlight": false
+  },
+  {
+   "text": "her door said",
+   "startFrame": 2503,
+   "endFrame": 2521,
+   "highlight": false
+  },
+  {
+   "text": "zero. The",
+   "startFrame": 2521,
+   "endFrame": 2533,
+   "highlight": false
+  },
+  {
+   "text": "number over",
+   "startFrame": 2533,
+   "endFrame": 2548,
+   "highlight": false
+  },
+  {
+   "text": "Ana's door",
+   "startFrame": 2548,
+   "endFrame": 2562,
+   "highlight": false
+  },
+  {
+   "text": "said zero.",
+   "startFrame": 2562,
+   "endFrame": 2576,
+   "highlight": false
+  },
+  {
+   "text": "But the porch",
+   "startFrame": 2578,
+   "endFrame": 2595,
+   "highlight": false
+  },
+  {
+   "text": "between the",
+   "startFrame": 2595,
+   "endFrame": 2609,
+   "highlight": false
+  },
+  {
+   "text": "two houses had",
+   "startFrame": 2609,
+   "endFrame": 2628,
+   "highlight": false
+  },
+  {
+   "text": "never had",
+   "startFrame": 2628,
+   "endFrame": 2640,
+   "highlight": false
+  },
+  {
+   "text": "a door at",
+   "startFrame": 2640,
+   "endFrame": 2651,
+   "highlight": false
+  },
+  {
+   "text": "all. Some",
+   "startFrame": 2651,
+   "endFrame": 2663,
+   "highlight": false
+  },
+  {
+   "text": "places, the",
+   "startFrame": 2663,
+   "endFrame": 2678,
+   "highlight": false
+  },
+  {
+   "text": "numbers can't",
+   "startFrame": 2678,
+   "endFrame": 2695,
+   "highlight": false
+  },
+  {
+   "text": "follow you.",
+   "startFrame": 2695,
+   "endFrame": 2709,
+   "highlight": false
+  }
+ ]
+}

@@ -1,0 +1,1307 @@
+{
+ "fps": 30,
+ "sampleRate": 24000,
+ "durationInSeconds": 97.872,
+ "durationInFrames": 2936,
+ "voice": "am_adam",
+ "baseSpeed": 1.02,
+ "pitchSpeedFactor": 1.35,
+ "beatTimings": [
+  {
+   "id": "hook_1",
+   "scene": "hook",
+   "speaker": "narrator",
+   "text": "In this world, if nobody says your name for one whole year, you begin to fade.",
+   "startFrame": 5,
+   "endFrame": 98,
+   "startSec": 0.167,
+   "endSec": 3.282
+  },
+  {
+   "id": "hook_2",
+   "scene": "hook",
+   "speaker": "narrator",
+   "text": "First your shadow goes. Then your voice gets thin as paper. Then the rest of you follows \u2014 one quiet piece at a time.",
+   "startFrame": 100,
+   "endFrame": 244,
+   "startSec": 3.349,
+   "endSec": 8.125
+  },
+  {
+   "id": "world_1",
+   "scene": "world",
+   "speaker": "narrator",
+   "text": "So people in town wore name tags and greeted each other loudly, and the radio read out birthdays every morning, and grandmothers phoned every Sunday just to say their grandchildren's names.",
+   "startFrame": 246,
+   "endFrame": 477,
+   "startSec": 8.192,
+   "endSec": 15.897
+  },
+  {
+   "id": "world_2",
+   "scene": "world",
+   "speaker": "narrator",
+   "text": "Everyone's name was said a hundred times a year. Everyone's \u2014 except the old man at the edge of town, who lived alone in the lighthouse keeper's cottage.",
+   "startFrame": 479,
+   "endFrame": 668,
+   "startSec": 15.964,
+   "endSec": 22.262
+  },
+  {
+   "id": "stakes_1",
+   "scene": "stakes",
+   "speaker": "narrator",
+   "text": "People called him 'the old man.' They called him 'sir.' Theo, who delivered his groceries every week, had never in his life heard anyone say the old man's actual name.",
+   "startFrame": 670,
+   "endFrame": 877,
+   "startSec": 22.329,
+   "endSec": 29.238
+  },
+  {
+   "id": "stakes_2",
+   "scene": "stakes",
+   "speaker": "narrator",
+   "text": "In March, Theo noticed the old man had no shadow. In May, his voice had gone thin as tissue. By October, Theo could see the wallpaper through his hands.",
+   "startFrame": 879,
+   "endFrame": 1076,
+   "startSec": 29.304,
+   "endSec": 35.864
+  },
+  {
+   "id": "stakes_3",
+   "scene": "stakes",
+   "speaker": "narrator",
+   "text": "The postman told Theo the last time anyone had said the old man's name out loud was at his wife's memorial \u2014 three hundred and forty days ago. Twenty-five days left.",
+   "startFrame": 1078,
+   "endFrame": 1293,
+   "startSec": 35.931,
+   "endSec": 43.094
+  },
+  {
+   "id": "climax_1",
+   "scene": "climax",
+   "speaker": "narrator",
+   "text": "Theo went to the library and found the town registry. The old man's first name was written there \u2014 Elias \u2014 and even the ink had gone pale, like the page was forgetting it too.",
+   "startFrame": 1295,
+   "endFrame": 1512,
+   "startSec": 43.161,
+   "endSec": 50.409
+  },
+  {
+   "id": "climax_2",
+   "scene": "climax",
+   "speaker": "elias",
+   "text": "Don't. The next voice that says my name is going to be hers. Or no one's. I made her a promise.",
+   "startFrame": 1514,
+   "endFrame": 1630,
+   "startSec": 50.476,
+   "endSec": 54.322
+  },
+  {
+   "id": "climax_3",
+   "scene": "climax",
+   "speaker": "narrator",
+   "text": "His wife Miriam had not spoken in three years, not since the stroke. She lay in the care home across town, awake, silent \u2014 the only person whose saying it would count for him.",
+   "startFrame": 1632,
+   "endFrame": 1843,
+   "startSec": 54.389,
+   "endSec": 61.446
+  },
+  {
+   "id": "climax_4",
+   "scene": "climax",
+   "speaker": "narrator",
+   "text": "On day three hundred and sixty-four, Theo's phone rang. It was the care home. Miriam was awake. Miriam was asking for someone \u2014 but nobody at the home knew the old man's name to tell her he was fading.",
+   "startFrame": 1845,
+   "endFrame": 2102,
+   "startSec": 61.513,
+   "endSec": 70.078
+  },
+  {
+   "id": "twist_1",
+   "scene": "twist",
+   "speaker": "narrator",
+   "text": "Theo ran. He ran with the phone in his hand and the whole town shouting after him, and he held the phone up to the care-home window, to a woman who had not spoken in three years.",
+   "startFrame": 2104,
+   "endFrame": 2324,
+   "startSec": 70.144,
+   "endSec": 77.463
+  },
+  {
+   "id": "twist_2",
+   "scene": "twist",
+   "speaker": "narrator",
+   "text": "She looked at the pale shape on the screen \u2014 a man made of glass and stubbornness \u2014 and her mouth moved. Once. Twice.",
+   "startFrame": 2326,
+   "endFrame": 2463,
+   "startSec": 77.529,
+   "endSec": 82.109
+  },
+  {
+   "id": "finale_1",
+   "scene": "finale",
+   "speaker": "miriam",
+   "text": "Elias. Elias.",
+   "startFrame": 2465,
+   "endFrame": 2490,
+   "startSec": 82.176,
+   "endSec": 83.001
+  },
+  {
+   "id": "finale_2",
+   "scene": "finale",
+   "speaker": "narrator",
+   "text": "At eleven fifty-nine, on the three hundred and sixty-fifth day, his shadow came back first. It pooled under his feet like spilled ink, and the whole street gasped.",
+   "startFrame": 2492,
+   "endFrame": 2686,
+   "startSec": 83.067,
+   "endSec": 89.54
+  },
+  {
+   "id": "finale_3",
+   "scene": "finale",
+   "speaker": "narrator",
+   "text": "Then his voice came back, and he laughed, and it was a young man's laugh. She said his name twice more that night, just to be safe. He cried at his own name like it was a song he hadn't heard in years.",
+   "startFrame": 2688,
+   "endFrame": 2919,
+   "startSec": 89.607,
+   "endSec": 97.305
+  }
+ ],
+ "captions": [
+  {
+   "text": "In this world,",
+   "startFrame": 5,
+   "endFrame": 23,
+   "highlight": false
+  },
+  {
+   "text": "if nobody says",
+   "startFrame": 23,
+   "endFrame": 41,
+   "highlight": false
+  },
+  {
+   "text": "your name",
+   "startFrame": 41,
+   "endFrame": 53,
+   "highlight": false
+  },
+  {
+   "text": "for one whole",
+   "startFrame": 53,
+   "endFrame": 70,
+   "highlight": false
+  },
+  {
+   "text": "year, you",
+   "startFrame": 70,
+   "endFrame": 81,
+   "highlight": false
+  },
+  {
+   "text": "begin to",
+   "startFrame": 81,
+   "endFrame": 92,
+   "highlight": false
+  },
+  {
+   "text": "fade.",
+   "startFrame": 92,
+   "endFrame": 98,
+   "highlight": false
+  },
+  {
+   "text": "First your",
+   "startFrame": 100,
+   "endFrame": 113,
+   "highlight": false
+  },
+  {
+   "text": "shadow goes.",
+   "startFrame": 113,
+   "endFrame": 129,
+   "highlight": false
+  },
+  {
+   "text": "Then your",
+   "startFrame": 129,
+   "endFrame": 141,
+   "highlight": false
+  },
+  {
+   "text": "voice gets",
+   "startFrame": 141,
+   "endFrame": 155,
+   "highlight": false
+  },
+  {
+   "text": "thin as",
+   "startFrame": 155,
+   "endFrame": 164,
+   "highlight": false
+  },
+  {
+   "text": "paper. Then",
+   "startFrame": 164,
+   "endFrame": 179,
+   "highlight": false
+  },
+  {
+   "text": "the rest of",
+   "startFrame": 179,
+   "endFrame": 193,
+   "highlight": false
+  },
+  {
+   "text": "you follows \u2014",
+   "startFrame": 193,
+   "endFrame": 211,
+   "highlight": false
+  },
+  {
+   "text": "one quiet piece",
+   "startFrame": 211,
+   "endFrame": 231,
+   "highlight": false
+  },
+  {
+   "text": "at a time.",
+   "startFrame": 231,
+   "endFrame": 244,
+   "highlight": false
+  },
+  {
+   "text": "So people in",
+   "startFrame": 246,
+   "endFrame": 262,
+   "highlight": false
+  },
+  {
+   "text": "town wore",
+   "startFrame": 262,
+   "endFrame": 274,
+   "highlight": false
+  },
+  {
+   "text": "name tags",
+   "startFrame": 274,
+   "endFrame": 286,
+   "highlight": false
+  },
+  {
+   "text": "and greeted each",
+   "startFrame": 286,
+   "endFrame": 307,
+   "highlight": false
+  },
+  {
+   "text": "other loudly,",
+   "startFrame": 307,
+   "endFrame": 324,
+   "highlight": false
+  },
+  {
+   "text": "and the radio",
+   "startFrame": 324,
+   "endFrame": 341,
+   "highlight": false
+  },
+  {
+   "text": "read out",
+   "startFrame": 341,
+   "endFrame": 352,
+   "highlight": false
+  },
+  {
+   "text": "birthdays every",
+   "startFrame": 352,
+   "endFrame": 371,
+   "highlight": false
+  },
+  {
+   "text": "morning, and",
+   "startFrame": 371,
+   "endFrame": 387,
+   "highlight": false
+  },
+  {
+   "text": "grandmothers",
+   "startFrame": 387,
+   "endFrame": 403,
+   "highlight": false
+  },
+  {
+   "text": "phoned every",
+   "startFrame": 403,
+   "endFrame": 419,
+   "highlight": false
+  },
+  {
+   "text": "Sunday just",
+   "startFrame": 419,
+   "endFrame": 433,
+   "highlight": false
+  },
+  {
+   "text": "to say their",
+   "startFrame": 433,
+   "endFrame": 449,
+   "highlight": false
+  },
+  {
+   "text": "grandchildren's",
+   "startFrame": 449,
+   "endFrame": 469,
+   "highlight": false
+  },
+  {
+   "text": "names.",
+   "startFrame": 469,
+   "endFrame": 477,
+   "highlight": false
+  },
+  {
+   "text": "Everyone's name",
+   "startFrame": 479,
+   "endFrame": 499,
+   "highlight": false
+  },
+  {
+   "text": "was said a",
+   "startFrame": 499,
+   "endFrame": 512,
+   "highlight": false
+  },
+  {
+   "text": "hundred times",
+   "startFrame": 512,
+   "endFrame": 529,
+   "highlight": false
+  },
+  {
+   "text": "a year. Everyone's",
+   "startFrame": 529,
+   "endFrame": 553,
+   "highlight": false
+  },
+  {
+   "text": "\u2014 except the",
+   "startFrame": 553,
+   "endFrame": 569,
+   "highlight": false
+  },
+  {
+   "text": "old man at",
+   "startFrame": 569,
+   "endFrame": 582,
+   "highlight": false
+  },
+  {
+   "text": "the edge of",
+   "startFrame": 582,
+   "endFrame": 597,
+   "highlight": false
+  },
+  {
+   "text": "town, who",
+   "startFrame": 597,
+   "endFrame": 609,
+   "highlight": false
+  },
+  {
+   "text": "lived alone",
+   "startFrame": 609,
+   "endFrame": 623,
+   "highlight": false
+  },
+  {
+   "text": "in the lighthouse",
+   "startFrame": 623,
+   "endFrame": 646,
+   "highlight": false
+  },
+  {
+   "text": "keeper's cottage.",
+   "startFrame": 646,
+   "endFrame": 668,
+   "highlight": false
+  },
+  {
+   "text": "People called",
+   "startFrame": 670,
+   "endFrame": 687,
+   "highlight": false
+  },
+  {
+   "text": "him 'the old",
+   "startFrame": 687,
+   "endFrame": 703,
+   "highlight": false
+  },
+  {
+   "text": "man.' They",
+   "startFrame": 703,
+   "endFrame": 717,
+   "highlight": false
+  },
+  {
+   "text": "called him",
+   "startFrame": 717,
+   "endFrame": 730,
+   "highlight": false
+  },
+  {
+   "text": "'sir.' Theo,",
+   "startFrame": 730,
+   "endFrame": 746,
+   "highlight": false
+  },
+  {
+   "text": "who delivered his",
+   "startFrame": 746,
+   "endFrame": 769,
+   "highlight": false
+  },
+  {
+   "text": "groceries every",
+   "startFrame": 769,
+   "endFrame": 789,
+   "highlight": false
+  },
+  {
+   "text": "week, had",
+   "startFrame": 789,
+   "endFrame": 801,
+   "highlight": false
+  },
+  {
+   "text": "never in",
+   "startFrame": 801,
+   "endFrame": 812,
+   "highlight": false
+  },
+  {
+   "text": "his life heard",
+   "startFrame": 812,
+   "endFrame": 830,
+   "highlight": false
+  },
+  {
+   "text": "anyone say",
+   "startFrame": 830,
+   "endFrame": 844,
+   "highlight": false
+  },
+  {
+   "text": "the old man's",
+   "startFrame": 844,
+   "endFrame": 861,
+   "highlight": false
+  },
+  {
+   "text": "actual name.",
+   "startFrame": 861,
+   "endFrame": 877,
+   "highlight": false
+  },
+  {
+   "text": "In March, Theo",
+   "startFrame": 879,
+   "endFrame": 899,
+   "highlight": false
+  },
+  {
+   "text": "noticed the",
+   "startFrame": 899,
+   "endFrame": 914,
+   "highlight": false
+  },
+  {
+   "text": "old man had",
+   "startFrame": 914,
+   "endFrame": 929,
+   "highlight": false
+  },
+  {
+   "text": "no shadow. In",
+   "startFrame": 929,
+   "endFrame": 947,
+   "highlight": false
+  },
+  {
+   "text": "May, his",
+   "startFrame": 947,
+   "endFrame": 959,
+   "highlight": false
+  },
+  {
+   "text": "voice had",
+   "startFrame": 959,
+   "endFrame": 971,
+   "highlight": false
+  },
+  {
+   "text": "gone thin",
+   "startFrame": 971,
+   "endFrame": 984,
+   "highlight": false
+  },
+  {
+   "text": "as tissue. By",
+   "startFrame": 984,
+   "endFrame": 1002,
+   "highlight": false
+  },
+  {
+   "text": "October, Theo",
+   "startFrame": 1002,
+   "endFrame": 1020,
+   "highlight": false
+  },
+  {
+   "text": "could see",
+   "startFrame": 1020,
+   "endFrame": 1033,
+   "highlight": false
+  },
+  {
+   "text": "the wallpaper through",
+   "startFrame": 1033,
+   "endFrame": 1062,
+   "highlight": false
+  },
+  {
+   "text": "his hands.",
+   "startFrame": 1062,
+   "endFrame": 1076,
+   "highlight": false
+  },
+  {
+   "text": "The postman told",
+   "startFrame": 1078,
+   "endFrame": 1100,
+   "highlight": false
+  },
+  {
+   "text": "Theo the",
+   "startFrame": 1100,
+   "endFrame": 1112,
+   "highlight": false
+  },
+  {
+   "text": "last time",
+   "startFrame": 1112,
+   "endFrame": 1124,
+   "highlight": false
+  },
+  {
+   "text": "anyone had",
+   "startFrame": 1124,
+   "endFrame": 1138,
+   "highlight": false
+  },
+  {
+   "text": "said the",
+   "startFrame": 1138,
+   "endFrame": 1150,
+   "highlight": false
+  },
+  {
+   "text": "old man's name",
+   "startFrame": 1150,
+   "endFrame": 1169,
+   "highlight": false
+  },
+  {
+   "text": "out loud was",
+   "startFrame": 1169,
+   "endFrame": 1186,
+   "highlight": false
+  },
+  {
+   "text": "at his wife's",
+   "startFrame": 1186,
+   "endFrame": 1204,
+   "highlight": false
+  },
+  {
+   "text": "memorial \u2014",
+   "startFrame": 1204,
+   "endFrame": 1219,
+   "highlight": false
+  },
+  {
+   "text": "three hundred",
+   "startFrame": 1219,
+   "endFrame": 1237,
+   "highlight": false
+  },
+  {
+   "text": "and forty days",
+   "startFrame": 1237,
+   "endFrame": 1256,
+   "highlight": false
+  },
+  {
+   "text": "ago. Twenty-five",
+   "startFrame": 1256,
+   "endFrame": 1279,
+   "highlight": false
+  },
+  {
+   "text": "days left.",
+   "startFrame": 1279,
+   "endFrame": 1293,
+   "highlight": false
+  },
+  {
+   "text": "Theo went",
+   "startFrame": 1295,
+   "endFrame": 1307,
+   "highlight": false
+  },
+  {
+   "text": "to the library",
+   "startFrame": 1307,
+   "endFrame": 1326,
+   "highlight": false
+  },
+  {
+   "text": "and found the",
+   "startFrame": 1326,
+   "endFrame": 1343,
+   "highlight": false
+  },
+  {
+   "text": "town registry.",
+   "startFrame": 1343,
+   "endFrame": 1362,
+   "highlight": false
+  },
+  {
+   "text": "The old man's",
+   "startFrame": 1362,
+   "endFrame": 1379,
+   "highlight": false
+  },
+  {
+   "text": "first name",
+   "startFrame": 1379,
+   "endFrame": 1393,
+   "highlight": false
+  },
+  {
+   "text": "was written there",
+   "startFrame": 1393,
+   "endFrame": 1416,
+   "highlight": false
+  },
+  {
+   "text": "\u2014 Elias \u2014",
+   "startFrame": 1416,
+   "endFrame": 1428,
+   "highlight": false
+  },
+  {
+   "text": "and even the",
+   "startFrame": 1428,
+   "endFrame": 1444,
+   "highlight": false
+  },
+  {
+   "text": "ink had gone",
+   "startFrame": 1444,
+   "endFrame": 1460,
+   "highlight": false
+  },
+  {
+   "text": "pale, like",
+   "startFrame": 1460,
+   "endFrame": 1473,
+   "highlight": false
+  },
+  {
+   "text": "the page was",
+   "startFrame": 1473,
+   "endFrame": 1489,
+   "highlight": false
+  },
+  {
+   "text": "forgetting it",
+   "startFrame": 1489,
+   "endFrame": 1507,
+   "highlight": false
+  },
+  {
+   "text": "too.",
+   "startFrame": 1507,
+   "endFrame": 1512,
+   "highlight": false
+  },
+  {
+   "text": "Don't. The",
+   "startFrame": 1514,
+   "endFrame": 1527,
+   "highlight": false
+  },
+  {
+   "text": "next voice",
+   "startFrame": 1527,
+   "endFrame": 1541,
+   "highlight": false
+  },
+  {
+   "text": "that says",
+   "startFrame": 1541,
+   "endFrame": 1553,
+   "highlight": false
+  },
+  {
+   "text": "my name is",
+   "startFrame": 1553,
+   "endFrame": 1566,
+   "highlight": false
+  },
+  {
+   "text": "going to",
+   "startFrame": 1566,
+   "endFrame": 1577,
+   "highlight": false
+  },
+  {
+   "text": "be hers. Or",
+   "startFrame": 1577,
+   "endFrame": 1591,
+   "highlight": false
+  },
+  {
+   "text": "no one's. I",
+   "startFrame": 1591,
+   "endFrame": 1606,
+   "highlight": false
+  },
+  {
+   "text": "made her",
+   "startFrame": 1606,
+   "endFrame": 1617,
+   "highlight": false
+  },
+  {
+   "text": "a promise.",
+   "startFrame": 1617,
+   "endFrame": 1630,
+   "highlight": false
+  },
+  {
+   "text": "His wife Miriam",
+   "startFrame": 1632,
+   "endFrame": 1652,
+   "highlight": false
+  },
+  {
+   "text": "had not spoken",
+   "startFrame": 1652,
+   "endFrame": 1670,
+   "highlight": false
+  },
+  {
+   "text": "in three years,",
+   "startFrame": 1670,
+   "endFrame": 1689,
+   "highlight": false
+  },
+  {
+   "text": "not since the",
+   "startFrame": 1689,
+   "endFrame": 1706,
+   "highlight": false
+  },
+  {
+   "text": "stroke. She",
+   "startFrame": 1706,
+   "endFrame": 1721,
+   "highlight": false
+  },
+  {
+   "text": "lay in the",
+   "startFrame": 1721,
+   "endFrame": 1734,
+   "highlight": false
+  },
+  {
+   "text": "care home",
+   "startFrame": 1734,
+   "endFrame": 1745,
+   "highlight": false
+  },
+  {
+   "text": "across town,",
+   "startFrame": 1745,
+   "endFrame": 1761,
+   "highlight": false
+  },
+  {
+   "text": "awake, silent",
+   "startFrame": 1761,
+   "endFrame": 1778,
+   "highlight": false
+  },
+  {
+   "text": "\u2014 the only",
+   "startFrame": 1778,
+   "endFrame": 1791,
+   "highlight": false
+  },
+  {
+   "text": "person whose",
+   "startFrame": 1791,
+   "endFrame": 1807,
+   "highlight": false
+  },
+  {
+   "text": "saying it",
+   "startFrame": 1807,
+   "endFrame": 1818,
+   "highlight": false
+  },
+  {
+   "text": "would count",
+   "startFrame": 1818,
+   "endFrame": 1833,
+   "highlight": false
+  },
+  {
+   "text": "for him.",
+   "startFrame": 1833,
+   "endFrame": 1843,
+   "highlight": false
+  },
+  {
+   "text": "On day three",
+   "startFrame": 1845,
+   "endFrame": 1862,
+   "highlight": false
+  },
+  {
+   "text": "hundred and",
+   "startFrame": 1862,
+   "endFrame": 1877,
+   "highlight": false
+  },
+  {
+   "text": "sixty-four,",
+   "startFrame": 1877,
+   "endFrame": 1892,
+   "highlight": false
+  },
+  {
+   "text": "Theo's phone",
+   "startFrame": 1892,
+   "endFrame": 1909,
+   "highlight": false
+  },
+  {
+   "text": "rang. It",
+   "startFrame": 1909,
+   "endFrame": 1920,
+   "highlight": false
+  },
+  {
+   "text": "was the care",
+   "startFrame": 1920,
+   "endFrame": 1936,
+   "highlight": false
+  },
+  {
+   "text": "home. Miriam",
+   "startFrame": 1936,
+   "endFrame": 1953,
+   "highlight": false
+  },
+  {
+   "text": "was awake. Miriam",
+   "startFrame": 1953,
+   "endFrame": 1976,
+   "highlight": false
+  },
+  {
+   "text": "was asking for",
+   "startFrame": 1976,
+   "endFrame": 1996,
+   "highlight": false
+  },
+  {
+   "text": "someone \u2014",
+   "startFrame": 1996,
+   "endFrame": 2008,
+   "highlight": false
+  },
+  {
+   "text": "but nobody at",
+   "startFrame": 2008,
+   "endFrame": 2026,
+   "highlight": false
+  },
+  {
+   "text": "the home knew",
+   "startFrame": 2026,
+   "endFrame": 2044,
+   "highlight": false
+  },
+  {
+   "text": "the old man's",
+   "startFrame": 2044,
+   "endFrame": 2062,
+   "highlight": false
+  },
+  {
+   "text": "name to",
+   "startFrame": 2062,
+   "endFrame": 2072,
+   "highlight": false
+  },
+  {
+   "text": "tell her",
+   "startFrame": 2072,
+   "endFrame": 2083,
+   "highlight": false
+  },
+  {
+   "text": "he was fading.",
+   "startFrame": 2083,
+   "endFrame": 2102,
+   "highlight": false
+  },
+  {
+   "text": "Theo ran.",
+   "startFrame": 2104,
+   "endFrame": 2116,
+   "highlight": false
+  },
+  {
+   "text": "He ran with",
+   "startFrame": 2116,
+   "endFrame": 2131,
+   "highlight": false
+  },
+  {
+   "text": "the phone in",
+   "startFrame": 2131,
+   "endFrame": 2147,
+   "highlight": false
+  },
+  {
+   "text": "his hand and",
+   "startFrame": 2147,
+   "endFrame": 2163,
+   "highlight": false
+  },
+  {
+   "text": "the whole town",
+   "startFrame": 2163,
+   "endFrame": 2181,
+   "highlight": false
+  },
+  {
+   "text": "shouting after",
+   "startFrame": 2181,
+   "endFrame": 2200,
+   "highlight": false
+  },
+  {
+   "text": "him, and",
+   "startFrame": 2200,
+   "endFrame": 2211,
+   "highlight": false
+  },
+  {
+   "text": "he held the",
+   "startFrame": 2211,
+   "endFrame": 2225,
+   "highlight": false
+  },
+  {
+   "text": "phone up",
+   "startFrame": 2225,
+   "endFrame": 2236,
+   "highlight": false
+  },
+  {
+   "text": "to the care-home",
+   "startFrame": 2236,
+   "endFrame": 2257,
+   "highlight": false
+  },
+  {
+   "text": "window, to",
+   "startFrame": 2257,
+   "endFrame": 2271,
+   "highlight": false
+  },
+  {
+   "text": "a woman who",
+   "startFrame": 2271,
+   "endFrame": 2285,
+   "highlight": false
+  },
+  {
+   "text": "had not spoken",
+   "startFrame": 2285,
+   "endFrame": 2304,
+   "highlight": false
+  },
+  {
+   "text": "in three years.",
+   "startFrame": 2304,
+   "endFrame": 2324,
+   "highlight": false
+  },
+  {
+   "text": "She looked at",
+   "startFrame": 2326,
+   "endFrame": 2342,
+   "highlight": false
+  },
+  {
+   "text": "the pale shape",
+   "startFrame": 2342,
+   "endFrame": 2360,
+   "highlight": false
+  },
+  {
+   "text": "on the screen",
+   "startFrame": 2360,
+   "endFrame": 2377,
+   "highlight": false
+  },
+  {
+   "text": "\u2014 a man",
+   "startFrame": 2377,
+   "endFrame": 2386,
+   "highlight": false
+  },
+  {
+   "text": "made of",
+   "startFrame": 2386,
+   "endFrame": 2394,
+   "highlight": false
+  },
+  {
+   "text": "glass and",
+   "startFrame": 2394,
+   "endFrame": 2406,
+   "highlight": false
+  },
+  {
+   "text": "stubbornness",
+   "startFrame": 2406,
+   "endFrame": 2421,
+   "highlight": false
+  },
+  {
+   "text": "\u2014 and her",
+   "startFrame": 2421,
+   "endFrame": 2433,
+   "highlight": false
+  },
+  {
+   "text": "mouth moved.",
+   "startFrame": 2433,
+   "endFrame": 2448,
+   "highlight": false
+  },
+  {
+   "text": "Once. Twice.",
+   "startFrame": 2448,
+   "endFrame": 2463,
+   "highlight": false
+  },
+  {
+   "text": "Elias. Elias.",
+   "startFrame": 2465,
+   "endFrame": 2490,
+   "highlight": false
+  },
+  {
+   "text": "At eleven fifty-nine,",
+   "startFrame": 2492,
+   "endFrame": 2519,
+   "highlight": false
+  },
+  {
+   "text": "on the three",
+   "startFrame": 2519,
+   "endFrame": 2534,
+   "highlight": false
+  },
+  {
+   "text": "hundred and",
+   "startFrame": 2534,
+   "endFrame": 2548,
+   "highlight": false
+  },
+  {
+   "text": "sixty-fifth",
+   "startFrame": 2548,
+   "endFrame": 2562,
+   "highlight": false
+  },
+  {
+   "text": "day, his",
+   "startFrame": 2562,
+   "endFrame": 2572,
+   "highlight": false
+  },
+  {
+   "text": "shadow came",
+   "startFrame": 2572,
+   "endFrame": 2586,
+   "highlight": false
+  },
+  {
+   "text": "back first.",
+   "startFrame": 2586,
+   "endFrame": 2600,
+   "highlight": false
+  },
+  {
+   "text": "It pooled under",
+   "startFrame": 2600,
+   "endFrame": 2620,
+   "highlight": false
+  },
+  {
+   "text": "his feet like",
+   "startFrame": 2620,
+   "endFrame": 2636,
+   "highlight": false
+  },
+  {
+   "text": "spilled ink,",
+   "startFrame": 2636,
+   "endFrame": 2652,
+   "highlight": false
+  },
+  {
+   "text": "and the whole",
+   "startFrame": 2652,
+   "endFrame": 2668,
+   "highlight": false
+  },
+  {
+   "text": "street gasped.",
+   "startFrame": 2668,
+   "endFrame": 2686,
+   "highlight": false
+  },
+  {
+   "text": "Then his",
+   "startFrame": 2688,
+   "endFrame": 2698,
+   "highlight": false
+  },
+  {
+   "text": "voice came",
+   "startFrame": 2698,
+   "endFrame": 2711,
+   "highlight": false
+  },
+  {
+   "text": "back, and",
+   "startFrame": 2711,
+   "endFrame": 2722,
+   "highlight": false
+  },
+  {
+   "text": "he laughed, and",
+   "startFrame": 2722,
+   "endFrame": 2741,
+   "highlight": false
+  },
+  {
+   "text": "it was a",
+   "startFrame": 2741,
+   "endFrame": 2751,
+   "highlight": false
+  },
+  {
+   "text": "young man's",
+   "startFrame": 2751,
+   "endFrame": 2765,
+   "highlight": false
+  },
+  {
+   "text": "laugh. She",
+   "startFrame": 2765,
+   "endFrame": 2777,
+   "highlight": false
+  },
+  {
+   "text": "said his",
+   "startFrame": 2777,
+   "endFrame": 2787,
+   "highlight": false
+  },
+  {
+   "text": "name twice",
+   "startFrame": 2787,
+   "endFrame": 2800,
+   "highlight": false
+  },
+  {
+   "text": "more that",
+   "startFrame": 2800,
+   "endFrame": 2811,
+   "highlight": false
+  },
+  {
+   "text": "night, just",
+   "startFrame": 2811,
+   "endFrame": 2825,
+   "highlight": false
+  },
+  {
+   "text": "to be safe.",
+   "startFrame": 2825,
+   "endFrame": 2839,
+   "highlight": false
+  },
+  {
+   "text": "He cried at",
+   "startFrame": 2839,
+   "endFrame": 2852,
+   "highlight": false
+  },
+  {
+   "text": "his own name",
+   "startFrame": 2852,
+   "endFrame": 2868,
+   "highlight": false
+  },
+  {
+   "text": "like it",
+   "startFrame": 2868,
+   "endFrame": 2876,
+   "highlight": false
+  },
+  {
+   "text": "was a song",
+   "startFrame": 2876,
+   "endFrame": 2889,
+   "highlight": false
+  },
+  {
+   "text": "he hadn't heard",
+   "startFrame": 2889,
+   "endFrame": 2908,
+   "highlight": false
+  },
+  {
+   "text": "in years.",
+   "startFrame": 2908,
+   "endFrame": 2919,
+   "highlight": false
+  }
+ ]
+}

@@ -1,0 +1,1281 @@
+{
+  "fps": 30,
+  "sampleRate": 24000,
+  "durationInSeconds": 88.171,
+  "durationInFrames": 2645,
+  "voice": "am_adam",
+  "baseSpeed": 1.02,
+  "pitchSpeedFactor": 1.35,
+  "beatTimings": [
+    {
+      "id": "hook_1",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "In this world, over every parent's head floats a glowing number \u2014 how many dinners you will still eat together with them before the end.",
+      "startFrame": 5,
+      "endFrame": 153,
+      "startSec": 0.16,
+      "endSec": 5.094
+    },
+    {
+      "id": "hook_2",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "The number never moves on its own. It only changes when your choices change, and every choice spends or saves a dinner.",
+      "startFrame": 155,
+      "endFrame": 303,
+      "startSec": 5.169,
+      "endSec": 10.089
+    },
+    {
+      "id": "hook_3",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "When I was seven, Mom's number was 12,408, and Dad's was even bigger, so nobody in our house ever bothered counting.",
+      "startFrame": 305,
+      "endFrame": 479,
+      "startSec": 10.164,
+      "endSec": 15.96
+    },
+    {
+      "id": "world_1",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "We ate together every single night back then, Dad quiet at the end of the table, refilling everyone's water without being asked.",
+      "startFrame": 481,
+      "endFrame": 634,
+      "startSec": 16.035,
+      "endSec": 21.148
+    },
+    {
+      "id": "world_2",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "I honestly thought Dad just had nothing to say to me, like his silence meant there was nothing much between us at all.",
+      "startFrame": 637,
+      "endFrame": 766,
+      "startSec": 21.223,
+      "endSec": 25.546
+    },
+    {
+      "id": "world_3",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "Then I turned sixteen, got my first phone, and started bringing it to dinner like a third person nobody had invited.",
+      "startFrame": 769,
+      "endFrame": 908,
+      "startSec": 25.621,
+      "endSec": 30.282
+    },
+    {
+      "id": "stakes_1",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "I skipped dinner for a friend's birthday, then for exams, then for games, then for no reason at all except my screen.",
+      "startFrame": 911,
+      "endFrame": 1055,
+      "startSec": 30.357,
+      "endSec": 35.183
+    },
+    {
+      "id": "stakes_2",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "The years blurred past fast: late shifts, my first job, takeout eaten alone in my room while my chair downstairs stayed empty.",
+      "startFrame": 1058,
+      "endFrame": 1215,
+      "startSec": 35.258,
+      "endSec": 40.509
+    },
+    {
+      "id": "stakes_3",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Dad's number barely moved through all of it, year after year, so I never worried, until the night I signed a job contract abroad.",
+      "startFrame": 1218,
+      "endFrame": 1372,
+      "startSec": 40.584,
+      "endSec": 45.745
+    },
+    {
+      "id": "climax_1",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "The next morning at breakfast, Dad's number was 47. Yesterday it had been 900. Distance spends dinners you have not even eaten yet.",
+      "startFrame": 1375,
+      "endFrame": 1555,
+      "startSec": 45.82,
+      "endSec": 51.817
+    },
+    {
+      "id": "climax_2",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "I took the job anyway, telling myself that 47 dinners was still plenty, that I could always fly home whenever I wanted to.",
+      "startFrame": 1557,
+      "endFrame": 1725,
+      "startSec": 51.892,
+      "endSec": 57.492
+    },
+    {
+      "id": "climax_3",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "The last dinner before my flight, the counter read 46. Dad cooked my favorite dish himself and said almost nothing the whole night.",
+      "startFrame": 1727,
+      "endFrame": 1895,
+      "startSec": 57.567,
+      "endSec": 63.179
+    },
+    {
+      "id": "twist_1",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "At the airport, Mom held my hand and whispered, 'Your father counted every single dinner you skipped, Sam. Every single one of them.'",
+      "startFrame": 1898,
+      "endFrame": 2059,
+      "startSec": 63.254,
+      "endSec": 68.639
+    },
+    {
+      "id": "twist_2",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "For years, Dad had kept my chair pulled out and a full plate set for me, long after he knew I was not coming.",
+      "startFrame": 2061,
+      "endFrame": 2183,
+      "startSec": 68.715,
+      "endSec": 72.756
+    },
+    {
+      "id": "twist_3",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "He never complained and never threw the plate away. He just waited, quietly, the way he had loved me my whole entire life.",
+      "startFrame": 2185,
+      "endFrame": 2338,
+      "startSec": 72.831,
+      "endSec": 77.938
+    },
+    {
+      "id": "finale_1",
+      "scene": "finale",
+      "speaker": "narrator",
+      "text": "'Dad,' I said, holding back tears, 'I promise I'll be home for your birthday.' Over his head, the number flickered: 46, then 47.",
+      "startFrame": 2340,
+      "endFrame": 2498,
+      "startSec": 78.013,
+      "endSec": 83.251
+    },
+    {
+      "id": "finale_2",
+      "scene": "finale",
+      "speaker": "narrator",
+      "text": "I have 47 dinners left with my father, and I will not waste a single one of them on my phone.",
+      "startFrame": 2500,
+      "endFrame": 2619,
+      "startSec": 83.326,
+      "endSec": 87.296
+    }
+  ],
+  "captions": [
+    {
+      "text": "In this world,",
+      "startFrame": 5,
+      "endFrame": 21,
+      "highlight": false
+    },
+    {
+      "text": "over every",
+      "startFrame": 21,
+      "endFrame": 33,
+      "highlight": false
+    },
+    {
+      "text": "parent's head",
+      "startFrame": 33,
+      "endFrame": 49,
+      "highlight": false
+    },
+    {
+      "text": "floats a",
+      "startFrame": 49,
+      "endFrame": 58,
+      "highlight": false
+    },
+    {
+      "text": "glowing number",
+      "startFrame": 58,
+      "endFrame": 75,
+      "highlight": false
+    },
+    {
+      "text": "how many",
+      "startFrame": 75,
+      "endFrame": 85,
+      "highlight": false
+    },
+    {
+      "text": "dinners you",
+      "startFrame": 85,
+      "endFrame": 98,
+      "highlight": false
+    },
+    {
+      "text": "will still",
+      "startFrame": 98,
+      "endFrame": 110,
+      "highlight": false
+    },
+    {
+      "text": "eat together",
+      "startFrame": 110,
+      "endFrame": 125,
+      "highlight": false
+    },
+    {
+      "text": "with them",
+      "startFrame": 125,
+      "endFrame": 135,
+      "highlight": false
+    },
+    {
+      "text": "before the",
+      "startFrame": 135,
+      "endFrame": 147,
+      "highlight": false
+    },
+    {
+      "text": "end.",
+      "startFrame": 147,
+      "endFrame": 153,
+      "highlight": false
+    },
+    {
+      "text": "The number never",
+      "startFrame": 155,
+      "endFrame": 176,
+      "highlight": false
+    },
+    {
+      "text": "moves on",
+      "startFrame": 176,
+      "endFrame": 187,
+      "highlight": false
+    },
+    {
+      "text": "its own.",
+      "startFrame": 187,
+      "endFrame": 197,
+      "highlight": false
+    },
+    {
+      "text": "It only",
+      "startFrame": 197,
+      "endFrame": 206,
+      "highlight": false
+    },
+    {
+      "text": "changes when",
+      "startFrame": 206,
+      "endFrame": 223,
+      "highlight": false
+    },
+    {
+      "text": "your choices",
+      "startFrame": 223,
+      "endFrame": 239,
+      "highlight": false
+    },
+    {
+      "text": "change, and",
+      "startFrame": 239,
+      "endFrame": 254,
+      "highlight": false
+    },
+    {
+      "text": "every choice",
+      "startFrame": 254,
+      "endFrame": 271,
+      "highlight": false
+    },
+    {
+      "text": "spends or",
+      "startFrame": 271,
+      "endFrame": 283,
+      "highlight": false
+    },
+    {
+      "text": "saves a",
+      "startFrame": 283,
+      "endFrame": 292,
+      "highlight": false
+    },
+    {
+      "text": "dinner.",
+      "startFrame": 292,
+      "endFrame": 303,
+      "highlight": false
+    },
+    {
+      "text": "When I",
+      "startFrame": 305,
+      "endFrame": 314,
+      "highlight": false
+    },
+    {
+      "text": "was seven, Mom's",
+      "startFrame": 314,
+      "endFrame": 339,
+      "highlight": false
+    },
+    {
+      "text": "number was",
+      "startFrame": 339,
+      "endFrame": 356,
+      "highlight": false
+    },
+    {
+      "text": "12,408, and",
+      "startFrame": 356,
+      "endFrame": 374,
+      "highlight": false
+    },
+    {
+      "text": "Dad's was",
+      "startFrame": 374,
+      "endFrame": 388,
+      "highlight": false
+    },
+    {
+      "text": "even bigger,",
+      "startFrame": 388,
+      "endFrame": 408,
+      "highlight": false
+    },
+    {
+      "text": "so nobody",
+      "startFrame": 408,
+      "endFrame": 423,
+      "highlight": false
+    },
+    {
+      "text": "in our house",
+      "startFrame": 423,
+      "endFrame": 441,
+      "highlight": false
+    },
+    {
+      "text": "ever bothered",
+      "startFrame": 441,
+      "endFrame": 462,
+      "highlight": false
+    },
+    {
+      "text": "counting.",
+      "startFrame": 462,
+      "endFrame": 479,
+      "highlight": false
+    },
+    {
+      "text": "We ate",
+      "startFrame": 481,
+      "endFrame": 488,
+      "highlight": false
+    },
+    {
+      "text": "together every",
+      "startFrame": 488,
+      "endFrame": 507,
+      "highlight": false
+    },
+    {
+      "text": "single night",
+      "startFrame": 507,
+      "endFrame": 523,
+      "highlight": false
+    },
+    {
+      "text": "back then,",
+      "startFrame": 523,
+      "endFrame": 536,
+      "highlight": false
+    },
+    {
+      "text": "Dad quiet",
+      "startFrame": 536,
+      "endFrame": 547,
+      "highlight": false
+    },
+    {
+      "text": "at the end",
+      "startFrame": 547,
+      "endFrame": 558,
+      "highlight": false
+    },
+    {
+      "text": "of the table,",
+      "startFrame": 558,
+      "endFrame": 574,
+      "highlight": false
+    },
+    {
+      "text": "refilling",
+      "startFrame": 574,
+      "endFrame": 587,
+      "highlight": false
+    },
+    {
+      "text": "everyone's",
+      "startFrame": 587,
+      "endFrame": 601,
+      "highlight": false
+    },
+    {
+      "text": "water without",
+      "startFrame": 601,
+      "endFrame": 619,
+      "highlight": false
+    },
+    {
+      "text": "being asked.",
+      "startFrame": 619,
+      "endFrame": 634,
+      "highlight": false
+    },
+    {
+      "text": "I honestly",
+      "startFrame": 637,
+      "endFrame": 649,
+      "highlight": false
+    },
+    {
+      "text": "thought Dad",
+      "startFrame": 649,
+      "endFrame": 662,
+      "highlight": false
+    },
+    {
+      "text": "just had",
+      "startFrame": 662,
+      "endFrame": 672,
+      "highlight": false
+    },
+    {
+      "text": "nothing to",
+      "startFrame": 672,
+      "endFrame": 684,
+      "highlight": false
+    },
+    {
+      "text": "say to",
+      "startFrame": 684,
+      "endFrame": 691,
+      "highlight": false
+    },
+    {
+      "text": "me, like",
+      "startFrame": 691,
+      "endFrame": 700,
+      "highlight": false
+    },
+    {
+      "text": "his silence meant",
+      "startFrame": 700,
+      "endFrame": 720,
+      "highlight": false
+    },
+    {
+      "text": "there was",
+      "startFrame": 720,
+      "endFrame": 731,
+      "highlight": false
+    },
+    {
+      "text": "nothing much",
+      "startFrame": 731,
+      "endFrame": 746,
+      "highlight": false
+    },
+    {
+      "text": "between us",
+      "startFrame": 746,
+      "endFrame": 758,
+      "highlight": false
+    },
+    {
+      "text": "at all.",
+      "startFrame": 758,
+      "endFrame": 766,
+      "highlight": false
+    },
+    {
+      "text": "Then I",
+      "startFrame": 769,
+      "endFrame": 776,
+      "highlight": false
+    },
+    {
+      "text": "turned sixteen,",
+      "startFrame": 776,
+      "endFrame": 796,
+      "highlight": false
+    },
+    {
+      "text": "got my",
+      "startFrame": 796,
+      "endFrame": 804,
+      "highlight": false
+    },
+    {
+      "text": "first phone,",
+      "startFrame": 804,
+      "endFrame": 820,
+      "highlight": false
+    },
+    {
+      "text": "and started",
+      "startFrame": 820,
+      "endFrame": 834,
+      "highlight": false
+    },
+    {
+      "text": "bringing it",
+      "startFrame": 834,
+      "endFrame": 849,
+      "highlight": false
+    },
+    {
+      "text": "to dinner like",
+      "startFrame": 849,
+      "endFrame": 866,
+      "highlight": false
+    },
+    {
+      "text": "a third person",
+      "startFrame": 866,
+      "endFrame": 884,
+      "highlight": false
+    },
+    {
+      "text": "nobody had",
+      "startFrame": 884,
+      "endFrame": 897,
+      "highlight": false
+    },
+    {
+      "text": "invited.",
+      "startFrame": 897,
+      "endFrame": 908,
+      "highlight": false
+    },
+    {
+      "text": "I skipped",
+      "startFrame": 911,
+      "endFrame": 923,
+      "highlight": false
+    },
+    {
+      "text": "dinner for",
+      "startFrame": 923,
+      "endFrame": 936,
+      "highlight": false
+    },
+    {
+      "text": "a friend's",
+      "startFrame": 936,
+      "endFrame": 950,
+      "highlight": false
+    },
+    {
+      "text": "birthday, then",
+      "startFrame": 950,
+      "endFrame": 970,
+      "highlight": false
+    },
+    {
+      "text": "for exams, then",
+      "startFrame": 970,
+      "endFrame": 989,
+      "highlight": false
+    },
+    {
+      "text": "for games, then",
+      "startFrame": 989,
+      "endFrame": 1009,
+      "highlight": false
+    },
+    {
+      "text": "for no reason",
+      "startFrame": 1009,
+      "endFrame": 1025,
+      "highlight": false
+    },
+    {
+      "text": "at all except",
+      "startFrame": 1025,
+      "endFrame": 1042,
+      "highlight": false
+    },
+    {
+      "text": "my screen.",
+      "startFrame": 1042,
+      "endFrame": 1055,
+      "highlight": false
+    },
+    {
+      "text": "The years blurred",
+      "startFrame": 1058,
+      "endFrame": 1080,
+      "highlight": false
+    },
+    {
+      "text": "past fast:",
+      "startFrame": 1080,
+      "endFrame": 1094,
+      "highlight": false
+    },
+    {
+      "text": "late shifts,",
+      "startFrame": 1094,
+      "endFrame": 1110,
+      "highlight": false
+    },
+    {
+      "text": "my first job,",
+      "startFrame": 1110,
+      "endFrame": 1127,
+      "highlight": false
+    },
+    {
+      "text": "takeout eaten",
+      "startFrame": 1127,
+      "endFrame": 1145,
+      "highlight": false
+    },
+    {
+      "text": "alone in",
+      "startFrame": 1145,
+      "endFrame": 1155,
+      "highlight": false
+    },
+    {
+      "text": "my room while",
+      "startFrame": 1155,
+      "endFrame": 1172,
+      "highlight": false
+    },
+    {
+      "text": "my chair",
+      "startFrame": 1172,
+      "endFrame": 1182,
+      "highlight": false
+    },
+    {
+      "text": "downstairs",
+      "startFrame": 1182,
+      "endFrame": 1197,
+      "highlight": false
+    },
+    {
+      "text": "stayed empty.",
+      "startFrame": 1197,
+      "endFrame": 1215,
+      "highlight": false
+    },
+    {
+      "text": "Dad's number",
+      "startFrame": 1218,
+      "endFrame": 1234,
+      "highlight": false
+    },
+    {
+      "text": "barely moved",
+      "startFrame": 1234,
+      "endFrame": 1250,
+      "highlight": false
+    },
+    {
+      "text": "through all",
+      "startFrame": 1250,
+      "endFrame": 1264,
+      "highlight": false
+    },
+    {
+      "text": "of it, year",
+      "startFrame": 1264,
+      "endFrame": 1277,
+      "highlight": false
+    },
+    {
+      "text": "after year,",
+      "startFrame": 1277,
+      "endFrame": 1292,
+      "highlight": false
+    },
+    {
+      "text": "so I",
+      "startFrame": 1292,
+      "endFrame": 1296,
+      "highlight": false
+    },
+    {
+      "text": "never worried,",
+      "startFrame": 1296,
+      "endFrame": 1315,
+      "highlight": false
+    },
+    {
+      "text": "until the",
+      "startFrame": 1315,
+      "endFrame": 1327,
+      "highlight": false
+    },
+    {
+      "text": "night I",
+      "startFrame": 1327,
+      "endFrame": 1336,
+      "highlight": false
+    },
+    {
+      "text": "signed a",
+      "startFrame": 1336,
+      "endFrame": 1346,
+      "highlight": false
+    },
+    {
+      "text": "job contract",
+      "startFrame": 1346,
+      "endFrame": 1362,
+      "highlight": false
+    },
+    {
+      "text": "abroad.",
+      "startFrame": 1362,
+      "endFrame": 1372,
+      "highlight": false
+    },
+    {
+      "text": "The next morning",
+      "startFrame": 1375,
+      "endFrame": 1398,
+      "highlight": false
+    },
+    {
+      "text": "at breakfast,",
+      "startFrame": 1398,
+      "endFrame": 1418,
+      "highlight": false
+    },
+    {
+      "text": "Dad's number",
+      "startFrame": 1418,
+      "endFrame": 1436,
+      "highlight": false
+    },
+    {
+      "text": "was 47. Yesterday",
+      "startFrame": 1436,
+      "endFrame": 1460,
+      "highlight": false
+    },
+    {
+      "text": "it had",
+      "startFrame": 1460,
+      "endFrame": 1469,
+      "highlight": false
+    },
+    {
+      "text": "been 900.",
+      "startFrame": 1469,
+      "endFrame": 1482,
+      "highlight": false
+    },
+    {
+      "text": "Distance spends",
+      "startFrame": 1482,
+      "endFrame": 1505,
+      "highlight": false
+    },
+    {
+      "text": "dinners you",
+      "startFrame": 1505,
+      "endFrame": 1521,
+      "highlight": false
+    },
+    {
+      "text": "have not",
+      "startFrame": 1521,
+      "endFrame": 1533,
+      "highlight": false
+    },
+    {
+      "text": "even eaten",
+      "startFrame": 1533,
+      "endFrame": 1548,
+      "highlight": false
+    },
+    {
+      "text": "yet.",
+      "startFrame": 1548,
+      "endFrame": 1555,
+      "highlight": false
+    },
+    {
+      "text": "I took",
+      "startFrame": 1557,
+      "endFrame": 1565,
+      "highlight": false
+    },
+    {
+      "text": "the job anyway,",
+      "startFrame": 1565,
+      "endFrame": 1587,
+      "highlight": false
+    },
+    {
+      "text": "telling myself",
+      "startFrame": 1587,
+      "endFrame": 1609,
+      "highlight": false
+    },
+    {
+      "text": "that 47",
+      "startFrame": 1609,
+      "endFrame": 1619,
+      "highlight": false
+    },
+    {
+      "text": "dinners was",
+      "startFrame": 1619,
+      "endFrame": 1636,
+      "highlight": false
+    },
+    {
+      "text": "still plenty,",
+      "startFrame": 1636,
+      "endFrame": 1656,
+      "highlight": false
+    },
+    {
+      "text": "that I",
+      "startFrame": 1656,
+      "endFrame": 1664,
+      "highlight": false
+    },
+    {
+      "text": "could always",
+      "startFrame": 1664,
+      "endFrame": 1683,
+      "highlight": false
+    },
+    {
+      "text": "fly home",
+      "startFrame": 1683,
+      "endFrame": 1695,
+      "highlight": false
+    },
+    {
+      "text": "whenever I",
+      "startFrame": 1695,
+      "endFrame": 1710,
+      "highlight": false
+    },
+    {
+      "text": "wanted to.",
+      "startFrame": 1710,
+      "endFrame": 1725,
+      "highlight": false
+    },
+    {
+      "text": "The last dinner",
+      "startFrame": 1727,
+      "endFrame": 1747,
+      "highlight": false
+    },
+    {
+      "text": "before my",
+      "startFrame": 1747,
+      "endFrame": 1759,
+      "highlight": false
+    },
+    {
+      "text": "flight, the",
+      "startFrame": 1759,
+      "endFrame": 1775,
+      "highlight": false
+    },
+    {
+      "text": "counter read",
+      "startFrame": 1775,
+      "endFrame": 1792,
+      "highlight": false
+    },
+    {
+      "text": "46. Dad",
+      "startFrame": 1792,
+      "endFrame": 1801,
+      "highlight": false
+    },
+    {
+      "text": "cooked my",
+      "startFrame": 1801,
+      "endFrame": 1813,
+      "highlight": false
+    },
+    {
+      "text": "favorite dish",
+      "startFrame": 1813,
+      "endFrame": 1832,
+      "highlight": false
+    },
+    {
+      "text": "himself and",
+      "startFrame": 1832,
+      "endFrame": 1847,
+      "highlight": false
+    },
+    {
+      "text": "said almost",
+      "startFrame": 1847,
+      "endFrame": 1863,
+      "highlight": false
+    },
+    {
+      "text": "nothing the",
+      "startFrame": 1863,
+      "endFrame": 1878,
+      "highlight": false
+    },
+    {
+      "text": "whole night.",
+      "startFrame": 1878,
+      "endFrame": 1895,
+      "highlight": false
+    },
+    {
+      "text": "At the airport,",
+      "startFrame": 1898,
+      "endFrame": 1917,
+      "highlight": false
+    },
+    {
+      "text": "Mom held",
+      "startFrame": 1917,
+      "endFrame": 1927,
+      "highlight": false
+    },
+    {
+      "text": "my hand and",
+      "startFrame": 1927,
+      "endFrame": 1940,
+      "highlight": false
+    },
+    {
+      "text": "whispered,",
+      "startFrame": 1940,
+      "endFrame": 1954,
+      "highlight": false
+    },
+    {
+      "text": "'Your father",
+      "startFrame": 1954,
+      "endFrame": 1970,
+      "highlight": false
+    },
+    {
+      "text": "counted every",
+      "startFrame": 1970,
+      "endFrame": 1988,
+      "highlight": false
+    },
+    {
+      "text": "single dinner",
+      "startFrame": 1988,
+      "endFrame": 2005,
+      "highlight": false
+    },
+    {
+      "text": "you skipped,",
+      "startFrame": 2005,
+      "endFrame": 2021,
+      "highlight": false
+    },
+    {
+      "text": "Sam. Every",
+      "startFrame": 2021,
+      "endFrame": 2034,
+      "highlight": false
+    },
+    {
+      "text": "single one",
+      "startFrame": 2034,
+      "endFrame": 2048,
+      "highlight": false
+    },
+    {
+      "text": "of them.'",
+      "startFrame": 2048,
+      "endFrame": 2059,
+      "highlight": false
+    },
+    {
+      "text": "For years, Dad",
+      "startFrame": 2061,
+      "endFrame": 2078,
+      "highlight": false
+    },
+    {
+      "text": "had kept",
+      "startFrame": 2078,
+      "endFrame": 2088,
+      "highlight": false
+    },
+    {
+      "text": "my chair pulled",
+      "startFrame": 2088,
+      "endFrame": 2107,
+      "highlight": false
+    },
+    {
+      "text": "out and",
+      "startFrame": 2107,
+      "endFrame": 2115,
+      "highlight": false
+    },
+    {
+      "text": "a full plate",
+      "startFrame": 2115,
+      "endFrame": 2129,
+      "highlight": false
+    },
+    {
+      "text": "set for",
+      "startFrame": 2129,
+      "endFrame": 2138,
+      "highlight": false
+    },
+    {
+      "text": "me, long",
+      "startFrame": 2138,
+      "endFrame": 2147,
+      "highlight": false
+    },
+    {
+      "text": "after he",
+      "startFrame": 2147,
+      "endFrame": 2157,
+      "highlight": false
+    },
+    {
+      "text": "knew I",
+      "startFrame": 2157,
+      "endFrame": 2164,
+      "highlight": false
+    },
+    {
+      "text": "was not coming.",
+      "startFrame": 2164,
+      "endFrame": 2183,
+      "highlight": false
+    },
+    {
+      "text": "He never",
+      "startFrame": 2185,
+      "endFrame": 2196,
+      "highlight": false
+    },
+    {
+      "text": "complained and",
+      "startFrame": 2196,
+      "endFrame": 2216,
+      "highlight": false
+    },
+    {
+      "text": "never threw",
+      "startFrame": 2216,
+      "endFrame": 2231,
+      "highlight": false
+    },
+    {
+      "text": "the plate away.",
+      "startFrame": 2231,
+      "endFrame": 2251,
+      "highlight": false
+    },
+    {
+      "text": "He just",
+      "startFrame": 2251,
+      "endFrame": 2260,
+      "highlight": false
+    },
+    {
+      "text": "waited,",
+      "startFrame": 2260,
+      "endFrame": 2271,
+      "highlight": false
+    },
+    {
+      "text": "quietly, the",
+      "startFrame": 2271,
+      "endFrame": 2288,
+      "highlight": false
+    },
+    {
+      "text": "way he",
+      "startFrame": 2288,
+      "endFrame": 2295,
+      "highlight": false
+    },
+    {
+      "text": "had loved",
+      "startFrame": 2295,
+      "endFrame": 2307,
+      "highlight": false
+    },
+    {
+      "text": "me my",
+      "startFrame": 2307,
+      "endFrame": 2314,
+      "highlight": false
+    },
+    {
+      "text": "whole entire",
+      "startFrame": 2314,
+      "endFrame": 2330,
+      "highlight": false
+    },
+    {
+      "text": "life.",
+      "startFrame": 2330,
+      "endFrame": 2338,
+      "highlight": false
+    },
+    {
+      "text": "'Dad,' I",
+      "startFrame": 2340,
+      "endFrame": 2351,
+      "highlight": false
+    },
+    {
+      "text": "said, holding",
+      "startFrame": 2351,
+      "endFrame": 2369,
+      "highlight": false
+    },
+    {
+      "text": "back tears,",
+      "startFrame": 2369,
+      "endFrame": 2383,
+      "highlight": false
+    },
+    {
+      "text": "'I promise",
+      "startFrame": 2383,
+      "endFrame": 2397,
+      "highlight": false
+    },
+    {
+      "text": "I'll be",
+      "startFrame": 2397,
+      "endFrame": 2406,
+      "highlight": false
+    },
+    {
+      "text": "home for",
+      "startFrame": 2406,
+      "endFrame": 2416,
+      "highlight": false
+    },
+    {
+      "text": "your birthday.'",
+      "startFrame": 2416,
+      "endFrame": 2437,
+      "highlight": false
+    },
+    {
+      "text": "Over his",
+      "startFrame": 2437,
+      "endFrame": 2447,
+      "highlight": false
+    },
+    {
+      "text": "head, the",
+      "startFrame": 2447,
+      "endFrame": 2459,
+      "highlight": false
+    },
+    {
+      "text": "number",
+      "startFrame": 2459,
+      "endFrame": 2468,
+      "highlight": false
+    },
+    {
+      "text": "flickered: 46,",
+      "startFrame": 2468,
+      "endFrame": 2487,
+      "highlight": false
+    },
+    {
+      "text": "then 47.",
+      "startFrame": 2487,
+      "endFrame": 2498,
+      "highlight": false
+    },
+    {
+      "text": "I have",
+      "startFrame": 2500,
+      "endFrame": 2508,
+      "highlight": false
+    },
+    {
+      "text": "47 dinners",
+      "startFrame": 2508,
+      "endFrame": 2523,
+      "highlight": false
+    },
+    {
+      "text": "left with",
+      "startFrame": 2523,
+      "endFrame": 2536,
+      "highlight": false
+    },
+    {
+      "text": "my father, and",
+      "startFrame": 2536,
+      "endFrame": 2555,
+      "highlight": false
+    },
+    {
+      "text": "I will",
+      "startFrame": 2555,
+      "endFrame": 2563,
+      "highlight": false
+    },
+    {
+      "text": "not waste a",
+      "startFrame": 2563,
+      "endFrame": 2578,
+      "highlight": false
+    },
+    {
+      "text": "single one",
+      "startFrame": 2578,
+      "endFrame": 2593,
+      "highlight": false
+    },
+    {
+      "text": "of them on",
+      "startFrame": 2593,
+      "endFrame": 2606,
+      "highlight": false
+    },
+    {
+      "text": "my phone.",
+      "startFrame": 2606,
+      "endFrame": 2619,
+      "highlight": false
+    }
+  ]
+}

@@ -1,0 +1,1257 @@
+{
+  "fps": 30,
+  "sampleRate": 24000,
+  "durationInSeconds": 83.911,
+  "durationInFrames": 2517,
+  "voice": "am_adam",
+  "baseSpeed": 1.02,
+  "pitchSpeedFactor": 1.35,
+  "beatTimings": [
+    {
+      "id": "hook_1",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "In this world, when a grandparent dies, their framed photograph can speak one sentence a day to their grandchildren.",
+      "startFrame": 5,
+      "endFrame": 144,
+      "startSec": 0.16,
+      "endSec": 4.787
+    },
+    {
+      "id": "hook_2",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "It speaks at sunrise, whether anyone is listening or not. A sentence nobody hears is gone forever.",
+      "startFrame": 146,
+      "endFrame": 275,
+      "startSec": 4.862,
+      "endSec": 9.163
+    },
+    {
+      "id": "hook_3",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "Grandpa died last spring. His photo sat on our shelf in a silver frame, waiting for morning.",
+      "startFrame": 277,
+      "endFrame": 393,
+      "startSec": 9.238,
+      "endSec": 13.112
+    },
+    {
+      "id": "world_1",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "Deniz was thirteen, with black wavy hair and a grey hoodie he never took off. At first, he woke before sunrise every day.",
+      "startFrame": 396,
+      "endFrame": 552,
+      "startSec": 13.187,
+      "endSec": 18.409
+    },
+    {
+      "id": "world_2",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "He sat on the floor, held his breath, and listened like it was the most important minute in the world.",
+      "startFrame": 555,
+      "endFrame": 669,
+      "startSec": 18.484,
+      "endSec": 22.285
+    },
+    {
+      "id": "stakes_1",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "But Grandpa never said anything big. 'The soup needs salt.' 'Water the tomatoes, boy.' 'Your grandmother snores like a train.'",
+      "startFrame": 671,
+      "endFrame": 826,
+      "startSec": 22.36,
+      "endSec": 27.519
+    },
+    {
+      "id": "stakes_2",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Deniz stopped setting his alarm. When friends came over, he turned the photo face-down, embarrassed. Then he shoved it inside a drawer.",
+      "startFrame": 828,
+      "endFrame": 989,
+      "startSec": 27.594,
+      "endSec": 32.951
+    },
+    {
+      "id": "stakes_3",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "One missed sentence became four. Four became nine. Then his little sister whispered, 'Yesterday, Grandpa answered the exact question I asked him last night.' Grandpa could hear them. He had been talking back all along.",
+      "startFrame": 991,
+      "endFrame": 1264,
+      "startSec": 33.026,
+      "endSec": 42.14
+    },
+    {
+      "id": "climax_1",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "That week, the family was moving house. Mom packed Grandpa's photo into a cardboard box, and the box went into the truck.",
+      "startFrame": 1266,
+      "endFrame": 1418,
+      "startSec": 42.215,
+      "endSec": 47.272
+    },
+    {
+      "id": "climax_2",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "Tomorrow at sunrise, Grandpa would speak one sentence into cardboard, alone in the dark, and it would be lost forever.",
+      "startFrame": 1420,
+      "endFrame": 1563,
+      "startSec": 47.347,
+      "endSec": 52.103
+    },
+    {
+      "id": "climax_3",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "And Deniz realized something worse. In a whole year of mornings, he had never once asked Grandpa anything back.",
+      "startFrame": 1565,
+      "endFrame": 1697,
+      "startSec": 52.178,
+      "endSec": 56.571
+    },
+    {
+      "id": "twist_1",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "Before dawn, Deniz climbed into the cold truck, dug through the boxes, and found the silver frame under a blanket.",
+      "startFrame": 1699,
+      "endFrame": 1838,
+      "startSec": 56.646,
+      "endSec": 61.25
+    },
+    {
+      "id": "twist_2",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "As the sun touched the glass, he held the photo tight and finally asked, 'Grandpa... were you proud of me?'",
+      "startFrame": 1840,
+      "endFrame": 1955,
+      "startSec": 61.325,
+      "endSec": 65.159
+    },
+    {
+      "id": "twist_3",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "Grandpa smiled in the photograph, and his one sentence for that day was, 'I heard every word you said to me. Even through the drawer.'",
+      "startFrame": 1957,
+      "endFrame": 2112,
+      "startSec": 65.234,
+      "endSec": 70.393
+    },
+    {
+      "id": "twist_4",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "He had known Deniz stopped listening. He had known about the drawer. And still, every sunrise, he had kept talking anyway.",
+      "startFrame": 2114,
+      "endFrame": 2252,
+      "startSec": 70.468,
+      "endSec": 75.07
+    },
+    {
+      "id": "finale_1",
+      "scene": "finale",
+      "speaker": "narrator",
+      "text": "In the new house, Deniz hung Grandpa's photo by the front door, where the morning light hit it first. One sentence a day. He would never waste another one.",
+      "startFrame": 2254,
+      "endFrame": 2438,
+      "startSec": 75.145,
+      "endSec": 81.275
+    },
+    {
+      "id": "finale_2",
+      "scene": "finale",
+      "speaker": "narrator",
+      "text": "The next morning, he was already awake, waiting.",
+      "startFrame": 2441,
+      "endFrame": 2491,
+      "startSec": 81.35,
+      "endSec": 83.036
+    }
+  ],
+  "captions": [
+    {
+      "text": "In this world,",
+      "startFrame": 5,
+      "endFrame": 22,
+      "highlight": false
+    },
+    {
+      "text": "when a",
+      "startFrame": 22,
+      "endFrame": 29,
+      "highlight": false
+    },
+    {
+      "text": "grandparent",
+      "startFrame": 29,
+      "endFrame": 44,
+      "highlight": false
+    },
+    {
+      "text": "dies, their",
+      "startFrame": 44,
+      "endFrame": 59,
+      "highlight": false
+    },
+    {
+      "text": "framed",
+      "startFrame": 59,
+      "endFrame": 67,
+      "highlight": false
+    },
+    {
+      "text": "photograph can",
+      "startFrame": 67,
+      "endFrame": 86,
+      "highlight": false
+    },
+    {
+      "text": "speak one",
+      "startFrame": 86,
+      "endFrame": 97,
+      "highlight": false
+    },
+    {
+      "text": "sentence a",
+      "startFrame": 97,
+      "endFrame": 110,
+      "highlight": false
+    },
+    {
+      "text": "day to",
+      "startFrame": 110,
+      "endFrame": 117,
+      "highlight": false
+    },
+    {
+      "text": "their",
+      "startFrame": 117,
+      "endFrame": 124,
+      "highlight": false
+    },
+    {
+      "text": "grandchildren.",
+      "startFrame": 124,
+      "endFrame": 144,
+      "highlight": false
+    },
+    {
+      "text": "It speaks",
+      "startFrame": 146,
+      "endFrame": 158,
+      "highlight": false
+    },
+    {
+      "text": "at sunrise,",
+      "startFrame": 158,
+      "endFrame": 174,
+      "highlight": false
+    },
+    {
+      "text": "whether anyone",
+      "startFrame": 174,
+      "endFrame": 195,
+      "highlight": false
+    },
+    {
+      "text": "is listening or",
+      "startFrame": 195,
+      "endFrame": 215,
+      "highlight": false
+    },
+    {
+      "text": "not. A sentence",
+      "startFrame": 215,
+      "endFrame": 236,
+      "highlight": false
+    },
+    {
+      "text": "nobody hears",
+      "startFrame": 236,
+      "endFrame": 253,
+      "highlight": false
+    },
+    {
+      "text": "is gone forever.",
+      "startFrame": 253,
+      "endFrame": 275,
+      "highlight": false
+    },
+    {
+      "text": "Grandpa died",
+      "startFrame": 277,
+      "endFrame": 294,
+      "highlight": false
+    },
+    {
+      "text": "last spring.",
+      "startFrame": 294,
+      "endFrame": 311,
+      "highlight": false
+    },
+    {
+      "text": "His photo sat",
+      "startFrame": 311,
+      "endFrame": 328,
+      "highlight": false
+    },
+    {
+      "text": "on our shelf",
+      "startFrame": 328,
+      "endFrame": 343,
+      "highlight": false
+    },
+    {
+      "text": "in a silver",
+      "startFrame": 343,
+      "endFrame": 357,
+      "highlight": false
+    },
+    {
+      "text": "frame, waiting",
+      "startFrame": 357,
+      "endFrame": 377,
+      "highlight": false
+    },
+    {
+      "text": "for morning.",
+      "startFrame": 377,
+      "endFrame": 393,
+      "highlight": false
+    },
+    {
+      "text": "Deniz was",
+      "startFrame": 396,
+      "endFrame": 408,
+      "highlight": false
+    },
+    {
+      "text": "thirteen, with",
+      "startFrame": 408,
+      "endFrame": 429,
+      "highlight": false
+    },
+    {
+      "text": "black wavy",
+      "startFrame": 429,
+      "endFrame": 443,
+      "highlight": false
+    },
+    {
+      "text": "hair and",
+      "startFrame": 443,
+      "endFrame": 454,
+      "highlight": false
+    },
+    {
+      "text": "a grey hoodie",
+      "startFrame": 454,
+      "endFrame": 472,
+      "highlight": false
+    },
+    {
+      "text": "he never",
+      "startFrame": 472,
+      "endFrame": 483,
+      "highlight": false
+    },
+    {
+      "text": "took off.",
+      "startFrame": 483,
+      "endFrame": 495,
+      "highlight": false
+    },
+    {
+      "text": "At first, he",
+      "startFrame": 495,
+      "endFrame": 511,
+      "highlight": false
+    },
+    {
+      "text": "woke before",
+      "startFrame": 511,
+      "endFrame": 527,
+      "highlight": false
+    },
+    {
+      "text": "sunrise every",
+      "startFrame": 527,
+      "endFrame": 546,
+      "highlight": false
+    },
+    {
+      "text": "day.",
+      "startFrame": 546,
+      "endFrame": 552,
+      "highlight": false
+    },
+    {
+      "text": "He sat",
+      "startFrame": 555,
+      "endFrame": 561,
+      "highlight": false
+    },
+    {
+      "text": "on the floor,",
+      "startFrame": 561,
+      "endFrame": 577,
+      "highlight": false
+    },
+    {
+      "text": "held his",
+      "startFrame": 577,
+      "endFrame": 586,
+      "highlight": false
+    },
+    {
+      "text": "breath, and",
+      "startFrame": 586,
+      "endFrame": 600,
+      "highlight": false
+    },
+    {
+      "text": "listened like",
+      "startFrame": 600,
+      "endFrame": 616,
+      "highlight": false
+    },
+    {
+      "text": "it was",
+      "startFrame": 616,
+      "endFrame": 623,
+      "highlight": false
+    },
+    {
+      "text": "the most",
+      "startFrame": 623,
+      "endFrame": 633,
+      "highlight": false
+    },
+    {
+      "text": "important",
+      "startFrame": 633,
+      "endFrame": 645,
+      "highlight": false
+    },
+    {
+      "text": "minute in",
+      "startFrame": 645,
+      "endFrame": 656,
+      "highlight": false
+    },
+    {
+      "text": "the world.",
+      "startFrame": 656,
+      "endFrame": 669,
+      "highlight": false
+    },
+    {
+      "text": "But Grandpa never",
+      "startFrame": 671,
+      "endFrame": 693,
+      "highlight": false
+    },
+    {
+      "text": "said anything",
+      "startFrame": 693,
+      "endFrame": 710,
+      "highlight": false
+    },
+    {
+      "text": "big. 'The",
+      "startFrame": 710,
+      "endFrame": 721,
+      "highlight": false
+    },
+    {
+      "text": "soup needs",
+      "startFrame": 721,
+      "endFrame": 734,
+      "highlight": false
+    },
+    {
+      "text": "salt.' 'Water",
+      "startFrame": 734,
+      "endFrame": 752,
+      "highlight": false
+    },
+    {
+      "text": "the tomatoes,",
+      "startFrame": 752,
+      "endFrame": 769,
+      "highlight": false
+    },
+    {
+      "text": "boy.' 'Your",
+      "startFrame": 769,
+      "endFrame": 784,
+      "highlight": false
+    },
+    {
+      "text": "grandmother",
+      "startFrame": 784,
+      "endFrame": 800,
+      "highlight": false
+    },
+    {
+      "text": "snores like",
+      "startFrame": 800,
+      "endFrame": 814,
+      "highlight": false
+    },
+    {
+      "text": "a train.'",
+      "startFrame": 814,
+      "endFrame": 826,
+      "highlight": false
+    },
+    {
+      "text": "Deniz stopped",
+      "startFrame": 828,
+      "endFrame": 845,
+      "highlight": false
+    },
+    {
+      "text": "setting his",
+      "startFrame": 845,
+      "endFrame": 859,
+      "highlight": false
+    },
+    {
+      "text": "alarm. When",
+      "startFrame": 859,
+      "endFrame": 873,
+      "highlight": false
+    },
+    {
+      "text": "friends came",
+      "startFrame": 873,
+      "endFrame": 888,
+      "highlight": false
+    },
+    {
+      "text": "over, he",
+      "startFrame": 888,
+      "endFrame": 898,
+      "highlight": false
+    },
+    {
+      "text": "turned the",
+      "startFrame": 898,
+      "endFrame": 911,
+      "highlight": false
+    },
+    {
+      "text": "photo",
+      "startFrame": 911,
+      "endFrame": 918,
+      "highlight": false
+    },
+    {
+      "text": "face-down,",
+      "startFrame": 918,
+      "endFrame": 932,
+      "highlight": false
+    },
+    {
+      "text": "embarrassed.",
+      "startFrame": 932,
+      "endFrame": 949,
+      "highlight": false
+    },
+    {
+      "text": "Then he",
+      "startFrame": 949,
+      "endFrame": 958,
+      "highlight": false
+    },
+    {
+      "text": "shoved it",
+      "startFrame": 958,
+      "endFrame": 969,
+      "highlight": false
+    },
+    {
+      "text": "inside a",
+      "startFrame": 969,
+      "endFrame": 979,
+      "highlight": false
+    },
+    {
+      "text": "drawer.",
+      "startFrame": 979,
+      "endFrame": 989,
+      "highlight": false
+    },
+    {
+      "text": "One missed",
+      "startFrame": 991,
+      "endFrame": 1004,
+      "highlight": false
+    },
+    {
+      "text": "sentence became",
+      "startFrame": 1004,
+      "endFrame": 1025,
+      "highlight": false
+    },
+    {
+      "text": "four. Four",
+      "startFrame": 1025,
+      "endFrame": 1038,
+      "highlight": false
+    },
+    {
+      "text": "became nine.",
+      "startFrame": 1038,
+      "endFrame": 1055,
+      "highlight": false
+    },
+    {
+      "text": "Then his",
+      "startFrame": 1055,
+      "endFrame": 1065,
+      "highlight": false
+    },
+    {
+      "text": "little sister",
+      "startFrame": 1065,
+      "endFrame": 1083,
+      "highlight": false
+    },
+    {
+      "text": "whispered,",
+      "startFrame": 1083,
+      "endFrame": 1098,
+      "highlight": false
+    },
+    {
+      "text": "'Yesterday,",
+      "startFrame": 1098,
+      "endFrame": 1114,
+      "highlight": false
+    },
+    {
+      "text": "Grandpa",
+      "startFrame": 1114,
+      "endFrame": 1125,
+      "highlight": false
+    },
+    {
+      "text": "answered the",
+      "startFrame": 1125,
+      "endFrame": 1141,
+      "highlight": false
+    },
+    {
+      "text": "exact question",
+      "startFrame": 1141,
+      "endFrame": 1160,
+      "highlight": false
+    },
+    {
+      "text": "I asked",
+      "startFrame": 1160,
+      "endFrame": 1169,
+      "highlight": false
+    },
+    {
+      "text": "him last",
+      "startFrame": 1169,
+      "endFrame": 1179,
+      "highlight": false
+    },
+    {
+      "text": "night.' Grandpa",
+      "startFrame": 1179,
+      "endFrame": 1200,
+      "highlight": false
+    },
+    {
+      "text": "could hear",
+      "startFrame": 1200,
+      "endFrame": 1214,
+      "highlight": false
+    },
+    {
+      "text": "them. He",
+      "startFrame": 1214,
+      "endFrame": 1224,
+      "highlight": false
+    },
+    {
+      "text": "had been",
+      "startFrame": 1224,
+      "endFrame": 1234,
+      "highlight": false
+    },
+    {
+      "text": "talking back",
+      "startFrame": 1234,
+      "endFrame": 1251,
+      "highlight": false
+    },
+    {
+      "text": "all along.",
+      "startFrame": 1251,
+      "endFrame": 1264,
+      "highlight": false
+    },
+    {
+      "text": "That week,",
+      "startFrame": 1266,
+      "endFrame": 1280,
+      "highlight": false
+    },
+    {
+      "text": "the family was",
+      "startFrame": 1280,
+      "endFrame": 1298,
+      "highlight": false
+    },
+    {
+      "text": "moving house.",
+      "startFrame": 1298,
+      "endFrame": 1317,
+      "highlight": false
+    },
+    {
+      "text": "Mom packed",
+      "startFrame": 1317,
+      "endFrame": 1330,
+      "highlight": false
+    },
+    {
+      "text": "Grandpa's photo",
+      "startFrame": 1330,
+      "endFrame": 1351,
+      "highlight": false
+    },
+    {
+      "text": "into a",
+      "startFrame": 1351,
+      "endFrame": 1359,
+      "highlight": false
+    },
+    {
+      "text": "cardboard box,",
+      "startFrame": 1359,
+      "endFrame": 1379,
+      "highlight": false
+    },
+    {
+      "text": "and the box",
+      "startFrame": 1379,
+      "endFrame": 1392,
+      "highlight": false
+    },
+    {
+      "text": "went into",
+      "startFrame": 1392,
+      "endFrame": 1405,
+      "highlight": false
+    },
+    {
+      "text": "the truck.",
+      "startFrame": 1405,
+      "endFrame": 1418,
+      "highlight": false
+    },
+    {
+      "text": "Tomorrow at",
+      "startFrame": 1420,
+      "endFrame": 1435,
+      "highlight": false
+    },
+    {
+      "text": "sunrise,",
+      "startFrame": 1435,
+      "endFrame": 1446,
+      "highlight": false
+    },
+    {
+      "text": "Grandpa would",
+      "startFrame": 1446,
+      "endFrame": 1464,
+      "highlight": false
+    },
+    {
+      "text": "speak one",
+      "startFrame": 1464,
+      "endFrame": 1475,
+      "highlight": false
+    },
+    {
+      "text": "sentence into",
+      "startFrame": 1475,
+      "endFrame": 1492,
+      "highlight": false
+    },
+    {
+      "text": "cardboard,",
+      "startFrame": 1492,
+      "endFrame": 1507,
+      "highlight": false
+    },
+    {
+      "text": "alone in",
+      "startFrame": 1507,
+      "endFrame": 1517,
+      "highlight": false
+    },
+    {
+      "text": "the dark, and",
+      "startFrame": 1517,
+      "endFrame": 1533,
+      "highlight": false
+    },
+    {
+      "text": "it would",
+      "startFrame": 1533,
+      "endFrame": 1543,
+      "highlight": false
+    },
+    {
+      "text": "be lost",
+      "startFrame": 1543,
+      "endFrame": 1552,
+      "highlight": false
+    },
+    {
+      "text": "forever.",
+      "startFrame": 1552,
+      "endFrame": 1563,
+      "highlight": false
+    },
+    {
+      "text": "And Deniz",
+      "startFrame": 1565,
+      "endFrame": 1577,
+      "highlight": false
+    },
+    {
+      "text": "realized",
+      "startFrame": 1577,
+      "endFrame": 1588,
+      "highlight": false
+    },
+    {
+      "text": "something",
+      "startFrame": 1588,
+      "endFrame": 1601,
+      "highlight": false
+    },
+    {
+      "text": "worse. In",
+      "startFrame": 1601,
+      "endFrame": 1612,
+      "highlight": false
+    },
+    {
+      "text": "a whole year",
+      "startFrame": 1612,
+      "endFrame": 1626,
+      "highlight": false
+    },
+    {
+      "text": "of mornings, he",
+      "startFrame": 1626,
+      "endFrame": 1645,
+      "highlight": false
+    },
+    {
+      "text": "had never",
+      "startFrame": 1645,
+      "endFrame": 1656,
+      "highlight": false
+    },
+    {
+      "text": "once asked",
+      "startFrame": 1656,
+      "endFrame": 1669,
+      "highlight": false
+    },
+    {
+      "text": "Grandpa",
+      "startFrame": 1669,
+      "endFrame": 1679,
+      "highlight": false
+    },
+    {
+      "text": "anything back.",
+      "startFrame": 1679,
+      "endFrame": 1697,
+      "highlight": false
+    },
+    {
+      "text": "Before dawn,",
+      "startFrame": 1699,
+      "endFrame": 1715,
+      "highlight": false
+    },
+    {
+      "text": "Deniz climbed",
+      "startFrame": 1715,
+      "endFrame": 1733,
+      "highlight": false
+    },
+    {
+      "text": "into the",
+      "startFrame": 1733,
+      "endFrame": 1743,
+      "highlight": false
+    },
+    {
+      "text": "cold truck,",
+      "startFrame": 1743,
+      "endFrame": 1758,
+      "highlight": false
+    },
+    {
+      "text": "dug through",
+      "startFrame": 1758,
+      "endFrame": 1772,
+      "highlight": false
+    },
+    {
+      "text": "the boxes, and",
+      "startFrame": 1772,
+      "endFrame": 1790,
+      "highlight": false
+    },
+    {
+      "text": "found the",
+      "startFrame": 1790,
+      "endFrame": 1801,
+      "highlight": false
+    },
+    {
+      "text": "silver frame",
+      "startFrame": 1801,
+      "endFrame": 1817,
+      "highlight": false
+    },
+    {
+      "text": "under a",
+      "startFrame": 1817,
+      "endFrame": 1826,
+      "highlight": false
+    },
+    {
+      "text": "blanket.",
+      "startFrame": 1826,
+      "endFrame": 1838,
+      "highlight": false
+    },
+    {
+      "text": "As the",
+      "startFrame": 1840,
+      "endFrame": 1846,
+      "highlight": false
+    },
+    {
+      "text": "sun touched",
+      "startFrame": 1846,
+      "endFrame": 1859,
+      "highlight": false
+    },
+    {
+      "text": "the glass, he",
+      "startFrame": 1859,
+      "endFrame": 1874,
+      "highlight": false
+    },
+    {
+      "text": "held the",
+      "startFrame": 1874,
+      "endFrame": 1883,
+      "highlight": false
+    },
+    {
+      "text": "photo tight",
+      "startFrame": 1883,
+      "endFrame": 1896,
+      "highlight": false
+    },
+    {
+      "text": "and finally",
+      "startFrame": 1896,
+      "endFrame": 1909,
+      "highlight": false
+    },
+    {
+      "text": "asked,",
+      "startFrame": 1909,
+      "endFrame": 1917,
+      "highlight": false
+    },
+    {
+      "text": "'Grandpa...",
+      "startFrame": 1917,
+      "endFrame": 1931,
+      "highlight": false
+    },
+    {
+      "text": "were you proud",
+      "startFrame": 1931,
+      "endFrame": 1947,
+      "highlight": false
+    },
+    {
+      "text": "of me?'",
+      "startFrame": 1947,
+      "endFrame": 1955,
+      "highlight": false
+    },
+    {
+      "text": "Grandpa smiled",
+      "startFrame": 1957,
+      "endFrame": 1975,
+      "highlight": false
+    },
+    {
+      "text": "in the",
+      "startFrame": 1975,
+      "endFrame": 1982,
+      "highlight": false
+    },
+    {
+      "text": "photograph, and",
+      "startFrame": 1982,
+      "endFrame": 2002,
+      "highlight": false
+    },
+    {
+      "text": "his one sentence",
+      "startFrame": 2002,
+      "endFrame": 2022,
+      "highlight": false
+    },
+    {
+      "text": "for that day",
+      "startFrame": 2022,
+      "endFrame": 2036,
+      "highlight": false
+    },
+    {
+      "text": "was, 'I heard",
+      "startFrame": 2036,
+      "endFrame": 2051,
+      "highlight": false
+    },
+    {
+      "text": "every word",
+      "startFrame": 2051,
+      "endFrame": 2064,
+      "highlight": false
+    },
+    {
+      "text": "you said",
+      "startFrame": 2064,
+      "endFrame": 2074,
+      "highlight": false
+    },
+    {
+      "text": "to me. Even",
+      "startFrame": 2074,
+      "endFrame": 2086,
+      "highlight": false
+    },
+    {
+      "text": "through the",
+      "startFrame": 2086,
+      "endFrame": 2101,
+      "highlight": false
+    },
+    {
+      "text": "drawer.'",
+      "startFrame": 2101,
+      "endFrame": 2112,
+      "highlight": false
+    },
+    {
+      "text": "He had",
+      "startFrame": 2114,
+      "endFrame": 2121,
+      "highlight": false
+    },
+    {
+      "text": "known Deniz",
+      "startFrame": 2121,
+      "endFrame": 2134,
+      "highlight": false
+    },
+    {
+      "text": "stopped",
+      "startFrame": 2134,
+      "endFrame": 2144,
+      "highlight": false
+    },
+    {
+      "text": "listening. He",
+      "startFrame": 2144,
+      "endFrame": 2160,
+      "highlight": false
+    },
+    {
+      "text": "had known",
+      "startFrame": 2160,
+      "endFrame": 2171,
+      "highlight": false
+    },
+    {
+      "text": "about the",
+      "startFrame": 2171,
+      "endFrame": 2182,
+      "highlight": false
+    },
+    {
+      "text": "drawer. And",
+      "startFrame": 2182,
+      "endFrame": 2195,
+      "highlight": false
+    },
+    {
+      "text": "still, every",
+      "startFrame": 2195,
+      "endFrame": 2210,
+      "highlight": false
+    },
+    {
+      "text": "sunrise, he",
+      "startFrame": 2210,
+      "endFrame": 2224,
+      "highlight": false
+    },
+    {
+      "text": "had kept",
+      "startFrame": 2224,
+      "endFrame": 2233,
+      "highlight": false
+    },
+    {
+      "text": "talking anyway.",
+      "startFrame": 2233,
+      "endFrame": 2252,
+      "highlight": false
+    },
+    {
+      "text": "In the new",
+      "startFrame": 2254,
+      "endFrame": 2266,
+      "highlight": false
+    },
+    {
+      "text": "house, Deniz",
+      "startFrame": 2266,
+      "endFrame": 2282,
+      "highlight": false
+    },
+    {
+      "text": "hung Grandpa's",
+      "startFrame": 2282,
+      "endFrame": 2301,
+      "highlight": false
+    },
+    {
+      "text": "photo by",
+      "startFrame": 2301,
+      "endFrame": 2311,
+      "highlight": false
+    },
+    {
+      "text": "the front door,",
+      "startFrame": 2311,
+      "endFrame": 2330,
+      "highlight": false
+    },
+    {
+      "text": "where the",
+      "startFrame": 2330,
+      "endFrame": 2341,
+      "highlight": false
+    },
+    {
+      "text": "morning light",
+      "startFrame": 2341,
+      "endFrame": 2359,
+      "highlight": false
+    },
+    {
+      "text": "hit it",
+      "startFrame": 2359,
+      "endFrame": 2366,
+      "highlight": false
+    },
+    {
+      "text": "first. One",
+      "startFrame": 2366,
+      "endFrame": 2379,
+      "highlight": false
+    },
+    {
+      "text": "sentence a",
+      "startFrame": 2379,
+      "endFrame": 2392,
+      "highlight": false
+    },
+    {
+      "text": "day. He",
+      "startFrame": 2392,
+      "endFrame": 2401,
+      "highlight": false
+    },
+    {
+      "text": "would never",
+      "startFrame": 2401,
+      "endFrame": 2415,
+      "highlight": false
+    },
+    {
+      "text": "waste another",
+      "startFrame": 2415,
+      "endFrame": 2432,
+      "highlight": false
+    },
+    {
+      "text": "one.",
+      "startFrame": 2432,
+      "endFrame": 2438,
+      "highlight": false
+    },
+    {
+      "text": "The next morning,",
+      "startFrame": 2441,
+      "endFrame": 2459,
+      "highlight": false
+    },
+    {
+      "text": "he was",
+      "startFrame": 2459,
+      "endFrame": 2465,
+      "highlight": false
+    },
+    {
+      "text": "already awake,",
+      "startFrame": 2465,
+      "endFrame": 2481,
+      "highlight": false
+    },
+    {
+      "text": "waiting.",
+      "startFrame": 2481,
+      "endFrame": 2491,
+      "highlight": false
+    }
+  ]
+}

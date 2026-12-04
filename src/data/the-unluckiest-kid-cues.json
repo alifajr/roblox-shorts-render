@@ -1,0 +1,813 @@
+{
+ "fps": 30,
+ "sampleRate": 24000,
+ "durationInSeconds": 93.224,
+ "durationInFrames": 2797,
+ "voice": "am_adam",
+ "baseSpeed": 1.02,
+ "pitchSpeedFactor": 1.35,
+ "captions": [
+  {
+   "text": "In this world,",
+   "startFrame": 5,
+   "endFrame": 29,
+   "highlight": false
+  },
+  {
+   "text": "a small flame",
+   "startFrame": 29,
+   "endFrame": 52,
+   "highlight": true
+  },
+  {
+   "text": "burns above everyone's",
+   "startFrame": 52,
+   "endFrame": 90,
+   "highlight": false
+  },
+  {
+   "text": "head. It shows",
+   "startFrame": 90,
+   "endFrame": 115,
+   "highlight": false
+  },
+  {
+   "text": "exactly how much",
+   "startFrame": 115,
+   "endFrame": 143,
+   "highlight": false
+  },
+  {
+   "text": "luck you have",
+   "startFrame": 143,
+   "endFrame": 166,
+   "highlight": false
+  },
+  {
+   "text": "left in your life.",
+   "startFrame": 166,
+   "endFrame": 197,
+   "highlight": false
+  },
+  {
+   "text": "Every lucky break",
+   "startFrame": 199,
+   "endFrame": 227,
+   "highlight": false
+  },
+  {
+   "text": "makes it smaller.",
+   "startFrame": 227,
+   "endFrame": 255,
+   "highlight": false
+  },
+  {
+   "text": "And when your",
+   "startFrame": 255,
+   "endFrame": 277,
+   "highlight": false
+  },
+  {
+   "text": "flame goes out,",
+   "startFrame": 277,
+   "endFrame": 301,
+   "highlight": true
+  },
+  {
+   "text": "your luck is",
+   "startFrame": 301,
+   "endFrame": 321,
+   "highlight": false
+  },
+  {
+   "text": "gone. Forever.",
+   "startFrame": 321,
+   "endFrame": 344,
+   "highlight": false
+  },
+  {
+   "text": "My best friend",
+   "startFrame": 346,
+   "endFrame": 373,
+   "highlight": false
+  },
+  {
+   "text": "Theo has the",
+   "startFrame": 373,
+   "endFrame": 396,
+   "highlight": false
+  },
+  {
+   "text": "smallest flame",
+   "startFrame": 396,
+   "endFrame": 422,
+   "highlight": true
+  },
+  {
+   "text": "in school. A",
+   "startFrame": 422,
+   "endFrame": 445,
+   "highlight": false
+  },
+  {
+   "text": "spark. Teachers",
+   "startFrame": 445,
+   "endFrame": 474,
+   "highlight": true
+  },
+  {
+   "text": "make him sit",
+   "startFrame": 474,
+   "endFrame": 496,
+   "highlight": false
+  },
+  {
+   "text": "away from the",
+   "startFrame": 496,
+   "endFrame": 521,
+   "highlight": false
+  },
+  {
+   "text": "class photo, just",
+   "startFrame": 521,
+   "endFrame": 553,
+   "highlight": false
+  },
+  {
+   "text": "in case.",
+   "startFrame": 553,
+   "endFrame": 568,
+   "highlight": false
+  },
+  {
+   "text": "Things break around",
+   "startFrame": 570,
+   "endFrame": 606,
+   "highlight": false
+  },
+  {
+   "text": "Theo. Umbrellas",
+   "startFrame": 606,
+   "endFrame": 635,
+   "highlight": false
+  },
+  {
+   "text": "flip. Bike chains",
+   "startFrame": 635,
+   "endFrame": 667,
+   "highlight": false
+  },
+  {
+   "text": "snap. Once, a",
+   "startFrame": 667,
+   "endFrame": 692,
+   "highlight": false
+  },
+  {
+   "text": "bird dropped a",
+   "startFrame": 692,
+   "endFrame": 718,
+   "highlight": false
+  },
+  {
+   "text": "flowerpot exactly",
+   "startFrame": 718,
+   "endFrame": 750,
+   "highlight": false
+  },
+  {
+   "text": "where he had",
+   "startFrame": 750,
+   "endFrame": 773,
+   "highlight": false
+  },
+  {
+   "text": "been standing",
+   "startFrame": 773,
+   "endFrame": 798,
+   "highlight": false
+  },
+  {
+   "text": "one second before.",
+   "startFrame": 798,
+   "endFrame": 832,
+   "highlight": false
+  },
+  {
+   "text": "Kids stopped picking",
+   "startFrame": 834,
+   "endFrame": 868,
+   "highlight": false
+  },
+  {
+   "text": "him for their",
+   "startFrame": 868,
+   "endFrame": 890,
+   "highlight": false
+  },
+  {
+   "text": "teams. Then, slowly,",
+   "startFrame": 890,
+   "endFrame": 924,
+   "highlight": false
+  },
+  {
+   "text": "so did I.",
+   "startFrame": 924,
+   "endFrame": 940,
+   "highlight": false
+  },
+  {
+   "text": "I had a",
+   "startFrame": 940,
+   "endFrame": 952,
+   "highlight": false
+  },
+  {
+   "text": "big flame, and",
+   "startFrame": 952,
+   "endFrame": 975,
+   "highlight": true
+  },
+  {
+   "text": "I didn't want",
+   "startFrame": 975,
+   "endFrame": 998,
+   "highlight": false
+  },
+  {
+   "text": "to waste it.",
+   "startFrame": 998,
+   "endFrame": 1018,
+   "highlight": false
+  },
+  {
+   "text": "But one rainy",
+   "startFrame": 1020,
+   "endFrame": 1044,
+   "highlight": false
+  },
+  {
+   "text": "night I looked",
+   "startFrame": 1044,
+   "endFrame": 1070,
+   "highlight": false
+  },
+  {
+   "text": "at our old",
+   "startFrame": 1070,
+   "endFrame": 1088,
+   "highlight": false
+  },
+  {
+   "text": "class photos.",
+   "startFrame": 1088,
+   "endFrame": 1112,
+   "highlight": false
+  },
+  {
+   "text": "In kindergarten,",
+   "startFrame": 1112,
+   "endFrame": 1141,
+   "highlight": false
+  },
+  {
+   "text": "Theo's flame was",
+   "startFrame": 1141,
+   "endFrame": 1170,
+   "highlight": true
+  },
+  {
+   "text": "the biggest of",
+   "startFrame": 1170,
+   "endFrame": 1196,
+   "highlight": false
+  },
+  {
+   "text": "us all. A torch.",
+   "startFrame": 1196,
+   "endFrame": 1225,
+   "highlight": false
+  },
+  {
+   "text": "And in every",
+   "startFrame": 1227,
+   "endFrame": 1248,
+   "highlight": false
+  },
+  {
+   "text": "photo after that,",
+   "startFrame": 1248,
+   "endFrame": 1277,
+   "highlight": false
+  },
+  {
+   "text": "it shrank \u2014",
+   "startFrame": 1277,
+   "endFrame": 1295,
+   "highlight": false
+  },
+  {
+   "text": "always right after",
+   "startFrame": 1295,
+   "endFrame": 1326,
+   "highlight": false
+  },
+  {
+   "text": "something wonderful",
+   "startFrame": 1326,
+   "endFrame": 1359,
+   "highlight": false
+  },
+  {
+   "text": "happened to somebody",
+   "startFrame": 1359,
+   "endFrame": 1393,
+   "highlight": false
+  },
+  {
+   "text": "standing next",
+   "startFrame": 1393,
+   "endFrame": 1415,
+   "highlight": false
+  },
+  {
+   "text": "to him.",
+   "startFrame": 1415,
+   "endFrame": 1427,
+   "highlight": false
+  },
+  {
+   "text": "Last month, at",
+   "startFrame": 1429,
+   "endFrame": 1454,
+   "highlight": false
+  },
+  {
+   "text": "the old gym,",
+   "startFrame": 1454,
+   "endFrame": 1476,
+   "highlight": false
+  },
+  {
+   "text": "a steel beam",
+   "startFrame": 1476,
+   "endFrame": 1497,
+   "highlight": false
+  },
+  {
+   "text": "cracked above",
+   "startFrame": 1497,
+   "endFrame": 1521,
+   "highlight": false
+  },
+  {
+   "text": "Theo's head. Everyone",
+   "startFrame": 1521,
+   "endFrame": 1559,
+   "highlight": false
+  },
+  {
+   "text": "heard it. Nobody",
+   "startFrame": 1559,
+   "endFrame": 1587,
+   "highlight": false
+  },
+  {
+   "text": "could reach him",
+   "startFrame": 1587,
+   "endFrame": 1614,
+   "highlight": false
+  },
+  {
+   "text": "in time.",
+   "startFrame": 1614,
+   "endFrame": 1629,
+   "highlight": false
+  },
+  {
+   "text": "I didn't think.",
+   "startFrame": 1631,
+   "endFrame": 1657,
+   "highlight": false
+  },
+  {
+   "text": "I ran under",
+   "startFrame": 1657,
+   "endFrame": 1675,
+   "highlight": false
+  },
+  {
+   "text": "that beam and",
+   "startFrame": 1675,
+   "endFrame": 1698,
+   "highlight": false
+  },
+  {
+   "text": "blew my whole",
+   "startFrame": 1698,
+   "endFrame": 1720,
+   "highlight": false
+  },
+  {
+   "text": "flame onto his",
+   "startFrame": 1720,
+   "endFrame": 1744,
+   "highlight": true
+  },
+  {
+   "text": "head as hard",
+   "startFrame": 1744,
+   "endFrame": 1764,
+   "highlight": false
+  },
+  {
+   "text": "as I could.",
+   "startFrame": 1764,
+   "endFrame": 1783,
+   "highlight": false
+  },
+  {
+   "text": "The beam missed",
+   "startFrame": 1785,
+   "endFrame": 1811,
+   "highlight": false
+  },
+  {
+   "text": "him by one",
+   "startFrame": 1811,
+   "endFrame": 1828,
+   "highlight": false
+  },
+  {
+   "text": "inch. One inch.",
+   "startFrame": 1828,
+   "endFrame": 1853,
+   "highlight": true
+  },
+  {
+   "text": "At the hospital,",
+   "startFrame": 1855,
+   "endFrame": 1885,
+   "highlight": false
+  },
+  {
+   "text": "Theo's mom took",
+   "startFrame": 1885,
+   "endFrame": 1912,
+   "highlight": false
+  },
+  {
+   "text": "my hand. She",
+   "startFrame": 1912,
+   "endFrame": 1934,
+   "highlight": false
+  },
+  {
+   "text": "said: the night",
+   "startFrame": 1934,
+   "endFrame": 1962,
+   "highlight": false
+  },
+  {
+   "text": "his baby sister",
+   "startFrame": 1962,
+   "endFrame": 1990,
+   "highlight": false
+  },
+  {
+   "text": "got sick, the",
+   "startFrame": 1990,
+   "endFrame": 2014,
+   "highlight": false
+  },
+  {
+   "text": "doctors told us",
+   "startFrame": 2014,
+   "endFrame": 2042,
+   "highlight": false
+  },
+  {
+   "text": "to pray for",
+   "startFrame": 2042,
+   "endFrame": 2062,
+   "highlight": false
+  },
+  {
+   "text": "a miracle.",
+   "startFrame": 2062,
+   "endFrame": 2080,
+   "highlight": false
+  },
+  {
+   "text": "Theo stood by",
+   "startFrame": 2083,
+   "endFrame": 2106,
+   "highlight": false
+  },
+  {
+   "text": "her crib all",
+   "startFrame": 2106,
+   "endFrame": 2128,
+   "highlight": false
+  },
+  {
+   "text": "night, blowing",
+   "startFrame": 2128,
+   "endFrame": 2153,
+   "highlight": false
+  },
+  {
+   "text": "his flame onto",
+   "startFrame": 2153,
+   "endFrame": 2179,
+   "highlight": true
+  },
+  {
+   "text": "her tiny head,",
+   "startFrame": 2179,
+   "endFrame": 2204,
+   "highlight": false
+  },
+  {
+   "text": "spark by spark.",
+   "startFrame": 2204,
+   "endFrame": 2232,
+   "highlight": true
+  },
+  {
+   "text": "She got her",
+   "startFrame": 2232,
+   "endFrame": 2252,
+   "highlight": false
+  },
+  {
+   "text": "miracle, Max.",
+   "startFrame": 2252,
+   "endFrame": 2275,
+   "highlight": false
+  },
+  {
+   "text": "He got the spark.",
+   "startFrame": 2275,
+   "endFrame": 2306,
+   "highlight": true
+  },
+  {
+   "text": "He had been",
+   "startFrame": 2308,
+   "endFrame": 2329,
+   "highlight": false
+  },
+  {
+   "text": "giving his luck",
+   "startFrame": 2329,
+   "endFrame": 2356,
+   "highlight": false
+  },
+  {
+   "text": "away for years.",
+   "startFrame": 2356,
+   "endFrame": 2384,
+   "highlight": false
+  },
+  {
+   "text": "To his mom.",
+   "startFrame": 2384,
+   "endFrame": 2404,
+   "highlight": false
+  },
+  {
+   "text": "To his sister.",
+   "startFrame": 2404,
+   "endFrame": 2430,
+   "highlight": false
+  },
+  {
+   "text": "And to me",
+   "startFrame": 2430,
+   "endFrame": 2447,
+   "highlight": false
+  },
+  {
+   "text": "\u2014 before every",
+   "startFrame": 2447,
+   "endFrame": 2472,
+   "highlight": false
+  },
+  {
+   "text": "big game I",
+   "startFrame": 2472,
+   "endFrame": 2491,
+   "highlight": false
+  },
+  {
+   "text": "ever won.",
+   "startFrame": 2491,
+   "endFrame": 2507,
+   "highlight": false
+  },
+  {
+   "text": "Now we both",
+   "startFrame": 2510,
+   "endFrame": 2529,
+   "highlight": false
+  },
+  {
+   "text": "have sparks. We",
+   "startFrame": 2529,
+   "endFrame": 2555,
+   "highlight": true
+  },
+  {
+   "text": "take turns standing",
+   "startFrame": 2555,
+   "endFrame": 2587,
+   "highlight": false
+  },
+  {
+   "text": "on the windy",
+   "startFrame": 2587,
+   "endFrame": 2608,
+   "highlight": false
+  },
+  {
+   "text": "side, shielding",
+   "startFrame": 2608,
+   "endFrame": 2634,
+   "highlight": false
+  },
+  {
+   "text": "each other's flame.",
+   "startFrame": 2634,
+   "endFrame": 2667,
+   "highlight": true
+  },
+  {
+   "text": "Turns out, a",
+   "startFrame": 2667,
+   "endFrame": 2688,
+   "highlight": false
+  },
+  {
+   "text": "spark is enough",
+   "startFrame": 2688,
+   "endFrame": 2714,
+   "highlight": true
+  },
+  {
+   "text": "\u2014 if somebody",
+   "startFrame": 2714,
+   "endFrame": 2736,
+   "highlight": false
+  },
+  {
+   "text": "guards it with you.",
+   "startFrame": 2736,
+   "endFrame": 2769,
+   "highlight": false
+  }
+ ],
+ "beatTimings": [
+  {
+   "id": "hook_1",
+   "scene": "hook",
+   "speaker": "narrator",
+   "text": "In this world, a small flame burns above everyone's head. It shows exactly how much luck you have left in your life.",
+   "startFrame": 5,
+   "endFrame": 197,
+   "startSec": 0.16,
+   "endSec": 6.567
+  },
+  {
+   "id": "hook_2",
+   "scene": "hook",
+   "speaker": "narrator",
+   "text": "Every lucky break makes it smaller. And when your flame goes out, your luck is gone. Forever.",
+   "startFrame": 199,
+   "endFrame": 344,
+   "startSec": 6.637,
+   "endSec": 11.479
+  },
+  {
+   "id": "world_1",
+   "scene": "world",
+   "speaker": "narrator",
+   "text": "My best friend Theo has the smallest flame in school. A spark. Teachers make him sit away from the class photo, just in case.",
+   "startFrame": 346,
+   "endFrame": 568,
+   "startSec": 11.549,
+   "endSec": 18.947
+  },
+  {
+   "id": "stakes_1",
+   "scene": "stakes",
+   "speaker": "narrator",
+   "text": "Things break around Theo. Umbrellas flip. Bike chains snap. Once, a bird dropped a flowerpot exactly where he had been standing one second before.",
+   "startFrame": 570,
+   "endFrame": 832,
+   "startSec": 19.017,
+   "endSec": 27.724
+  },
+  {
+   "id": "stakes_2",
+   "scene": "stakes",
+   "speaker": "narrator",
+   "text": "Kids stopped picking him for their teams. Then, slowly, so did I. I had a big flame, and I didn't want to waste it.",
+   "startFrame": 834,
+   "endFrame": 1018,
+   "startSec": 27.794,
+   "endSec": 33.939
+  },
+  {
+   "id": "clues_1",
+   "scene": "clues",
+   "speaker": "narrator",
+   "text": "But one rainy night I looked at our old class photos. In kindergarten, Theo's flame was the biggest of us all. A torch.",
+   "startFrame": 1020,
+   "endFrame": 1225,
+   "startSec": 34.009,
+   "endSec": 40.84
+  },
+  {
+   "id": "clues_2",
+   "scene": "clues",
+   "speaker": "narrator",
+   "text": "And in every photo after that, it shrank \u2014 always right after something wonderful happened to somebody standing next to him.",
+   "startFrame": 1227,
+   "endFrame": 1427,
+   "startSec": 40.91,
+   "endSec": 47.559
+  },
+  {
+   "id": "climax_1",
+   "scene": "climax",
+   "speaker": "narrator",
+   "text": "Last month, at the old gym, a steel beam cracked above Theo's head. Everyone heard it. Nobody could reach him in time.",
+   "startFrame": 1429,
+   "endFrame": 1629,
+   "startSec": 47.629,
+   "endSec": 54.291
+  },
+  {
+   "id": "climax_2",
+   "scene": "climax",
+   "speaker": "me",
+   "text": "I didn't think. I ran under that beam and blew my whole flame onto his head as hard as I could.",
+   "startFrame": 1631,
+   "endFrame": 1783,
+   "startSec": 54.361,
+   "endSec": 59.443
+  },
+  {
+   "id": "climax_3",
+   "scene": "climax",
+   "speaker": "narrator",
+   "text": "The beam missed him by one inch. One inch.",
+   "startFrame": 1785,
+   "endFrame": 1853,
+   "startSec": 59.513,
+   "endSec": 61.764
+  },
+  {
+   "id": "twist_1",
+   "scene": "twist",
+   "speaker": "theos_mom",
+   "text": "At the hospital, Theo's mom took my hand. She said: the night his baby sister got sick, the doctors told us to pray for a miracle.",
+   "startFrame": 1855,
+   "endFrame": 2080,
+   "startSec": 61.834,
+   "endSec": 69.347
+  },
+  {
+   "id": "twist_2",
+   "scene": "twist",
+   "speaker": "theos_mom",
+   "text": "Theo stood by her crib all night, blowing his flame onto her tiny head, spark by spark. She got her miracle, Max. He got the spark.",
+   "startFrame": 2083,
+   "endFrame": 2306,
+   "startSec": 69.417,
+   "endSec": 76.878
+  },
+  {
+   "id": "twist_3",
+   "scene": "twist",
+   "speaker": "narrator",
+   "text": "He had been giving his luck away for years. To his mom. To his sister. And to me \u2014 before every big game I ever won.",
+   "startFrame": 2308,
+   "endFrame": 2507,
+   "startSec": 76.948,
+   "endSec": 83.583
+  },
+  {
+   "id": "finale_1",
+   "scene": "finale",
+   "speaker": "me",
+   "text": "Now we both have sparks. We take turns standing on the windy side, shielding each other's flame. Turns out, a spark is enough \u2014 if somebody guards it with you.",
+   "startFrame": 2510,
+   "endFrame": 2769,
+   "startSec": 83.653,
+   "endSec": 92.304
+  }
+ ]
+}

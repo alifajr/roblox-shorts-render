@@ -1,0 +1,1299 @@
+{
+  "fps": 30,
+  "sampleRate": 24000,
+  "durationInSeconds": 89.005,
+  "durationInFrames": 2670,
+  "voice": "am_adam",
+  "baseSpeed": 1.02,
+  "pitchSpeedFactor": 1.35,
+  "beatTimings": [
+    {
+      "id": "hook_1",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "In this world, in the town garden, every child has one flower planted on the day they were born, with their name on a tag.",
+      "startFrame": 5,
+      "endFrame": 155,
+      "startSec": 0.16,
+      "endSec": 5.182
+    },
+    {
+      "id": "hook_2",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "The flower blooms while their mother is joyful. And it wilts a little every time she cries. The whole town can see it.",
+      "startFrame": 158,
+      "endFrame": 298,
+      "startSec": 5.257,
+      "endSec": 9.918
+    },
+    {
+      "id": "hook_3",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "Lina was ten, long dark hair, a white ribbon, a pink dress. Most days, her flower stood only half-open, petals drooping.",
+      "startFrame": 300,
+      "endFrame": 464,
+      "startSec": 9.993,
+      "endSec": 15.462
+    },
+    {
+      "id": "world_1",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "Other children's flowers stood tall and bright in the sun. Lina was sure she knew why hers did not. Her mother cried because of her.",
+      "startFrame": 466,
+      "endFrame": 624,
+      "startSec": 15.537,
+      "endSec": 20.784
+    },
+    {
+      "id": "world_2",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "Mom was a night-shift nurse. She came home tired, slept in the day, and still Lina's flower kept wilting, petal by petal.",
+      "startFrame": 626,
+      "endFrame": 785,
+      "startSec": 20.858,
+      "endSec": 26.183
+    },
+    {
+      "id": "stakes_1",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "On report-card day, it lost two petals. The day Lina broke a plate, it lost another. The night she heard crying through the bedroom wall, it lost two more.",
+      "startFrame": 788,
+      "endFrame": 974,
+      "startSec": 26.258,
+      "endSec": 32.46
+    },
+    {
+      "id": "stakes_2",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "So Lina started performing happiness. She hid her problems, smiled through bad days, and brought home only good news, so Mom would never cry again.",
+      "startFrame": 976,
+      "endFrame": 1160,
+      "startSec": 32.535,
+      "endSec": 38.668
+    },
+    {
+      "id": "stakes_3",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Then, at three in the morning, her flower bloomed a little in the dark. Mom was at the hospital, laughing with a patient she had saved.",
+      "startFrame": 1162,
+      "endFrame": 1316,
+      "startSec": 38.743,
+      "endSec": 43.873
+    },
+    {
+      "id": "climax_1",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "At dawn, half-asleep, Lina found Mom in the garden, watering the flowers of children whose mothers were gone. She tended the whole row, every morning, before sleep.",
+      "startFrame": 1318,
+      "endFrame": 1524,
+      "startSec": 43.948,
+      "endSec": 50.815
+    },
+    {
+      "id": "climax_2",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "Mom's tears were never disappointment. She cried for her patients, and for their mothers. At home, she only cried on nights she was afraid of losing Lina.",
+      "startFrame": 1527,
+      "endFrame": 1705,
+      "startSec": 50.89,
+      "endSec": 56.835
+    },
+    {
+      "id": "climax_3",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "Then they fought about something stupid, the replacement for the broken plate. That night Lina packed a bag. Everyone would bloom better if she lived with her aunt.",
+      "startFrame": 1707,
+      "endFrame": 1884,
+      "startSec": 56.91,
+      "endSec": 62.788
+    },
+    {
+      "id": "twist_1",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "At dawn, bag on her back, she passed the garden and stopped. Her flower was nearly dead. Three petals left. Mom had cried all night, searching for her.",
+      "startFrame": 1886,
+      "endFrame": 2069,
+      "startSec": 62.863,
+      "endSec": 68.967
+    },
+    {
+      "id": "twist_2",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "Mom found her there, ran to her, and laughed through her tears with relief, holding Lina so tight she could barely breathe.",
+      "startFrame": 2071,
+      "endFrame": 2207,
+      "startSec": 69.042,
+      "endSec": 73.569
+    },
+    {
+      "id": "twist_3",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "And in her mother's arms, Lina watched her flower lift, petal by petal, in the morning sun.",
+      "startFrame": 2209,
+      "endFrame": 2317,
+      "startSec": 73.644,
+      "endSec": 77.244
+    },
+    {
+      "id": "twist_4",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "The gardener smiled and said, 'A flower can come back from three petals, if its mother laughs on the same day she cried.'",
+      "startFrame": 2320,
+      "endFrame": 2463,
+      "startSec": 77.319,
+      "endSec": 82.111
+    },
+    {
+      "id": "finale_1",
+      "scene": "finale",
+      "speaker": "narrator",
+      "text": "By dinner, Lina's flower had all of its petals back. All of them, except one.",
+      "startFrame": 2466,
+      "endFrame": 2554,
+      "startSec": 82.186,
+      "endSec": 85.119
+    },
+    {
+      "id": "finale_2",
+      "scene": "finale",
+      "speaker": "narrator",
+      "text": "Mom touched the empty space and smiled. 'That one is for growing room.'",
+      "startFrame": 2556,
+      "endFrame": 2644,
+      "startSec": 85.194,
+      "endSec": 88.13
+    }
+  ],
+  "captions": [
+    {
+      "text": "In this world,",
+      "startFrame": 5,
+      "endFrame": 23,
+      "highlight": false
+    },
+    {
+      "text": "in the town",
+      "startFrame": 23,
+      "endFrame": 37,
+      "highlight": false
+    },
+    {
+      "text": "garden, every",
+      "startFrame": 37,
+      "endFrame": 56,
+      "highlight": false
+    },
+    {
+      "text": "child has",
+      "startFrame": 56,
+      "endFrame": 68,
+      "highlight": false
+    },
+    {
+      "text": "one flower",
+      "startFrame": 68,
+      "endFrame": 82,
+      "highlight": false
+    },
+    {
+      "text": "planted on",
+      "startFrame": 82,
+      "endFrame": 95,
+      "highlight": false
+    },
+    {
+      "text": "the day they",
+      "startFrame": 95,
+      "endFrame": 111,
+      "highlight": false
+    },
+    {
+      "text": "were born, with",
+      "startFrame": 111,
+      "endFrame": 131,
+      "highlight": false
+    },
+    {
+      "text": "their name",
+      "startFrame": 131,
+      "endFrame": 145,
+      "highlight": false
+    },
+    {
+      "text": "on a tag.",
+      "startFrame": 145,
+      "endFrame": 155,
+      "highlight": false
+    },
+    {
+      "text": "The flower blooms",
+      "startFrame": 158,
+      "endFrame": 180,
+      "highlight": false
+    },
+    {
+      "text": "while their",
+      "startFrame": 180,
+      "endFrame": 194,
+      "highlight": false
+    },
+    {
+      "text": "mother is",
+      "startFrame": 194,
+      "endFrame": 206,
+      "highlight": false
+    },
+    {
+      "text": "joyful. And",
+      "startFrame": 206,
+      "endFrame": 220,
+      "highlight": false
+    },
+    {
+      "text": "it wilts",
+      "startFrame": 220,
+      "endFrame": 231,
+      "highlight": false
+    },
+    {
+      "text": "a little every",
+      "startFrame": 231,
+      "endFrame": 248,
+      "highlight": false
+    },
+    {
+      "text": "time she",
+      "startFrame": 248,
+      "endFrame": 258,
+      "highlight": false
+    },
+    {
+      "text": "cries. The",
+      "startFrame": 258,
+      "endFrame": 271,
+      "highlight": false
+    },
+    {
+      "text": "whole town",
+      "startFrame": 271,
+      "endFrame": 284,
+      "highlight": false
+    },
+    {
+      "text": "can see",
+      "startFrame": 284,
+      "endFrame": 293,
+      "highlight": false
+    },
+    {
+      "text": "it.",
+      "startFrame": 293,
+      "endFrame": 298,
+      "highlight": false
+    },
+    {
+      "text": "Lina was",
+      "startFrame": 300,
+      "endFrame": 311,
+      "highlight": false
+    },
+    {
+      "text": "ten, long",
+      "startFrame": 311,
+      "endFrame": 324,
+      "highlight": false
+    },
+    {
+      "text": "dark hair,",
+      "startFrame": 324,
+      "endFrame": 339,
+      "highlight": false
+    },
+    {
+      "text": "a white ribbon,",
+      "startFrame": 339,
+      "endFrame": 360,
+      "highlight": false
+    },
+    {
+      "text": "a pink dress.",
+      "startFrame": 360,
+      "endFrame": 379,
+      "highlight": false
+    },
+    {
+      "text": "Most days,",
+      "startFrame": 379,
+      "endFrame": 393,
+      "highlight": false
+    },
+    {
+      "text": "her flower stood",
+      "startFrame": 393,
+      "endFrame": 416,
+      "highlight": false
+    },
+    {
+      "text": "only half-open,",
+      "startFrame": 416,
+      "endFrame": 439,
+      "highlight": false
+    },
+    {
+      "text": "petals",
+      "startFrame": 439,
+      "endFrame": 449,
+      "highlight": false
+    },
+    {
+      "text": "drooping.",
+      "startFrame": 449,
+      "endFrame": 464,
+      "highlight": false
+    },
+    {
+      "text": "Other",
+      "startFrame": 466,
+      "endFrame": 473,
+      "highlight": false
+    },
+    {
+      "text": "children's",
+      "startFrame": 473,
+      "endFrame": 488,
+      "highlight": false
+    },
+    {
+      "text": "flowers stood",
+      "startFrame": 488,
+      "endFrame": 505,
+      "highlight": false
+    },
+    {
+      "text": "tall and",
+      "startFrame": 505,
+      "endFrame": 516,
+      "highlight": false
+    },
+    {
+      "text": "bright in",
+      "startFrame": 516,
+      "endFrame": 527,
+      "highlight": false
+    },
+    {
+      "text": "the sun. Lina",
+      "startFrame": 527,
+      "endFrame": 543,
+      "highlight": false
+    },
+    {
+      "text": "was sure she",
+      "startFrame": 543,
+      "endFrame": 558,
+      "highlight": false
+    },
+    {
+      "text": "knew why",
+      "startFrame": 558,
+      "endFrame": 568,
+      "highlight": false
+    },
+    {
+      "text": "hers did",
+      "startFrame": 568,
+      "endFrame": 578,
+      "highlight": false
+    },
+    {
+      "text": "not. Her mother",
+      "startFrame": 578,
+      "endFrame": 597,
+      "highlight": false
+    },
+    {
+      "text": "cried because",
+      "startFrame": 597,
+      "endFrame": 615,
+      "highlight": false
+    },
+    {
+      "text": "of her.",
+      "startFrame": 615,
+      "endFrame": 624,
+      "highlight": false
+    },
+    {
+      "text": "Mom was",
+      "startFrame": 626,
+      "endFrame": 635,
+      "highlight": false
+    },
+    {
+      "text": "a night-shift",
+      "startFrame": 635,
+      "endFrame": 655,
+      "highlight": false
+    },
+    {
+      "text": "nurse. She",
+      "startFrame": 655,
+      "endFrame": 669,
+      "highlight": false
+    },
+    {
+      "text": "came home",
+      "startFrame": 669,
+      "endFrame": 682,
+      "highlight": false
+    },
+    {
+      "text": "tired, slept",
+      "startFrame": 682,
+      "endFrame": 699,
+      "highlight": false
+    },
+    {
+      "text": "in the day,",
+      "startFrame": 699,
+      "endFrame": 714,
+      "highlight": false
+    },
+    {
+      "text": "and still Lina's",
+      "startFrame": 714,
+      "endFrame": 736,
+      "highlight": false
+    },
+    {
+      "text": "flower kept",
+      "startFrame": 736,
+      "endFrame": 752,
+      "highlight": false
+    },
+    {
+      "text": "wilting, petal",
+      "startFrame": 752,
+      "endFrame": 773,
+      "highlight": false
+    },
+    {
+      "text": "by petal.",
+      "startFrame": 773,
+      "endFrame": 785,
+      "highlight": false
+    },
+    {
+      "text": "On report-card",
+      "startFrame": 788,
+      "endFrame": 807,
+      "highlight": false
+    },
+    {
+      "text": "day, it",
+      "startFrame": 807,
+      "endFrame": 816,
+      "highlight": false
+    },
+    {
+      "text": "lost two",
+      "startFrame": 816,
+      "endFrame": 826,
+      "highlight": false
+    },
+    {
+      "text": "petals. The",
+      "startFrame": 826,
+      "endFrame": 840,
+      "highlight": false
+    },
+    {
+      "text": "day Lina",
+      "startFrame": 840,
+      "endFrame": 851,
+      "highlight": false
+    },
+    {
+      "text": "broke a",
+      "startFrame": 851,
+      "endFrame": 860,
+      "highlight": false
+    },
+    {
+      "text": "plate, it",
+      "startFrame": 860,
+      "endFrame": 871,
+      "highlight": false
+    },
+    {
+      "text": "lost another.",
+      "startFrame": 871,
+      "endFrame": 889,
+      "highlight": false
+    },
+    {
+      "text": "The night she",
+      "startFrame": 889,
+      "endFrame": 905,
+      "highlight": false
+    },
+    {
+      "text": "heard crying",
+      "startFrame": 905,
+      "endFrame": 921,
+      "highlight": false
+    },
+    {
+      "text": "through the",
+      "startFrame": 921,
+      "endFrame": 936,
+      "highlight": false
+    },
+    {
+      "text": "bedroom wall,",
+      "startFrame": 936,
+      "endFrame": 953,
+      "highlight": false
+    },
+    {
+      "text": "it lost",
+      "startFrame": 953,
+      "endFrame": 962,
+      "highlight": false
+    },
+    {
+      "text": "two more.",
+      "startFrame": 962,
+      "endFrame": 974,
+      "highlight": false
+    },
+    {
+      "text": "So Lina",
+      "startFrame": 976,
+      "endFrame": 985,
+      "highlight": false
+    },
+    {
+      "text": "started",
+      "startFrame": 985,
+      "endFrame": 996,
+      "highlight": false
+    },
+    {
+      "text": "performing",
+      "startFrame": 996,
+      "endFrame": 1010,
+      "highlight": false
+    },
+    {
+      "text": "happiness. She",
+      "startFrame": 1010,
+      "endFrame": 1030,
+      "highlight": false
+    },
+    {
+      "text": "hid her",
+      "startFrame": 1030,
+      "endFrame": 1039,
+      "highlight": false
+    },
+    {
+      "text": "problems,",
+      "startFrame": 1039,
+      "endFrame": 1052,
+      "highlight": false
+    },
+    {
+      "text": "smiled through",
+      "startFrame": 1052,
+      "endFrame": 1072,
+      "highlight": false
+    },
+    {
+      "text": "bad days,",
+      "startFrame": 1072,
+      "endFrame": 1084,
+      "highlight": false
+    },
+    {
+      "text": "and brought home",
+      "startFrame": 1084,
+      "endFrame": 1105,
+      "highlight": false
+    },
+    {
+      "text": "only good",
+      "startFrame": 1105,
+      "endFrame": 1117,
+      "highlight": false
+    },
+    {
+      "text": "news, so",
+      "startFrame": 1117,
+      "endFrame": 1127,
+      "highlight": false
+    },
+    {
+      "text": "Mom would",
+      "startFrame": 1127,
+      "endFrame": 1139,
+      "highlight": false
+    },
+    {
+      "text": "never cry",
+      "startFrame": 1139,
+      "endFrame": 1151,
+      "highlight": false
+    },
+    {
+      "text": "again.",
+      "startFrame": 1151,
+      "endFrame": 1160,
+      "highlight": false
+    },
+    {
+      "text": "Then, at",
+      "startFrame": 1162,
+      "endFrame": 1172,
+      "highlight": false
+    },
+    {
+      "text": "three in",
+      "startFrame": 1172,
+      "endFrame": 1182,
+      "highlight": false
+    },
+    {
+      "text": "the morning, her",
+      "startFrame": 1182,
+      "endFrame": 1201,
+      "highlight": false
+    },
+    {
+      "text": "flower bloomed",
+      "startFrame": 1201,
+      "endFrame": 1220,
+      "highlight": false
+    },
+    {
+      "text": "a little in",
+      "startFrame": 1220,
+      "endFrame": 1232,
+      "highlight": false
+    },
+    {
+      "text": "the dark. Mom",
+      "startFrame": 1232,
+      "endFrame": 1248,
+      "highlight": false
+    },
+    {
+      "text": "was at the",
+      "startFrame": 1248,
+      "endFrame": 1259,
+      "highlight": false
+    },
+    {
+      "text": "hospital,",
+      "startFrame": 1259,
+      "endFrame": 1271,
+      "highlight": false
+    },
+    {
+      "text": "laughing with",
+      "startFrame": 1271,
+      "endFrame": 1288,
+      "highlight": false
+    },
+    {
+      "text": "a patient she",
+      "startFrame": 1288,
+      "endFrame": 1304,
+      "highlight": false
+    },
+    {
+      "text": "had saved.",
+      "startFrame": 1304,
+      "endFrame": 1316,
+      "highlight": false
+    },
+    {
+      "text": "At dawn,",
+      "startFrame": 1318,
+      "endFrame": 1329,
+      "highlight": false
+    },
+    {
+      "text": "half-asleep,",
+      "startFrame": 1329,
+      "endFrame": 1347,
+      "highlight": false
+    },
+    {
+      "text": "Lina found",
+      "startFrame": 1347,
+      "endFrame": 1360,
+      "highlight": false
+    },
+    {
+      "text": "Mom in",
+      "startFrame": 1360,
+      "endFrame": 1368,
+      "highlight": false
+    },
+    {
+      "text": "the garden,",
+      "startFrame": 1368,
+      "endFrame": 1383,
+      "highlight": false
+    },
+    {
+      "text": "watering the",
+      "startFrame": 1383,
+      "endFrame": 1399,
+      "highlight": false
+    },
+    {
+      "text": "flowers of",
+      "startFrame": 1399,
+      "endFrame": 1413,
+      "highlight": false
+    },
+    {
+      "text": "children whose",
+      "startFrame": 1413,
+      "endFrame": 1432,
+      "highlight": false
+    },
+    {
+      "text": "mothers were",
+      "startFrame": 1432,
+      "endFrame": 1448,
+      "highlight": false
+    },
+    {
+      "text": "gone. She",
+      "startFrame": 1448,
+      "endFrame": 1460,
+      "highlight": false
+    },
+    {
+      "text": "tended the",
+      "startFrame": 1460,
+      "endFrame": 1474,
+      "highlight": false
+    },
+    {
+      "text": "whole row,",
+      "startFrame": 1474,
+      "endFrame": 1487,
+      "highlight": false
+    },
+    {
+      "text": "every morning,",
+      "startFrame": 1487,
+      "endFrame": 1507,
+      "highlight": false
+    },
+    {
+      "text": "before sleep.",
+      "startFrame": 1507,
+      "endFrame": 1524,
+      "highlight": false
+    },
+    {
+      "text": "Mom's tears",
+      "startFrame": 1527,
+      "endFrame": 1541,
+      "highlight": false
+    },
+    {
+      "text": "were never",
+      "startFrame": 1541,
+      "endFrame": 1553,
+      "highlight": false
+    },
+    {
+      "text": "disappointment.",
+      "startFrame": 1553,
+      "endFrame": 1574,
+      "highlight": false
+    },
+    {
+      "text": "She cried",
+      "startFrame": 1574,
+      "endFrame": 1585,
+      "highlight": false
+    },
+    {
+      "text": "for her patients,",
+      "startFrame": 1585,
+      "endFrame": 1606,
+      "highlight": false
+    },
+    {
+      "text": "and for their",
+      "startFrame": 1606,
+      "endFrame": 1621,
+      "highlight": false
+    },
+    {
+      "text": "mothers. At",
+      "startFrame": 1621,
+      "endFrame": 1635,
+      "highlight": false
+    },
+    {
+      "text": "home, she",
+      "startFrame": 1635,
+      "endFrame": 1647,
+      "highlight": false
+    },
+    {
+      "text": "only cried",
+      "startFrame": 1647,
+      "endFrame": 1659,
+      "highlight": false
+    },
+    {
+      "text": "on nights she",
+      "startFrame": 1659,
+      "endFrame": 1674,
+      "highlight": false
+    },
+    {
+      "text": "was afraid of",
+      "startFrame": 1674,
+      "endFrame": 1690,
+      "highlight": false
+    },
+    {
+      "text": "losing Lina.",
+      "startFrame": 1690,
+      "endFrame": 1705,
+      "highlight": false
+    },
+    {
+      "text": "Then they",
+      "startFrame": 1707,
+      "endFrame": 1718,
+      "highlight": false
+    },
+    {
+      "text": "fought about",
+      "startFrame": 1718,
+      "endFrame": 1732,
+      "highlight": false
+    },
+    {
+      "text": "something",
+      "startFrame": 1732,
+      "endFrame": 1743,
+      "highlight": false
+    },
+    {
+      "text": "stupid, the",
+      "startFrame": 1743,
+      "endFrame": 1756,
+      "highlight": false
+    },
+    {
+      "text": "replacement for",
+      "startFrame": 1756,
+      "endFrame": 1774,
+      "highlight": false
+    },
+    {
+      "text": "the broken plate.",
+      "startFrame": 1774,
+      "endFrame": 1794,
+      "highlight": false
+    },
+    {
+      "text": "That night",
+      "startFrame": 1794,
+      "endFrame": 1805,
+      "highlight": false
+    },
+    {
+      "text": "Lina packed",
+      "startFrame": 1805,
+      "endFrame": 1818,
+      "highlight": false
+    },
+    {
+      "text": "a bag. Everyone",
+      "startFrame": 1818,
+      "endFrame": 1835,
+      "highlight": false
+    },
+    {
+      "text": "would bloom",
+      "startFrame": 1835,
+      "endFrame": 1848,
+      "highlight": false
+    },
+    {
+      "text": "better if",
+      "startFrame": 1848,
+      "endFrame": 1858,
+      "highlight": false
+    },
+    {
+      "text": "she lived",
+      "startFrame": 1858,
+      "endFrame": 1868,
+      "highlight": false
+    },
+    {
+      "text": "with her",
+      "startFrame": 1868,
+      "endFrame": 1877,
+      "highlight": false
+    },
+    {
+      "text": "aunt.",
+      "startFrame": 1877,
+      "endFrame": 1884,
+      "highlight": false
+    },
+    {
+      "text": "At dawn, bag",
+      "startFrame": 1886,
+      "endFrame": 1901,
+      "highlight": false
+    },
+    {
+      "text": "on her back,",
+      "startFrame": 1901,
+      "endFrame": 1915,
+      "highlight": false
+    },
+    {
+      "text": "she passed",
+      "startFrame": 1915,
+      "endFrame": 1929,
+      "highlight": false
+    },
+    {
+      "text": "the garden and",
+      "startFrame": 1929,
+      "endFrame": 1946,
+      "highlight": false
+    },
+    {
+      "text": "stopped. Her",
+      "startFrame": 1946,
+      "endFrame": 1963,
+      "highlight": false
+    },
+    {
+      "text": "flower was",
+      "startFrame": 1963,
+      "endFrame": 1976,
+      "highlight": false
+    },
+    {
+      "text": "nearly dead.",
+      "startFrame": 1976,
+      "endFrame": 1992,
+      "highlight": false
+    },
+    {
+      "text": "Three petals",
+      "startFrame": 1992,
+      "endFrame": 2008,
+      "highlight": false
+    },
+    {
+      "text": "left. Mom",
+      "startFrame": 2008,
+      "endFrame": 2020,
+      "highlight": false
+    },
+    {
+      "text": "had cried",
+      "startFrame": 2020,
+      "endFrame": 2032,
+      "highlight": false
+    },
+    {
+      "text": "all night,",
+      "startFrame": 2032,
+      "endFrame": 2045,
+      "highlight": false
+    },
+    {
+      "text": "searching for",
+      "startFrame": 2045,
+      "endFrame": 2063,
+      "highlight": false
+    },
+    {
+      "text": "her.",
+      "startFrame": 2063,
+      "endFrame": 2069,
+      "highlight": false
+    },
+    {
+      "text": "Mom found",
+      "startFrame": 2071,
+      "endFrame": 2082,
+      "highlight": false
+    },
+    {
+      "text": "her there, ran",
+      "startFrame": 2082,
+      "endFrame": 2098,
+      "highlight": false
+    },
+    {
+      "text": "to her, and",
+      "startFrame": 2098,
+      "endFrame": 2110,
+      "highlight": false
+    },
+    {
+      "text": "laughed through",
+      "startFrame": 2110,
+      "endFrame": 2129,
+      "highlight": false
+    },
+    {
+      "text": "her tears with",
+      "startFrame": 2129,
+      "endFrame": 2144,
+      "highlight": false
+    },
+    {
+      "text": "relief, holding",
+      "startFrame": 2144,
+      "endFrame": 2163,
+      "highlight": false
+    },
+    {
+      "text": "Lina so",
+      "startFrame": 2163,
+      "endFrame": 2171,
+      "highlight": false
+    },
+    {
+      "text": "tight she",
+      "startFrame": 2171,
+      "endFrame": 2182,
+      "highlight": false
+    },
+    {
+      "text": "could barely",
+      "startFrame": 2182,
+      "endFrame": 2196,
+      "highlight": false
+    },
+    {
+      "text": "breathe.",
+      "startFrame": 2196,
+      "endFrame": 2207,
+      "highlight": false
+    },
+    {
+      "text": "And in her",
+      "startFrame": 2209,
+      "endFrame": 2221,
+      "highlight": false
+    },
+    {
+      "text": "mother's arms,",
+      "startFrame": 2221,
+      "endFrame": 2240,
+      "highlight": false
+    },
+    {
+      "text": "Lina watched",
+      "startFrame": 2240,
+      "endFrame": 2255,
+      "highlight": false
+    },
+    {
+      "text": "her flower lift,",
+      "startFrame": 2255,
+      "endFrame": 2276,
+      "highlight": false
+    },
+    {
+      "text": "petal by",
+      "startFrame": 2276,
+      "endFrame": 2286,
+      "highlight": false
+    },
+    {
+      "text": "petal, in",
+      "startFrame": 2286,
+      "endFrame": 2297,
+      "highlight": false
+    },
+    {
+      "text": "the morning sun.",
+      "startFrame": 2297,
+      "endFrame": 2317,
+      "highlight": false
+    },
+    {
+      "text": "The gardener",
+      "startFrame": 2320,
+      "endFrame": 2336,
+      "highlight": false
+    },
+    {
+      "text": "smiled and",
+      "startFrame": 2336,
+      "endFrame": 2349,
+      "highlight": false
+    },
+    {
+      "text": "said, 'A",
+      "startFrame": 2349,
+      "endFrame": 2359,
+      "highlight": false
+    },
+    {
+      "text": "flower can",
+      "startFrame": 2359,
+      "endFrame": 2372,
+      "highlight": false
+    },
+    {
+      "text": "come back",
+      "startFrame": 2372,
+      "endFrame": 2383,
+      "highlight": false
+    },
+    {
+      "text": "from three",
+      "startFrame": 2383,
+      "endFrame": 2397,
+      "highlight": false
+    },
+    {
+      "text": "petals, if",
+      "startFrame": 2397,
+      "endFrame": 2410,
+      "highlight": false
+    },
+    {
+      "text": "its mother",
+      "startFrame": 2410,
+      "endFrame": 2423,
+      "highlight": false
+    },
+    {
+      "text": "laughs on",
+      "startFrame": 2423,
+      "endFrame": 2434,
+      "highlight": false
+    },
+    {
+      "text": "the same day",
+      "startFrame": 2434,
+      "endFrame": 2449,
+      "highlight": false
+    },
+    {
+      "text": "she cried.'",
+      "startFrame": 2449,
+      "endFrame": 2463,
+      "highlight": false
+    },
+    {
+      "text": "By dinner,",
+      "startFrame": 2466,
+      "endFrame": 2478,
+      "highlight": false
+    },
+    {
+      "text": "Lina's flower",
+      "startFrame": 2478,
+      "endFrame": 2495,
+      "highlight": false
+    },
+    {
+      "text": "had all",
+      "startFrame": 2495,
+      "endFrame": 2503,
+      "highlight": false
+    },
+    {
+      "text": "of its petals",
+      "startFrame": 2503,
+      "endFrame": 2519,
+      "highlight": false
+    },
+    {
+      "text": "back. All",
+      "startFrame": 2519,
+      "endFrame": 2530,
+      "highlight": false
+    },
+    {
+      "text": "of them, except",
+      "startFrame": 2530,
+      "endFrame": 2548,
+      "highlight": false
+    },
+    {
+      "text": "one.",
+      "startFrame": 2548,
+      "endFrame": 2554,
+      "highlight": false
+    },
+    {
+      "text": "Mom touched",
+      "startFrame": 2556,
+      "endFrame": 2571,
+      "highlight": false
+    },
+    {
+      "text": "the empty space",
+      "startFrame": 2571,
+      "endFrame": 2590,
+      "highlight": false
+    },
+    {
+      "text": "and smiled. 'That",
+      "startFrame": 2590,
+      "endFrame": 2613,
+      "highlight": false
+    },
+    {
+      "text": "one is",
+      "startFrame": 2613,
+      "endFrame": 2620,
+      "highlight": false
+    },
+    {
+      "text": "for growing",
+      "startFrame": 2620,
+      "endFrame": 2635,
+      "highlight": false
+    },
+    {
+      "text": "room.'",
+      "startFrame": 2635,
+      "endFrame": 2644,
+      "highlight": false
+    }
+  ]
+}

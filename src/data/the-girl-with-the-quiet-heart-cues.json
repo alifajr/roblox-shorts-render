@@ -1,0 +1,807 @@
+{
+ "fps": 30,
+ "sampleRate": 24000,
+ "durationInSeconds": 88.762,
+ "durationInFrames": 2663,
+ "voice": "am_adam",
+ "baseSpeed": 1.02,
+ "pitchSpeedFactor": 1.35,
+ "captions": [
+  {
+   "text": "In this world,",
+   "startFrame": 5,
+   "endFrame": 26,
+   "highlight": false
+  },
+  {
+   "text": "everyone can hear",
+   "startFrame": 26,
+   "endFrame": 52,
+   "highlight": false
+  },
+  {
+   "text": "your heartbeat",
+   "startFrame": 52,
+   "endFrame": 74,
+   "highlight": false
+  },
+  {
+   "text": "\u2014 if they're",
+   "startFrame": 74,
+   "endFrame": 92,
+   "highlight": false
+  },
+  {
+   "text": "standing within",
+   "startFrame": 92,
+   "endFrame": 115,
+   "highlight": false
+  },
+  {
+   "text": "three meters.",
+   "startFrame": 115,
+   "endFrame": 135,
+   "highlight": true
+  },
+  {
+   "text": "The faster it",
+   "startFrame": 137,
+   "endFrame": 159,
+   "highlight": false
+  },
+  {
+   "text": "beats, the louder",
+   "startFrame": 159,
+   "endFrame": 187,
+   "highlight": false
+  },
+  {
+   "text": "it gets. Which",
+   "startFrame": 187,
+   "endFrame": 210,
+   "highlight": false
+  },
+  {
+   "text": "means nobody can",
+   "startFrame": 210,
+   "endFrame": 237,
+   "highlight": false
+  },
+  {
+   "text": "hide what they",
+   "startFrame": 237,
+   "endFrame": 260,
+   "highlight": false
+  },
+  {
+   "text": "feel. Nobody.",
+   "startFrame": 260,
+   "endFrame": 282,
+   "highlight": false
+  },
+  {
+   "text": "Except, apparently,",
+   "startFrame": 284,
+   "endFrame": 317,
+   "highlight": false
+  },
+  {
+   "text": "my cousin Vera.",
+   "startFrame": 317,
+   "endFrame": 343,
+   "highlight": false
+  },
+  {
+   "text": "At family dinners,",
+   "startFrame": 343,
+   "endFrame": 374,
+   "highlight": false
+  },
+  {
+   "text": "her heart is",
+   "startFrame": 374,
+   "endFrame": 395,
+   "highlight": false
+  },
+  {
+   "text": "the quietest sound",
+   "startFrame": 395,
+   "endFrame": 427,
+   "highlight": false
+  },
+  {
+   "text": "in the room.",
+   "startFrame": 427,
+   "endFrame": 447,
+   "highlight": false
+  },
+  {
+   "text": "Slower than the clock.",
+   "startFrame": 447,
+   "endFrame": 486,
+   "highlight": false
+  },
+  {
+   "text": "It didn't race",
+   "startFrame": 488,
+   "endFrame": 511,
+   "highlight": false
+  },
+  {
+   "text": "at her graduation.",
+   "startFrame": 511,
+   "endFrame": 542,
+   "highlight": false
+  },
+  {
+   "text": "It didn't race",
+   "startFrame": 542,
+   "endFrame": 566,
+   "highlight": false
+  },
+  {
+   "text": "at Grandpa's funeral.",
+   "startFrame": 566,
+   "endFrame": 602,
+   "highlight": false
+  },
+  {
+   "text": "Once, she won",
+   "startFrame": 602,
+   "endFrame": 624,
+   "highlight": false
+  },
+  {
+   "text": "the regional chess",
+   "startFrame": 624,
+   "endFrame": 654,
+   "highlight": false
+  },
+  {
+   "text": "final, and her",
+   "startFrame": 654,
+   "endFrame": 678,
+   "highlight": false
+  },
+  {
+   "text": "heart didn't even",
+   "startFrame": 678,
+   "endFrame": 707,
+   "highlight": false
+  },
+  {
+   "text": "bother to speed up.",
+   "startFrame": 707,
+   "endFrame": 739,
+   "highlight": false
+  },
+  {
+   "text": "The family calls",
+   "startFrame": 741,
+   "endFrame": 766,
+   "highlight": false
+  },
+  {
+   "text": "her the Ice",
+   "startFrame": 766,
+   "endFrame": 783,
+   "highlight": false
+  },
+  {
+   "text": "Queen. I called",
+   "startFrame": 783,
+   "endFrame": 807,
+   "highlight": false
+  },
+  {
+   "text": "her worse, in",
+   "startFrame": 807,
+   "endFrame": 827,
+   "highlight": false
+  },
+  {
+   "text": "my head. I",
+   "startFrame": 827,
+   "endFrame": 843,
+   "highlight": false
+  },
+  {
+   "text": "thought she just",
+   "startFrame": 843,
+   "endFrame": 868,
+   "highlight": false
+  },
+  {
+   "text": "didn't feel things",
+   "startFrame": 868,
+   "endFrame": 896,
+   "highlight": false
+  },
+  {
+   "text": "like the rest",
+   "startFrame": 896,
+   "endFrame": 916,
+   "highlight": false
+  },
+  {
+   "text": "of us.",
+   "startFrame": 916,
+   "endFrame": 925,
+   "highlight": false
+  },
+  {
+   "text": "But I started",
+   "startFrame": 927,
+   "endFrame": 950,
+   "highlight": false
+  },
+  {
+   "text": "noticing when",
+   "startFrame": 950,
+   "endFrame": 974,
+   "highlight": false
+  },
+  {
+   "text": "her heart DID",
+   "startFrame": 974,
+   "endFrame": 997,
+   "highlight": true
+  },
+  {
+   "text": "race. Not for",
+   "startFrame": 997,
+   "endFrame": 1020,
+   "highlight": false
+  },
+  {
+   "text": "herself. Never",
+   "startFrame": 1020,
+   "endFrame": 1045,
+   "highlight": false
+  },
+  {
+   "text": "for herself.",
+   "startFrame": 1045,
+   "endFrame": 1066,
+   "highlight": false
+  },
+  {
+   "text": "It raced when",
+   "startFrame": 1068,
+   "endFrame": 1091,
+   "highlight": false
+  },
+  {
+   "text": "our old dog",
+   "startFrame": 1091,
+   "endFrame": 1111,
+   "highlight": false
+  },
+  {
+   "text": "climbed the stairs.",
+   "startFrame": 1111,
+   "endFrame": 1145,
+   "highlight": false
+  },
+  {
+   "text": "It raced when",
+   "startFrame": 1145,
+   "endFrame": 1169,
+   "highlight": false
+  },
+  {
+   "text": "my baby sister",
+   "startFrame": 1169,
+   "endFrame": 1194,
+   "highlight": false
+  },
+  {
+   "text": "toddled too close",
+   "startFrame": 1194,
+   "endFrame": 1224,
+   "highlight": false
+  },
+  {
+   "text": "to the pool.",
+   "startFrame": 1224,
+   "endFrame": 1246,
+   "highlight": false
+  },
+  {
+   "text": "Once, I fell",
+   "startFrame": 1248,
+   "endFrame": 1268,
+   "highlight": false
+  },
+  {
+   "text": "asleep on her",
+   "startFrame": 1268,
+   "endFrame": 1288,
+   "highlight": false
+  },
+  {
+   "text": "shoulder \u2014 and",
+   "startFrame": 1288,
+   "endFrame": 1311,
+   "highlight": false
+  },
+  {
+   "text": "her heart raced",
+   "startFrame": 1311,
+   "endFrame": 1335,
+   "highlight": false
+  },
+  {
+   "text": "the whole two",
+   "startFrame": 1335,
+   "endFrame": 1356,
+   "highlight": false
+  },
+  {
+   "text": "hours. She never",
+   "startFrame": 1356,
+   "endFrame": 1382,
+   "highlight": false
+  },
+  {
+   "text": "moved. She didn't",
+   "startFrame": 1382,
+   "endFrame": 1410,
+   "highlight": false
+  },
+  {
+   "text": "want to wake me.",
+   "startFrame": 1410,
+   "endFrame": 1435,
+   "highlight": false
+  },
+  {
+   "text": "At the summer",
+   "startFrame": 1437,
+   "endFrame": 1459,
+   "highlight": false
+  },
+  {
+   "text": "fair, I climbed",
+   "startFrame": 1459,
+   "endFrame": 1484,
+   "highlight": false
+  },
+  {
+   "text": "the old water",
+   "startFrame": 1484,
+   "endFrame": 1505,
+   "highlight": false
+  },
+  {
+   "text": "tower on a",
+   "startFrame": 1505,
+   "endFrame": 1522,
+   "highlight": false
+  },
+  {
+   "text": "dare, and the",
+   "startFrame": 1522,
+   "endFrame": 1544,
+   "highlight": false
+  },
+  {
+   "text": "ladder rung snapped",
+   "startFrame": 1544,
+   "endFrame": 1575,
+   "highlight": false
+  },
+  {
+   "text": "in my hands.",
+   "startFrame": 1575,
+   "endFrame": 1595,
+   "highlight": false
+  },
+  {
+   "text": "A crowd gathered.",
+   "startFrame": 1597,
+   "endFrame": 1627,
+   "highlight": false
+  },
+  {
+   "text": "Everyone was shouting",
+   "startFrame": 1627,
+   "endFrame": 1663,
+   "highlight": false
+  },
+  {
+   "text": "advice. And under",
+   "startFrame": 1663,
+   "endFrame": 1693,
+   "highlight": false
+  },
+  {
+   "text": "all that noise,",
+   "startFrame": 1693,
+   "endFrame": 1719,
+   "highlight": false
+  },
+  {
+   "text": "I heard a",
+   "startFrame": 1719,
+   "endFrame": 1734,
+   "highlight": false
+  },
+  {
+   "text": "heartbeat getting",
+   "startFrame": 1734,
+   "endFrame": 1764,
+   "highlight": false
+  },
+  {
+   "text": "closer, louder",
+   "startFrame": 1764,
+   "endFrame": 1788,
+   "highlight": false
+  },
+  {
+   "text": "than a drum.",
+   "startFrame": 1788,
+   "endFrame": 1809,
+   "highlight": false
+  },
+  {
+   "text": "It was Vera,",
+   "startFrame": 1811,
+   "endFrame": 1831,
+   "highlight": false
+  },
+  {
+   "text": "climbing. Her",
+   "startFrame": 1831,
+   "endFrame": 1852,
+   "highlight": false
+  },
+  {
+   "text": "heart was the",
+   "startFrame": 1852,
+   "endFrame": 1873,
+   "highlight": false
+  },
+  {
+   "text": "loudest thing",
+   "startFrame": 1873,
+   "endFrame": 1894,
+   "highlight": true
+  },
+  {
+   "text": "in the county.",
+   "startFrame": 1894,
+   "endFrame": 1917,
+   "highlight": false
+  },
+  {
+   "text": "She was terrified.",
+   "startFrame": 1917,
+   "endFrame": 1946,
+   "highlight": false
+  },
+  {
+   "text": "She had always",
+   "startFrame": 1946,
+   "endFrame": 1969,
+   "highlight": false
+  },
+  {
+   "text": "been terrified.",
+   "startFrame": 1969,
+   "endFrame": 1993,
+   "highlight": false
+  },
+  {
+   "text": "She just never",
+   "startFrame": 1993,
+   "endFrame": 2016,
+   "highlight": false
+  },
+  {
+   "text": "let it vote.",
+   "startFrame": 2016,
+   "endFrame": 2035,
+   "highlight": false
+  },
+  {
+   "text": "She reached me,",
+   "startFrame": 2037,
+   "endFrame": 2063,
+   "highlight": false
+  },
+  {
+   "text": "tied the rope",
+   "startFrame": 2063,
+   "endFrame": 2085,
+   "highlight": false
+  },
+  {
+   "text": "with shaking hands,",
+   "startFrame": 2085,
+   "endFrame": 2118,
+   "highlight": false
+  },
+  {
+   "text": "and talked me",
+   "startFrame": 2118,
+   "endFrame": 2140,
+   "highlight": false
+  },
+  {
+   "text": "down, step by",
+   "startFrame": 2140,
+   "endFrame": 2162,
+   "highlight": false
+  },
+  {
+   "text": "step, while her",
+   "startFrame": 2162,
+   "endFrame": 2188,
+   "highlight": false
+  },
+  {
+   "text": "heart tried to",
+   "startFrame": 2188,
+   "endFrame": 2212,
+   "highlight": false
+  },
+  {
+   "text": "escape her chest.",
+   "startFrame": 2212,
+   "endFrame": 2241,
+   "highlight": false
+  },
+  {
+   "text": "At the hospital,",
+   "startFrame": 2243,
+   "endFrame": 2269,
+   "highlight": false
+  },
+  {
+   "text": "I sat within",
+   "startFrame": 2269,
+   "endFrame": 2289,
+   "highlight": false
+  },
+  {
+   "text": "three meters of",
+   "startFrame": 2289,
+   "endFrame": 2314,
+   "highlight": true
+  },
+  {
+   "text": "her bed \u2014",
+   "startFrame": 2314,
+   "endFrame": 2329,
+   "highlight": false
+  },
+  {
+   "text": "she'd twisted",
+   "startFrame": 2329,
+   "endFrame": 2351,
+   "highlight": false
+  },
+  {
+   "text": "her ankle on",
+   "startFrame": 2351,
+   "endFrame": 2371,
+   "highlight": false
+  },
+  {
+   "text": "the way down",
+   "startFrame": 2371,
+   "endFrame": 2391,
+   "highlight": false
+  },
+  {
+   "text": "\u2014 and I",
+   "startFrame": 2391,
+   "endFrame": 2403,
+   "highlight": false
+  },
+  {
+   "text": "timed it.",
+   "startFrame": 2403,
+   "endFrame": 2418,
+   "highlight": false
+  },
+  {
+   "text": "Her heart took",
+   "startFrame": 2420,
+   "endFrame": 2443,
+   "highlight": false
+  },
+  {
+   "text": "eleven minutes",
+   "startFrame": 2443,
+   "endFrame": 2466,
+   "highlight": true
+  },
+  {
+   "text": "to calm down.",
+   "startFrame": 2466,
+   "endFrame": 2487,
+   "highlight": false
+  },
+  {
+   "text": "Mine took eleven",
+   "startFrame": 2487,
+   "endFrame": 2513,
+   "highlight": false
+  },
+  {
+   "text": "seconds. That's",
+   "startFrame": 2513,
+   "endFrame": 2538,
+   "highlight": false
+  },
+  {
+   "text": "the whole difference",
+   "startFrame": 2538,
+   "endFrame": 2571,
+   "highlight": false
+  },
+  {
+   "text": "between the Ice",
+   "startFrame": 2571,
+   "endFrame": 2596,
+   "highlight": false
+  },
+  {
+   "text": "Queen and the",
+   "startFrame": 2596,
+   "endFrame": 2617,
+   "highlight": false
+  },
+  {
+   "text": "rest of us.",
+   "startFrame": 2617,
+   "endFrame": 2635,
+   "highlight": false
+  }
+ ],
+ "beatTimings": [
+  {
+   "id": "hook_1",
+   "scene": "hook",
+   "speaker": "narrator",
+   "text": "In this world, everyone can hear your heartbeat \u2014 if they're standing within three meters.",
+   "startFrame": 5,
+   "endFrame": 135,
+   "startSec": 0.16,
+   "endSec": 4.496
+  },
+  {
+   "id": "hook_2",
+   "scene": "hook",
+   "speaker": "narrator",
+   "text": "The faster it beats, the louder it gets. Which means nobody can hide what they feel. Nobody.",
+   "startFrame": 137,
+   "endFrame": 282,
+   "startSec": 4.566,
+   "endSec": 9.402
+  },
+  {
+   "id": "world_1",
+   "scene": "world",
+   "speaker": "narrator",
+   "text": "Except, apparently, my cousin Vera. At family dinners, her heart is the quietest sound in the room. Slower than the clock.",
+   "startFrame": 284,
+   "endFrame": 486,
+   "startSec": 9.472,
+   "endSec": 16.184
+  },
+  {
+   "id": "world_2",
+   "scene": "world",
+   "speaker": "narrator",
+   "text": "It didn't race at her graduation. It didn't race at Grandpa's funeral. Once, she won the regional chess final, and her heart didn't even bother to speed up.",
+   "startFrame": 488,
+   "endFrame": 739,
+   "startSec": 16.254,
+   "endSec": 24.643
+  },
+  {
+   "id": "stakes_1",
+   "scene": "stakes",
+   "speaker": "narrator",
+   "text": "The family calls her the Ice Queen. I called her worse, in my head. I thought she just didn't feel things like the rest of us.",
+   "startFrame": 741,
+   "endFrame": 925,
+   "startSec": 24.713,
+   "endSec": 30.844
+  },
+  {
+   "id": "clues_1",
+   "scene": "clues",
+   "speaker": "narrator",
+   "text": "But I started noticing when her heart DID race. Not for herself. Never for herself.",
+   "startFrame": 927,
+   "endFrame": 1066,
+   "startSec": 30.914,
+   "endSec": 35.529
+  },
+  {
+   "id": "clues_2",
+   "scene": "clues",
+   "speaker": "narrator",
+   "text": "It raced when our old dog climbed the stairs. It raced when my baby sister toddled too close to the pool.",
+   "startFrame": 1068,
+   "endFrame": 1246,
+   "startSec": 35.599,
+   "endSec": 41.535
+  },
+  {
+   "id": "clues_3",
+   "scene": "clues",
+   "speaker": "narrator",
+   "text": "Once, I fell asleep on her shoulder \u2014 and her heart raced the whole two hours. She never moved. She didn't want to wake me.",
+   "startFrame": 1248,
+   "endFrame": 1435,
+   "startSec": 41.605,
+   "endSec": 47.844
+  },
+  {
+   "id": "climax_1",
+   "scene": "climax",
+   "speaker": "narrator",
+   "text": "At the summer fair, I climbed the old water tower on a dare, and the ladder rung snapped in my hands.",
+   "startFrame": 1437,
+   "endFrame": 1595,
+   "startSec": 47.914,
+   "endSec": 53.172
+  },
+  {
+   "id": "climax_2",
+   "scene": "climax",
+   "speaker": "narrator",
+   "text": "A crowd gathered. Everyone was shouting advice. And under all that noise, I heard a heartbeat getting closer, louder than a drum.",
+   "startFrame": 1597,
+   "endFrame": 1809,
+   "startSec": 53.242,
+   "endSec": 60.3
+  },
+  {
+   "id": "climax_3",
+   "scene": "climax",
+   "speaker": "narrator",
+   "text": "It was Vera, climbing. Her heart was the loudest thing in the county. She was terrified. She had always been terrified. She just never let it vote.",
+   "startFrame": 1811,
+   "endFrame": 2035,
+   "startSec": 60.37,
+   "endSec": 67.838
+  },
+  {
+   "id": "twist_1",
+   "scene": "twist",
+   "speaker": "narrator",
+   "text": "She reached me, tied the rope with shaking hands, and talked me down, step by step, while her heart tried to escape her chest.",
+   "startFrame": 2037,
+   "endFrame": 2241,
+   "startSec": 67.908,
+   "endSec": 74.691
+  },
+  {
+   "id": "finale_1",
+   "scene": "finale",
+   "speaker": "narrator",
+   "text": "At the hospital, I sat within three meters of her bed \u2014 she'd twisted her ankle on the way down \u2014 and I timed it.",
+   "startFrame": 2243,
+   "endFrame": 2418,
+   "startSec": 74.761,
+   "endSec": 80.586
+  },
+  {
+   "id": "finale_2",
+   "scene": "finale",
+   "speaker": "me",
+   "text": "Her heart took eleven minutes to calm down. Mine took eleven seconds. That's the whole difference between the Ice Queen and the rest of us.",
+   "startFrame": 2420,
+   "endFrame": 2635,
+   "startSec": 80.656,
+   "endSec": 87.842
+  }
+ ]
+}
