@@ -1,323 +1,269 @@
 {
-  "durationSeconds": 33.93,
-  "durationInFrames": 1018,
+  "durationSeconds": 30.31,
+  "durationInFrames": 910,
   "beatTimings": {
     "b1": {
       "startSec": 0.15,
-      "endSec": 1.333,
+      "endSec": 1.65,
       "startFrame": 4,
-      "endFrame": 40,
-      "text": "You lost. Again."
+      "endFrame": 50,
+      "text": "Tim, where is your homework?"
     },
     "b2": {
-      "startSec": 2.033,
-      "endSec": 3.46,
-      "startFrame": 61,
-      "endFrame": 104,
-      "text": "To a guy named Noob."
+      "startSec": 2.4,
+      "endSec": 3.818,
+      "startFrame": 72,
+      "endFrame": 115,
+      "text": "It's in the cloud, Miss Reed."
     },
     "b3": {
-      "startSec": 4.21,
-      "endSec": 5.795,
-      "startFrame": 126,
-      "endFrame": 174,
-      "text": "I didn't lose. The game lost me."
+      "startSec": 4.568,
+      "endSec": 5.531,
+      "startFrame": 137,
+      "endFrame": 166,
+      "text": "Which cloud?"
     },
     "b4": {
-      "startSec": 6.545,
-      "endSec": 8.148,
-      "startFrame": 196,
-      "endFrame": 244,
-      "text": "First, the lag. Then my teammates."
+      "startSec": 6.281,
+      "endSec": 7.662,
+      "startFrame": 188,
+      "endFrame": 230,
+      "text": "The big one. Outside."
     },
     "b5": {
-      "startSec": 8.848,
-      "endSec": 9.66,
-      "startFrame": 265,
-      "endFrame": 290,
-      "text": "Then this chair."
+      "startSec": 8.362,
+      "endSec": 9.496,
+      "startFrame": 251,
+      "endFrame": 285,
+      "text": "My dog put it there."
     },
     "b6": {
-      "startSec": 10.41,
-      "endSec": 11.164,
-      "startFrame": 312,
-      "endFrame": 335,
-      "text": "The chair?"
+      "startSec": 10.246,
+      "endSec": 12.155,
+      "startFrame": 307,
+      "endFrame": 365,
+      "text": "Your dog uploaded your homework."
     },
     "b7": {
-      "startSec": 11.914,
-      "endSec": 13.308,
-      "startFrame": 357,
-      "endFrame": 399,
-      "text": "It doesn't support my skills."
+      "startSec": 12.854,
+      "endSec": 13.836,
+      "startFrame": 386,
+      "endFrame": 415,
+      "text": "To the sky."
     },
     "b8": {
-      "startSec": 14.008,
-      "endSec": 15.774,
-      "startFrame": 420,
-      "endFrame": 473,
-      "text": "It supports my back. Different thing."
+      "startSec": 14.586,
+      "endSec": 16.676,
+      "startFrame": 438,
+      "endFrame": 500,
+      "text": "He's very modern. He has a tablet."
     },
     "b9": {
-      "startSec": 16.524,
-      "endSec": 18.476,
-      "startFrame": 496,
-      "endFrame": 554,
-      "text": "Kai, that was a tutorial bot."
+      "startSec": 17.476,
+      "endSec": 20.152,
+      "startFrame": 524,
+      "endFrame": 605,
+      "text": "Interesting. Because your dog emailed me this morning."
     },
     "b10": {
-      "startSec": 19.176,
-      "endSec": 21.216,
-      "startFrame": 575,
-      "endFrame": 636,
-      "text": "It says 'great job' when you lose."
+      "startSec": 20.902,
+      "endSec": 22.414,
+      "startFrame": 627,
+      "endFrame": 672,
+      "text": "He says you never wrote it."
     },
     "b11": {
-      "startSec": 22.066,
-      "endSec": 23.801,
-      "startFrame": 662,
-      "endFrame": 714,
-      "text": "It was being sarcastic. I felt it."
+      "startSec": 23.114,
+      "endSec": 24.912,
+      "startFrame": 693,
+      "endFrame": 747,
+      "text": "And he wants a raise in treats."
     },
     "b12": {
-      "startSec": 24.551,
-      "endSec": 26.631,
-      "startFrame": 737,
-      "endFrame": 799,
-      "text": "You've been 'not trying' for six hours."
+      "startSec": 25.712,
+      "endSec": 27.07,
+      "startFrame": 771,
+      "endFrame": 812,
+      "text": "He would never betray me."
     },
     "b13": {
-      "startSec": 27.381,
-      "endSec": 29.531,
-      "startFrame": 821,
-      "endFrame": 886,
-      "text": "It's called a long con. Tomorrow I try."
-    },
-    "b14": {
-      "startSec": 30.231,
-      "endSec": 31.258,
-      "startFrame": 907,
-      "endFrame": 938,
-      "text": "He won't see it coming."
-    },
-    "b15": {
-      "startSec": 32.008,
-      "endSec": 33.133,
-      "startFrame": 960,
-      "endFrame": 994,
-      "text": "It's a bot, Kai."
+      "startSec": 27.82,
+      "endSec": 29.514,
+      "startFrame": 835,
+      "endFrame": 885,
+      "text": "He attached screenshots, Tim."
     }
   },
   "captions": [
     {
       "startFrame": 4,
-      "endFrame": 25,
-      "text": "You lost."
+      "endFrame": 21,
+      "text": "Tim, where"
     },
     {
-      "startFrame": 26,
-      "endFrame": 39,
-      "text": "Again."
+      "startFrame": 22,
+      "endFrame": 33,
+      "text": "is your"
     },
     {
-      "startFrame": 61,
-      "endFrame": 78,
-      "text": "To a guy"
+      "startFrame": 34,
+      "endFrame": 49,
+      "text": "homework?"
     },
     {
-      "startFrame": 79,
-      "endFrame": 103,
-      "text": "named Noob."
+      "startFrame": 72,
+      "endFrame": 88,
+      "text": "It's in the"
     },
     {
-      "startFrame": 126,
-      "endFrame": 138,
-      "text": "I didn't"
+      "startFrame": 89,
+      "endFrame": 106,
+      "text": "cloud, Miss"
     },
     {
-      "startFrame": 139,
-      "endFrame": 153,
-      "text": "lose. The"
+      "startFrame": 107,
+      "endFrame": 114,
+      "text": "Reed."
     },
     {
-      "startFrame": 154,
-      "endFrame": 168,
-      "text": "game lost"
+      "startFrame": 137,
+      "endFrame": 165,
+      "text": "Which cloud?"
     },
     {
-      "startFrame": 169,
-      "endFrame": 173,
-      "text": "me."
+      "startFrame": 188,
+      "endFrame": 202,
+      "text": "The big"
     },
     {
-      "startFrame": 196,
-      "endFrame": 210,
-      "text": "First, the"
+      "startFrame": 203,
+      "endFrame": 229,
+      "text": "one. Outside."
     },
     {
-      "startFrame": 211,
-      "endFrame": 224,
-      "text": "lag. Then"
+      "startFrame": 251,
+      "endFrame": 261,
+      "text": "My dog"
     },
     {
-      "startFrame": 225,
-      "endFrame": 243,
-      "text": "my teammates."
+      "startFrame": 262,
+      "endFrame": 284,
+      "text": "put it there."
     },
     {
-      "startFrame": 265,
-      "endFrame": 279,
-      "text": "Then this"
+      "startFrame": 307,
+      "endFrame": 322,
+      "text": "Your dog"
     },
     {
-      "startFrame": 280,
-      "endFrame": 289,
-      "text": "chair."
+      "startFrame": 323,
+      "endFrame": 346,
+      "text": "uploaded your"
     },
     {
-      "startFrame": 312,
-      "endFrame": 334,
-      "text": "The chair?"
+      "startFrame": 347,
+      "endFrame": 364,
+      "text": "homework."
     },
     {
-      "startFrame": 357,
-      "endFrame": 371,
-      "text": "It doesn't"
+      "startFrame": 386,
+      "endFrame": 402,
+      "text": "To the"
     },
     {
-      "startFrame": 372,
-      "endFrame": 398,
-      "text": "support my skills."
+      "startFrame": 403,
+      "endFrame": 414,
+      "text": "sky."
     },
     {
-      "startFrame": 420,
-      "endFrame": 436,
-      "text": "It supports"
+      "startFrame": 438,
+      "endFrame": 454,
+      "text": "He's very"
     },
     {
-      "startFrame": 437,
-      "endFrame": 448,
-      "text": "my back."
+      "startFrame": 455,
+      "endFrame": 482,
+      "text": "modern. He has"
     },
     {
-      "startFrame": 449,
-      "endFrame": 472,
-      "text": "Different thing."
+      "startFrame": 483,
+      "endFrame": 499,
+      "text": "a tablet."
     },
     {
-      "startFrame": 496,
-      "endFrame": 514,
-      "text": "Kai, that"
+      "startFrame": 524,
+      "endFrame": 555,
+      "text": "Interesting. Because"
     },
     {
-      "startFrame": 515,
-      "endFrame": 545,
-      "text": "was a tutorial"
+      "startFrame": 556,
+      "endFrame": 567,
+      "text": "your dog"
     },
     {
-      "startFrame": 546,
-      "endFrame": 553,
-      "text": "bot."
+      "startFrame": 568,
+      "endFrame": 591,
+      "text": "emailed me this"
     },
     {
-      "startFrame": 575,
-      "endFrame": 588,
-      "text": "It says"
-    },
-    {
-      "startFrame": 589,
-      "endFrame": 610,
-      "text": "'great job'"
-    },
-    {
-      "startFrame": 611,
-      "endFrame": 626,
-      "text": "when you"
+      "startFrame": 592,
+      "endFrame": 604,
+      "text": "morning."
     },
     {
       "startFrame": 627,
-      "endFrame": 635,
-      "text": "lose."
+      "endFrame": 639,
+      "text": "He says"
     },
     {
-      "startFrame": 662,
+      "startFrame": 640,
+      "endFrame": 655,
+      "text": "you never"
+    },
+    {
+      "startFrame": 656,
       "endFrame": 671,
-      "text": "It was"
+      "text": "wrote it."
     },
     {
-      "startFrame": 672,
-      "endFrame": 698,
-      "text": "being sarcastic."
+      "startFrame": 693,
+      "endFrame": 715,
+      "text": "And he wants"
     },
     {
-      "startFrame": 699,
-      "endFrame": 708,
-      "text": "I felt"
+      "startFrame": 716,
+      "endFrame": 728,
+      "text": "a raise"
     },
     {
-      "startFrame": 709,
-      "endFrame": 713,
-      "text": "it."
+      "startFrame": 729,
+      "endFrame": 746,
+      "text": "in treats."
     },
     {
-      "startFrame": 737,
-      "endFrame": 755,
-      "text": "You've been"
+      "startFrame": 771,
+      "endFrame": 785,
+      "text": "He would"
     },
     {
-      "startFrame": 756,
-      "endFrame": 775,
-      "text": "'not trying'"
+      "startFrame": 786,
+      "endFrame": 806,
+      "text": "never betray"
     },
     {
-      "startFrame": 776,
-      "endFrame": 788,
-      "text": "for six"
+      "startFrame": 807,
+      "endFrame": 811,
+      "text": "me."
     },
     {
-      "startFrame": 789,
-      "endFrame": 798,
-      "text": "hours."
+      "startFrame": 835,
+      "endFrame": 854,
+      "text": "He attached"
     },
     {
-      "startFrame": 821,
-      "endFrame": 840,
-      "text": "It's called"
-    },
-    {
-      "startFrame": 841,
-      "endFrame": 851,
-      "text": "a long"
-    },
-    {
-      "startFrame": 852,
-      "endFrame": 874,
-      "text": "con. Tomorrow"
-    },
-    {
-      "startFrame": 875,
-      "endFrame": 885,
-      "text": "I try."
-    },
-    {
-      "startFrame": 907,
-      "endFrame": 917,
-      "text": "He won't"
-    },
-    {
-      "startFrame": 918,
-      "endFrame": 937,
-      "text": "see it coming."
-    },
-    {
-      "startFrame": 960,
-      "endFrame": 984,
-      "text": "It's a bot,"
-    },
-    {
-      "startFrame": 985,
-      "endFrame": 993,
-      "text": "Kai."
+      "startFrame": 855,
+      "endFrame": 884,
+      "text": "screenshots, Tim."
     }
   ]
 }
