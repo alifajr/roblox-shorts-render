@@ -47,6 +47,7 @@ import {StreetlightSecretsShort, STREETLIGHT_SECRETS_DURATION} from './scenes/St
 import {BirthdayThiefShort, BIRTHDAY_THIEF_DURATION} from './scenes/BirthdayThiefShort';
 import {LastTrainShort, LAST_TRAIN_DURATION} from './scenes/LastTrainShort';
 import {AntSugar3DShort, ANT_SUGAR_3D_DURATION} from './scenes/AntSugar3DShort';
+import {AntSugarStillsV2, ANT_SUGAR_STILLS_DURATION} from './scenes/AntSugarStillsV2';
 import {Cockroach3DShort, COCKROACH_3D_DURATION} from './scenes/Cockroach3DShort';
 import {Drip3DShort, DRIP_3D_DURATION} from './scenes/Drip3DShort';
 import {RedLight3DShort, RED_LIGHT_3D_DURATION} from './scenes/RedLight3DShort';
@@ -429,6 +430,14 @@ export const RemotionRoot: React.FC = () => {
         id="AntSugar3DShort"
         component={AntSugar3DShort}
         durationInFrames={ANT_SUGAR_3D_DURATION}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="AntSugarStillsV2"
+        component={AntSugarStillsV2}
+        durationInFrames={ANT_SUGAR_STILLS_DURATION}
         fps={30}
         width={1080}
         height={1920}

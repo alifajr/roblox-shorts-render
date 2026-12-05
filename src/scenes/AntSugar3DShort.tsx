@@ -5,6 +5,7 @@ import * as THREE from 'three';
 import cuesData from '../data/ant-sugar3d-cues.json';
 import {NoiseMaterial} from '../materials/robloxMaterials';
 import {EggCharacter, type EggPose} from '../remake/EggCharacter';
+import {Ant, AntMarch, Cockroach, Strut} from '../remake/Ant';
 import type {FaceKind} from '../remake/faces';
 import {CameraController, sampleSmoothCam, type CamKey} from '../remake/CameraRig';
 import {KaraokeHUD, type CapCue, type LineCue} from '../remake/Captions';
@@ -17,71 +18,105 @@ const L = (id: string) => LINES.find((x) => x.id === id)!;
 
 /* ---------------------------------- props ---------------------------------- */
 
-const Ant: React.FC<{position: [number, number, number]; rotY?: number; scale?: number}> = ({
-  position,
-  rotY = 0,
-  scale = 1,
-}) => (
-  <group position={position} rotation={[0, rotY, 0]} scale={scale}>
-    <mesh position={[0, 0.09, 0]}>
-      <sphereGeometry args={[0.11, 8, 8]} />
-      <meshStandardMaterial color="#2b1a0e" roughness={0.6} />
-    </mesh>
-    <mesh position={[0.14, 0.1, 0]}>
-      <sphereGeometry args={[0.075, 8, 8]} />
-      <meshStandardMaterial color="#3a2413" roughness={0.6} />
-    </mesh>
-    <mesh position={[-0.13, 0.08, 0]}>
-      <sphereGeometry args={[0.085, 8, 8]} />
-      <meshStandardMaterial color="#241407" roughness={0.6} />
+/** Loose sugar crystals spilling from the jar — tiny sparkling grains. */
+const SugarSpill: React.FC<{position: [number, number, number]}> = ({position}) => (
+  <group position={position}>
+    {[
+      [0, 0.02, 0, 0.05],
+      [0.14, 0.015, 0.08, 0.035],
+      [-0.11, 0.015, 0.1, 0.04],
+      [0.07, 0.015, -0.09, 0.03],
+      [-0.06, 0.04, 0.02, 0.045],
+      [0.2, 0.01, -0.03, 0.028],
+      [-0.19, 0.01, -0.05, 0.032],
+    ].map(([x, y, z, r], i) => (
+      <mesh key={i} position={[x, y, z]} rotation={[i * 1.3, i * 0.7, i * 2.1]}>
+        <icosahedronGeometry args={[r, 0]} />
+        <meshStandardMaterial color="#ffffff" roughness={0.25} />
+      </mesh>
+    ))}
+    <mesh position={[0, 0.008, 0]}>
+      <circleGeometry args={[0.3, 16]} />
+      <meshStandardMaterial color="#fdfcf6" roughness={0.9} />
     </mesh>
   </group>
 );
 
-const AntMarch: React.FC<{
-  from: [number, number];
-  to: [number, number];
-  y: number;
-  count: number;
-  speed?: number;
-}> = ({from, to, y, count, speed = 0.0011}) => {
-  const frame = useCurrentFrame();
-  const dx = to[0] - from[0];
-  const dz = to[1] - from[1];
-  const rotY = Math.atan2(dx, dz) + Math.PI / 2;
+/** A single crumb — the ants' currency. Irregular tan lump, never a bare sphere. */
+const Crumb: React.FC<{position: [number, number, number]; scale?: number}> = ({position, scale = 1}) => (
+  <mesh position={position} scale={scale} rotation={[0.4, 1.1, 0.2]} castShadow>
+    <icosahedronGeometry args={[0.075, 0]} />
+    <meshStandardMaterial color="#d9b878" roughness={0.95} flatShading />
+  </mesh>
+);
+
+const SugarJar: React.FC<{position: [number, number, number]}> = ({position}) => {
+  const glassPts = React.useMemo(
+    () =>
+      [
+        [0.001, -0.48],
+        [0.34, -0.48],
+        [0.45, -0.42],
+        [0.50, -0.22],
+        [0.505, 0.05],
+        [0.47, 0.28],
+        [0.40, 0.42],
+        [0.345, 0.47],
+        [0.345, 0.55],
+        [0.385, 0.58],
+      ].map(([x, y]) => new THREE.Vector2(x, y)),
+    [],
+  );
+  const sugarPts = React.useMemo(
+    () =>
+      [
+        [0.001, -0.44],
+        [0.36, -0.44],
+        [0.42, -0.30],
+        [0.40, -0.02],
+        [0.30, 0.18],
+        [0.14, 0.28],
+        [0.001, 0.31],
+      ].map(([x, y]) => new THREE.Vector2(x, y)),
+    [],
+  );
   return (
-    <>
-      {Array.from({length: count}).map((_, i) => {
-        const t = (i / count + frame * speed) % 1;
-        return (
-          <Ant
-            key={i}
-            position={[from[0] + dx * t, y + Math.abs(Math.sin(frame * 0.5 + i)) * 0.02, from[1] + dz * t]}
-            rotY={rotY}
-          />
-        );
-      })}
-    </>
+    <group position={position}>
+      {/* sugar fill — a soft white mound inside the glass */}
+      <mesh renderOrder={1}>
+        <latheGeometry args={[sugarPts, 28]} />
+        <meshStandardMaterial color="#fdfbf4" roughness={0.95} />
+      </mesh>
+      {/* glass body with a real jar silhouette (base, belly, shoulder, neck, rim) */}
+      <mesh castShadow renderOrder={2}>
+        <latheGeometry args={[glassPts, 32]} />
+        <meshPhysicalMaterial
+          color="#eaf4f6"
+          roughness={0.06}
+          metalness={0}
+          transparent
+          opacity={0.32}
+          clearcoat={1}
+          clearcoatRoughness={0.12}
+          depthWrite={false}
+          side={THREE.DoubleSide}
+        />
+      </mesh>
+      {/* screw lid with rim rings */}
+      <mesh position={[0, 0.63, 0]} castShadow>
+        <cylinderGeometry args={[0.40, 0.40, 0.15, 24]} />
+        <NoiseMaterial kind="metal" color="#b03a2e" metalness={0.55} roughness={0.35} />
+      </mesh>
+      {[0.565, 0.695].map((y, i) => (
+        <mesh key={i} position={[0, y, 0]} rotation={[Math.PI / 2, 0, 0]}>
+          <torusGeometry args={[0.40, 0.018, 8, 28]} />
+          <NoiseMaterial kind="metal" color="#8e2f24" metalness={0.55} roughness={0.4} />
+        </mesh>
+      ))}
+      <SignProp position={[0, 0.02, 0.5]} text="SUGAR" w={0.62} h={0.3} font={120} bg="#f7f2df" />
+    </group>
   );
 };
-
-const SugarJar: React.FC<{position: [number, number, number]}> = ({position}) => (
-  <group position={position}>
-    <mesh castShadow>
-      <cylinderGeometry args={[0.42, 0.46, 0.95, 16]} />
-      <meshStandardMaterial color="#eef6f8" roughness={0.12} metalness={0.05} transparent opacity={0.9} />
-    </mesh>
-    <mesh position={[0, 0.2, 0]}>
-      <cylinderGeometry args={[0.36, 0.4, 0.5, 12]} />
-      <meshStandardMaterial color="#ffffff" roughness={0.9} />
-    </mesh>
-    <mesh position={[0, 0.55, 0]} castShadow>
-      <cylinderGeometry args={[0.46, 0.46, 0.14, 16]} />
-      <NoiseMaterial kind="metal" color="#b03a2e" metalness={0.5} roughness={0.4} />
-    </mesh>
-    <SignProp position={[0, 0, 0.47]} text="SUGAR" w={0.62} h={0.3} font={120} bg="#f7f2df" />
-  </group>
-);
 
 const Vault: React.FC<{position: [number, number, number]; open: boolean}> = ({position, open}) => (
   <group position={position}>
@@ -94,33 +129,105 @@ const Vault: React.FC<{position: [number, number, number]; open: boolean}> = ({p
         <boxGeometry args={[1.5, 1.35, 0.14]} />
         <NoiseMaterial kind="metal" color="#6d7b88" metalness={0.75} roughness={0.3} />
       </mesh>
-      <mesh position={[0.75, 0, 0.14]} rotation={[Math.PI / 2, 0, 0]}>
-        <cylinderGeometry args={[0.3, 0.3, 0.1, 20]} />
+      {/* recessed door panel + corner rivets */}
+      <mesh position={[0.75, 0, 0.085]}>
+        <boxGeometry args={[1.22, 1.08, 0.05]} />
+        <NoiseMaterial kind="metal" color="#525f6b" metalness={0.8} roughness={0.32} />
+      </mesh>
+      {[
+        [0.28, 0.44],
+        [1.22, 0.44],
+        [0.28, -0.44],
+        [1.22, -0.44],
+      ].map(([x, y], i) => (
+        <mesh key={i} position={[x, y, 0.1]}>
+          <sphereGeometry args={[0.032, 8, 8]} />
+          <NoiseMaterial kind="metal" color="#39424c" metalness={0.85} roughness={0.25} />
+        </mesh>
+      ))}
+      {/* combination dial */}
+      <mesh position={[0.75, 0.3, 0.14]} rotation={[Math.PI / 2, 0, 0]}>
+        <cylinderGeometry args={[0.19, 0.19, 0.1, 20]} />
         <NoiseMaterial kind="metal" color="#39424c" metalness={0.8} roughness={0.3} />
       </mesh>
-      <mesh position={[0.75, 0, 0.2]}>
-        <sphereGeometry args={[0.07, 8, 8]} />
+      <mesh position={[0.75, 0.3, 0.21]}>
+        <sphereGeometry args={[0.05, 8, 8]} />
         <meshBasicMaterial color="#ffd94d" toneMapped={false} />
       </mesh>
+      {/* spoked locking wheel */}
+      <group position={[0.75, -0.28, 0.16]}>
+        <mesh>
+          <torusGeometry args={[0.21, 0.032, 8, 24]} />
+          <NoiseMaterial kind="metal" color="#39424c" metalness={0.85} roughness={0.28} />
+        </mesh>
+        {[0, Math.PI / 3, (2 * Math.PI) / 3].map((r, i) => (
+          <mesh key={i} rotation={[0, 0, r]}>
+            <boxGeometry args={[0.4, 0.045, 0.04]} />
+            <NoiseMaterial kind="metal" color="#39424c" metalness={0.85} roughness={0.28} />
+          </mesh>
+        ))}
+        <mesh position={[0, 0, 0.03]} rotation={[Math.PI / 2, 0, 0]}>
+          <cylinderGeometry args={[0.055, 0.055, 0.08, 12]} />
+          <NoiseMaterial kind="metal" color="#2c343d" metalness={0.85} roughness={0.25} />
+        </mesh>
+      </group>
     </group>
     {open && <SugarJar position={[0, 0.15, 0.1]} />}
   </group>
 );
 
 const MoatRing: React.FC<{w: number; d: number; cz: number}> = ({w, d, cz}) => {
-  const t = 0.95;
-  const strip = (x: number, z: number, sx: number, sz: number, key: number) => (
-    <mesh key={key} position={[x, 0.07, z]} receiveShadow>
-      <boxGeometry args={[sx, 0.14, sz]} />
-      <meshStandardMaterial color="#2e6b99" roughness={0.12} metalness={0.1} />
-    </mesh>
+  // each side = a dug channel: dark tray bed, glossy water inset, wooden rims
+  const channel = (x: number, z: number, sx: number, sz: number, key: number) => (
+    <group key={key} position={[x, 0, z]}>
+      <mesh position={[0, 0.045, 0]} receiveShadow>
+        <boxGeometry args={[sx, 0.09, sz]} />
+        <meshStandardMaterial color="#3d2c17" roughness={0.9} />
+      </mesh>
+      <mesh position={[0, 0.085, 0]} receiveShadow>
+        <boxGeometry args={[sx > sz ? sx - 0.06 : sx - 0.34, 0.035, sx > sz ? sz - 0.34 : sz - 0.06]} />
+        <meshPhysicalMaterial
+          color="#2f7fb8"
+          roughness={0.05}
+          metalness={0}
+          clearcoat={1}
+          clearcoatRoughness={0.06}
+          transparent
+          opacity={0.94}
+        />
+      </mesh>
+      {sx > sz ? (
+        <>
+          <mesh position={[0, 0.075, -sz / 2 + 0.08]} castShadow>
+            <boxGeometry args={[sx, 0.15, 0.16]} />
+            <NoiseMaterial kind="wood" color="#6e4a26" repeat={[4, 1]} roughness={0.85} />
+          </mesh>
+          <mesh position={[0, 0.075, sz / 2 - 0.08]} castShadow>
+            <boxGeometry args={[sx, 0.15, 0.16]} />
+            <NoiseMaterial kind="wood" color="#6e4a26" repeat={[4, 1]} roughness={0.85} />
+          </mesh>
+        </>
+      ) : (
+        <>
+          <mesh position={[-sx / 2 + 0.08, 0.075, 0]} castShadow>
+            <boxGeometry args={[0.16, 0.15, sz]} />
+            <NoiseMaterial kind="wood" color="#6e4a26" repeat={[1, 4]} roughness={0.85} />
+          </mesh>
+          <mesh position={[sx / 2 - 0.08, 0.075, 0]} castShadow>
+            <boxGeometry args={[0.16, 0.15, sz]} />
+            <NoiseMaterial kind="wood" color="#6e4a26" repeat={[1, 4]} roughness={0.85} />
+          </mesh>
+        </>
+      )}
+    </group>
   );
+  const t = 0.95;
   return (
     <group>
-      {strip(0, cz - d / 2, w, t, 0)}
-      {strip(0, cz + d / 2, w, t, 1)}
-      {strip(-w / 2 + t / 2, cz, t, d - t * 2, 2)}
-      {strip(w / 2 - t / 2, cz, t, d - t * 2, 3)}
+      {channel(0, cz - d / 2, w, t, 0)}
+      {channel(0, cz + d / 2, w, t, 1)}
+      {channel(-w / 2 + t / 2, cz, t, d - t * 2, 2)}
+      {channel(w / 2 - t / 2, cz, t, d - t * 2, 3)}
     </group>
   );
 };
@@ -131,56 +238,57 @@ const PaperBoat: React.FC<{position: [number, number, number]; rotY?: number; bi
   big = false,
 }) => {
   const s = big ? 2.1 : 1;
+  const paper = '#f7f4ea';
   return (
     <group position={position} rotation={[0, rotY, 0]} scale={s}>
-      <mesh castShadow rotation={[0, 0, 0]}>
-        <coneGeometry args={[0.34, 0.5, 4]} />
-        <meshStandardMaterial color="#f7f4ea" roughness={0.9} />
+      {/* folded hull: keel plank, two flared sides, two raked ends */}
+      <mesh position={[0, 0.03, 0]} castShadow>
+        <boxGeometry args={[0.62, 0.05, 0.3]} />
+        <meshStandardMaterial color={paper} roughness={0.9} />
       </mesh>
-      <mesh position={[0, 0.3, 0]}>
-        <cylinderGeometry args={[0.02, 0.02, 0.5, 6]} />
+      {[-1, 1].map((sd) => (
+        <mesh key={sd} position={[0, 0.14, sd * 0.155]} rotation={[sd * 0.38, 0, 0]} castShadow>
+          <boxGeometry args={[0.66, 0.24, 0.035]} />
+          <meshStandardMaterial color={paper} roughness={0.9} side={THREE.DoubleSide} />
+        </mesh>
+      ))}
+      {[-1, 1].map((sd) => (
+        <mesh key={sd} position={[sd * 0.315, 0.14, 0]} rotation={[0, 0, sd * -0.38]} castShadow>
+          <boxGeometry args={[0.035, 0.24, 0.3]} />
+          <meshStandardMaterial color={paper} roughness={0.9} side={THREE.DoubleSide} />
+        </mesh>
+      ))}
+      {/* the classic centre peak of an origami boat */}
+      <mesh position={[0, 0.3, 0]} rotation={[0, Math.PI / 4, 0]} scale={[1, 1, 0.32]} castShadow>
+        <coneGeometry args={[0.17, 0.4, 4]} />
+        <meshStandardMaterial color="#efe9d8" roughness={0.9} flatShading />
+      </mesh>
+      {/* toothpick mast + flag */}
+      <mesh position={[0.05, 0.42, 0]}>
+        <cylinderGeometry args={[0.016, 0.016, 0.52, 6]} />
         <meshStandardMaterial color="#8a5a2b" roughness={0.8} />
       </mesh>
-      <mesh position={[0.11, 0.42, 0]}>
-        <planeGeometry args={[0.2, 0.14]} />
+      <mesh position={[0.17, 0.58, 0]}>
+        <planeGeometry args={[0.22, 0.14]} />
         <meshBasicMaterial color="#d64541" side={THREE.DoubleSide} toneMapped={false} />
       </mesh>
     </group>
   );
 };
 
-const Cockroach: React.FC<{position: [number, number, number]; rotY?: number; scale?: number}> = ({
-  position,
-  rotY = 0,
-  scale = 1,
-}) => (
-  <group position={position} rotation={[0, rotY, 0]} scale={scale}>
-    <mesh position={[0, 0.1, 0]} scale={[1, 0.55, 1.5]}>
-      <sphereGeometry args={[0.16, 10, 8]} />
-      <meshStandardMaterial color="#6e4520" roughness={0.35} />
-    </mesh>
-    <mesh position={[0, 0.11, 0.26]}>
-      <sphereGeometry args={[0.09, 8, 8]} />
-      <meshStandardMaterial color="#54341a" roughness={0.4} />
-    </mesh>
-    {[-0.5, 0.5].map((r, i) => (
-      <mesh key={i} position={[i === 0 ? -0.08 : 0.08, 0.22, 0.36]} rotation={[0.5, 0, r]}>
-        <cylinderGeometry args={[0.012, 0.012, 0.34, 4]} />
-        <meshStandardMaterial color="#3a2410" roughness={0.5} />
-      </mesh>
-    ))}
-  </group>
-);
-
 const Mug: React.FC<{position: [number, number, number]; color?: string}> = ({position, color = '#d64541'}) => (
   <group position={position}>
     <mesh castShadow>
-      <cylinderGeometry args={[0.16, 0.13, 0.34, 12]} />
-      <meshStandardMaterial color={color} roughness={0.4} />
+      <cylinderGeometry args={[0.16, 0.13, 0.34, 16]} />
+      <meshStandardMaterial color={color} roughness={0.35} />
+    </mesh>
+    <mesh position={[0, 0.145, 0]} rotation={[-Math.PI / 2, 0, 0]}>
+      <circleGeometry args={[0.135, 16]} />
+      <meshStandardMaterial color="#4a2c14" roughness={0.15} />
     </mesh>
     <mesh position={[0.2, 0, 0]} rotation={[0, 0, Math.PI / 2]}>
       <torusGeometry args={[0.11, 0.03, 8, 16]} />
-      <meshStandardMaterial color={color} roughness={0.4} />
+      <meshStandardMaterial color={color} roughness={0.35} />
     </mesh>
   </group>
 );
@@ -260,6 +368,8 @@ export const AntSugar3DShort: React.FC = () => {
       <ThreeCanvas width={1080} height={1920} shadows dpr={1} camera={{fov: 47, near: 0.1, far: 220, position: [7.5, 7, 11.5]}}>
         <CameraController cam={cam} />
         <PainterlyLights night={night} />
+        {/* warm rim from the window side so the hero's egg head models against the room */}
+        <directionalLight position={[-6, 8, -4]} intensity={night ? 0.15 : 0.55} color="#ffca7a" />
         {night && <fog attach="fog" args={['#0d1322', 18, 46]} />}
         {!night && <fog attach="fog" args={['#e8cf9e', 26, 60]} />}
 
@@ -275,18 +385,46 @@ export const AntSugar3DShort: React.FC = () => {
             <boxGeometry args={[17.4, 0.24, 2.2]} />
             <NoiseMaterial kind="stucco" color="#e9e2d2" repeat={[6, 1]} bumpScale={0.03} roughness={0.5} />
           </mesh>
+          {/* cabinet door fronts on the counter run */}
+          {[-6.3, -2.1, 2.1, 6.3].map((x, i) => (
+            <group key={i} position={[x, 1.0, 0.98]}>
+              <mesh castShadow>
+                <boxGeometry args={[3.2, 1.5, 0.06]} />
+                <NoiseMaterial kind="wood" color="#7d5c36" repeat={[2, 1]} roughness={0.8} />
+              </mesh>
+              <mesh position={[1.35, 0.45, 0.07]}>
+                <sphereGeometry args={[0.055, 8, 8]} />
+                <NoiseMaterial kind="metal" color="#c9a227" metalness={0.8} roughness={0.35} />
+              </mesh>
+            </group>
+          ))}
           {[-5.5, 0, 5.5].map((x, i) => (
-            <mesh key={i} position={[x, 6.4, -0.5]} castShadow>
-              <boxGeometry args={[4.6, 2.6, 1.2]} />
-              <NoiseMaterial kind="wood" color="#77572f" repeat={[2, 1]} roughness={0.8} />
-            </mesh>
+            <group key={i} position={[x, 6.4, -0.5]}>
+              <mesh castShadow>
+                <boxGeometry args={[4.6, 2.6, 1.2]} />
+                <NoiseMaterial kind="wood" color="#77572f" repeat={[2, 1]} roughness={0.8} />
+              </mesh>
+              {/* twin door panels + knobs on each wall cabinet */}
+              {[-1.08, 1.08].map((dx, j) => (
+                <group key={j} position={[dx, 0, 0.63]}>
+                  <mesh castShadow>
+                    <boxGeometry args={[1.95, 2.25, 0.05]} />
+                    <NoiseMaterial kind="wood" color="#6e4f2a" repeat={[1, 1]} roughness={0.8} />
+                  </mesh>
+                  <mesh position={[dx > 0 ? -0.78 : 0.78, -0.85, 0.06]}>
+                    <sphereGeometry args={[0.05, 8, 8]} />
+                    <NoiseMaterial kind="metal" color="#c9a227" metalness={0.8} roughness={0.35} />
+                  </mesh>
+                </group>
+              ))}
+            </group>
           ))}
         </group>
         <WindowProp position={[3.6, 6.6, -5.62]} night={night} />
 
         {/* island counter */}
         <group position={[0, 0, -0.8]}>
-          <mesh castShadow receiveShadow>
+          <mesh position={[0, 1.0, 0]} castShadow receiveShadow>
             <boxGeometry args={[5.4, 2.0, 2.6]} />
             <NoiseMaterial kind="wood" color="#96754a" repeat={[3, 1]} roughness={0.8} />
           </mesh>
@@ -294,17 +432,49 @@ export const AntSugar3DShort: React.FC = () => {
             <boxGeometry args={[5.8, 0.2, 3.0]} />
             <NoiseMaterial kind="stucco" color="#efe7d6" repeat={[3, 1]} bumpScale={0.03} roughness={0.45} />
           </mesh>
+          {/* door fronts on the island's camera side */}
+          {[-1.3, 1.3].map((x, i) => (
+            <group key={i} position={[x, 1.0, 1.33]}>
+              <mesh castShadow>
+                <boxGeometry args={[2.2, 1.5, 0.06]} />
+                <NoiseMaterial kind="wood" color="#86643c" repeat={[1, 1]} roughness={0.8} />
+              </mesh>
+              <mesh position={[x > 0 ? -0.9 : 0.9, 0.45, 0.07]}>
+                <sphereGeometry args={[0.055, 8, 8]} />
+                <NoiseMaterial kind="metal" color="#c9a227" metalness={0.8} roughness={0.35} />
+              </mesh>
+            </group>
+          ))}
         </group>
 
-        {/* kettle */}
+        {/* kettle — lathed body, spout, handle, lid knob */}
         <group position={[-1.9, 2.2, -0.9]}>
           <mesh castShadow>
-            <sphereGeometry args={[0.34, 14, 12]} />
-            <NoiseMaterial kind="metal" color="#aeb9c2" metalness={0.8} roughness={0.3} />
+            <latheGeometry
+              args={[
+                [
+                  [0.001, -0.30],
+                  [0.28, -0.30],
+                  [0.37, -0.16],
+                  [0.385, 0.04],
+                  [0.33, 0.22],
+                  [0.20, 0.32],
+                  [0.09, 0.35],
+                ].map(([x, y]) => new THREE.Vector2(x, y)),
+                24,
+              ]}
+            />
+            <NoiseMaterial kind="metal" color="#aeb9c2" metalness={0.85} roughness={0.28} />
           </mesh>
-          <mesh position={[0.36, 0.08, 0]} rotation={[0, 0, -0.7]}>
-            <coneGeometry args={[0.09, 0.3, 8]} />
-            <NoiseMaterial kind="metal" color="#8b98a3" metalness={0.8} roughness={0.3} />
+          <mesh position={[0, 0.38, 0]} castShadow>
+            <sphereGeometry args={[0.055, 10, 8]} />
+            <meshStandardMaterial color="#2c2f36" roughness={0.4} />
+          </mesh>
+          <Strut from={[0.30, 0.02, 0]} to={[0.52, 0.20, 0]} r={0.055} color="#8b98a3" roughness={0.3} />
+          <Strut from={[0.52, 0.20, 0]} to={[0.58, 0.30, 0]} r={0.038} color="#8b98a3" roughness={0.3} />
+          <mesh position={[0, 0.42, 0]} rotation={[0, 0, 0]}>
+            <torusGeometry args={[0.24, 0.032, 8, 20, Math.PI]} />
+            <meshStandardMaterial color="#2c2f36" roughness={0.45} />
           </mesh>
         </group>
 
@@ -313,6 +483,7 @@ export const AntSugar3DShort: React.FC = () => {
 
         {/* sugar jar pre-vault */}
         {(beat('L02') || beat('L03')) && <SugarJar position={[1.6, 2.2, -0.9]} />}
+        {beat('L02') && <SugarSpill position={[2.35, 2.21, -0.45]} />}
         {beat('L03') && (
           <>
             <AntMarch from={[-2.2, -0.9]} to={[2.2, -0.9]} y={2.22} count={9} />
@@ -320,6 +491,8 @@ export const AntSugar3DShort: React.FC = () => {
               <boxGeometry args={[4.6, 0.02, 0.3]} />
               <meshBasicMaterial color="#c9a86a" toneMapped={false} />
             </mesh>
+            <SugarSpill position={[2.3, 2.21, -0.5]} />
+            <SugarSpill position={[-1.9, 2.21, -0.55]} />
           </>
         )}
 
@@ -368,10 +541,18 @@ export const AntSugar3DShort: React.FC = () => {
 
         {/* spaghetti bridge + crossing */}
         {after('L08') && (
-          <mesh position={[0.8, 0.22, 1.35]} castShadow>
-            <boxGeometry args={[0.5, 0.07, 2.1]} />
-            <meshStandardMaterial color="#ecd28a" roughness={0.7} />
-          </mesh>
+          <>
+            <mesh position={[0.8, 0.22, 1.35]} castShadow>
+              <boxGeometry args={[0.5, 0.07, 2.1]} />
+              <meshStandardMaterial color="#ecd28a" roughness={0.7} />
+            </mesh>
+            {[0.66, 0.94].map((x, i) => (
+              <mesh key={i} position={[x, 0.28, 1.35]} rotation={[Math.PI / 2, 0, 0]} castShadow>
+                <cylinderGeometry args={[0.028, 0.028, 2.1, 6]} />
+                <meshStandardMaterial color="#f2dd9a" roughness={0.6} />
+              </mesh>
+            ))}
+          </>
         )}
         {beat('L09') && <AntMarch from={[0.8, 0.35]} to={[0.8, 2.2]} y={0.28} count={6} speed={0.0022} />}
 
@@ -389,6 +570,9 @@ export const AntSugar3DShort: React.FC = () => {
             <Ant position={[ferryX - 0.2, 0.42, 1.55]} scale={1.2} />
             <Cockroach position={[ferryX + 0.35, 0.4, 1.45]} rotY={-0.6} />
             <Cockroach position={[ferryX + 0.5, 0.4, 1.7]} rotY={-0.4} />
+            {/* the fare: crumbs paid to the ferryman */}
+            <Crumb position={[ferryX + 0.05, 0.52, 1.85]} scale={1.1} />
+            <Crumb position={[ferryX - 0.45, 0.5, 1.35]} scale={0.8} />
             <SignProp position={[ferryX, 1.15, 1.55]} text="FERRY 1 crumb" w={1.5} h={0.5} font={110} />
           </>
         )}
@@ -402,7 +586,7 @@ export const AntSugar3DShort: React.FC = () => {
                   <boxGeometry args={[0.55, 0.06, 0.8]} />
                   <meshStandardMaterial color={i % 2 ? '#e2725b' : '#5b8dd9'} roughness={0.8} />
                 </mesh>
-                <Ant position={[0, 0.3, 0]} rotY={2.8} />
+                <Ant position={[0, 0.24, 0]} rotY={2.8} />
               </group>
             ))}
           </>
