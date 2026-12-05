@@ -1,6 +1,6 @@
 import React from 'react';
 import * as THREE from 'three';
-import { AbsoluteFill, Audio, interpolate, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
+import { AbsoluteFill, interpolate, useCurrentFrame, useVideoConfig } from 'remotion';
 import { ThreeCanvas } from '@remotion/three';
 import { useThree } from '@react-three/fiber';
 import { CharacterId, CharacterKeyframe, CameraShot, RobloxShortStory } from './types/schema';
@@ -168,8 +168,7 @@ export const RobloxShortComposition: React.FC<{ story?: RobloxShortStory }> = ({
       {/* 2D Shorts Captions, Leaderboard & Chat Bubbles */}
       <ShortsHUD story={story} />
 
-      {/* Voice + music + SFX, mixed by scripts/generate-kokoro-tts.py */}
-      <Audio src={staticFile('soundtrack.wav')} />
+      {/* Audio is muxed in at stitch time (workflow) — no runtime asset download. */}
     </AbsoluteFill>
   );
 };
