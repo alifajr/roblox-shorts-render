@@ -1,0 +1,110 @@
+name: Render Bauka Short
+
+on:
+  workflow_dispatch:
+    inputs:
+      label:
+        description: "Artifact / file label (story slug)"
+        required: true
+        type: string
+      chunks:
+        description: "Parallel pieces (more pieces = faster, 1 = single machine)"
+        required: true
+        default: "4"
+        type: choice
+        options:
+          - "1"
+          - "2"
+          - "3"
+          - "4"
+          - "6"
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      chunks: ${{ steps.plan.outputs.chunks }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Compute frame ranges
+        id: plan
+        run: |
+          CH=$(node -e "const c=require('./public/kokoro-cues.json');const n=parseInt('${{ inputs.chunks }}');const total=c.durationInFrames;const size=Math.ceil(total/n);const r=[];for(let s=0,i=0;s<total;s+=size,i++)r.push({index:i,start:s,end:Math.min(s+size,total)-1});console.log(JSON.stringify(r))")
+          echo "$CH"
+          echo "chunks=$CH" >> "$GITHUB_OUTPUT"
+
+  render:
+    needs: plan
+    runs-on: windows-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: ${{ fromJSON(needs.plan.outputs.chunks) }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Cache dependencies and render browser
+        uses: actions/cache@v4
+        with:
+          path: |
+            node_modules
+          key: bauka-deps-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
+
+      - name: Install dependencies
+        run: npm install --no-audit --no-fund
+
+      - name: Render chunk
+        shell: pwsh
+        run: |
+          $n = "{0:D2}" -f [int]"${{ matrix.chunk.index }}"
+          npx remotion render src/index.ts RobloxShort "out/part-$n.mp4" --frames=${{ matrix.chunk.start }}-${{ matrix.chunk.end }}
+
+      - name: Upload chunk
+        uses: actions/upload-artifact@v4
+        with:
+          name: part-${{ inputs.label }}-${{ matrix.chunk.index }}
+          path: out/part-*.mp4
+          retention-days: 1
+
+  stitch:
+    needs: render
+    runs-on: windows-latest
+    timeout-minutes: 30
+    steps:
+      - name: Download chunks
+        uses: actions/download-artifact@v4
+        with:
+          pattern: part-${{ inputs.label }}-*
+          merge-multiple: true
+          path: parts
+
+      - name: Stitch chunks into the final video
+        shell: pwsh
+        run: |
+          if (-not (Get-Command ffmpeg -ErrorAction SilentlyContinue)) {
+            choco install ffmpeg -y --no-progress
+          }
+          $files = Get-ChildItem parts -Filter "part-*.mp4" | Sort-Object Name
+          if ($files.Count -eq 0) { throw "no chunks downloaded" }
+          $lines = $files | ForEach-Object { "file '$($_.FullName.Replace('\','/'))'" }
+          Set-Content -Path list.txt -Value $lines -Encoding ascii
+          New-Item -ItemType Directory -Force -Path final | Out-Null
+          ffmpeg -f concat -safe 0 -i list.txt -c copy "final/${{ inputs.label }}.mp4"
+          Get-Item "final/${{ inputs.label }}.mp4" | Select-Object Name, Length
+
+      - name: Upload video
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ inputs.label }}
+          path: final/${{ inputs.label }}.mp4
+          retention-days: 7

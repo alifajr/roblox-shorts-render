@@ -1,64 +1,63 @@
 import React from 'react';
-import {AbsoluteFill, spring, useCurrentFrame, useVideoConfig} from 'remotion';
+import { AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig } from 'remotion';
+import { RobloxShortStory } from '../types/schema';
 
-export interface CaptionCue {
-  text: string;
-  startFrame: number;
-  endFrame: number;
-  highlight?: boolean;
-}
-
-export const ShortsHUD: React.FC<{captions: CaptionCue[]}> = ({captions}) => {
+export const ShortsHUD: React.FC<{ story: RobloxShortStory }> = ({ story }) => {
   const frame = useCurrentFrame();
-  const {fps} = useVideoConfig();
+  const { fps } = useVideoConfig();
 
-  const active = captions.find((c) => frame >= c.startFrame && frame <= c.endFrame);
-  if (!active) {
-    return null;
-  }
+  const currentCaption = story.captions.find(
+    (c) => frame >= c.startFrame && frame <= c.endFrame
+  );
 
-  const localFrame = Math.max(0, frame - active.startFrame);
+  // Fast pop-in spring for word-by-word / short-phrase subtitle (matching reference shorts)
+  const captionLocalFrame = currentCaption ? Math.max(0, frame - currentCaption.startFrame) : 0;
   const pop = spring({
-    frame: localFrame,
+    frame: captionLocalFrame,
     fps,
-    config: {damping: 14, stiffness: 280, mass: 0.45},
-    from: 0.86,
-    to: 1.0,
+    config: { damping: 14, stiffness: 280, mass: 0.45 },
   });
 
+  const scale = interpolate(pop, [0, 1], [0.86, 1.0]);
+
   return (
-    <AbsoluteFill style={{pointerEvents: 'none'}}>
-      <div
-        style={{
-          position: 'absolute',
-          top: '68%',
-          left: 0,
-          right: 0,
-          display: 'flex',
-          justifyContent: 'center',
-          alignItems: 'center',
-          padding: '0 48px',
-          transform: `scale(${pop})`,
-        }}
-      >
-        <span
+    <AbsoluteFill
+      style={{
+        pointerEvents: 'none',
+        fontFamily: "'Inter', 'Segoe UI', 'Arial Black', sans-serif",
+      }}
+    >
+      {currentCaption && (
+        <div
           style={{
-            fontFamily: '"Inter", "Segoe UI", "Arial Black", sans-serif',
-            fontSize: active.highlight ? 88 : 76,
-            fontWeight: 900,
-            lineHeight: 1.08,
-            textAlign: 'center',
-            letterSpacing: '-0.01em',
-            color: active.highlight ? '#FFE135' : '#FFFFFF',
-            WebkitTextStroke: '15px #000000',
-            paintOrder: 'stroke fill',
-            textShadow: '0 8px 24px rgba(0, 0, 0, 0.85)',
-            userSelect: 'none',
+            position: 'absolute',
+            left: 60,
+            right: 60,
+            top: '68%',
+            display: 'flex',
+            justifyContent: 'center',
+            alignItems: 'center',
+            transform: `scale(${scale})`,
           }}
         >
-          {active.text}
-        </span>
-      </div>
+          <div
+            style={{
+              color: '#FFFFFF',
+              fontSize: 76,
+              fontWeight: 900,
+              textAlign: 'center',
+              lineHeight: 1.15,
+              letterSpacing: '-1.5px',
+              WebkitTextStroke: '15px #000000',
+              paintOrder: 'stroke fill',
+              textShadow: '0 8px 24px rgba(0, 0, 0, 0.85)',
+              padding: '8px 16px',
+            }}
+          >
+            {currentCaption.text}
+          </div>
+        </div>
+      )}
     </AbsoluteFill>
   );
 };
