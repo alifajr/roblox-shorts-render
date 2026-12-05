@@ -1,331 +1,323 @@
 {
-  "durationSeconds": 41.28,
-  "durationInFrames": 1239,
+  "durationSeconds": 33.93,
+  "durationInFrames": 1018,
   "beatTimings": {
     "b1": {
       "startSec": 0.15,
-      "endSec": 1.109,
+      "endSec": 1.333,
       "startFrame": 4,
-      "endFrame": 33,
-      "text": "That's my hoodie."
+      "endFrame": 40,
+      "text": "You lost. Again."
     },
     "b2": {
-      "startSec": 1.859,
-      "endSec": 3.064,
-      "startFrame": 56,
-      "endFrame": 92,
-      "text": "Was. Past tense."
+      "startSec": 2.033,
+      "endSec": 3.46,
+      "startFrame": 61,
+      "endFrame": 104,
+      "text": "To a guy named Noob."
     },
     "b3": {
-      "startSec": 3.814,
-      "endSec": 5.701,
-      "startFrame": 114,
-      "endFrame": 171,
-      "text": "You took it from my room yesterday."
+      "startSec": 4.21,
+      "endSec": 5.795,
+      "startFrame": 126,
+      "endFrame": 174,
+      "text": "I didn't lose. The game lost me."
     },
     "b4": {
-      "startSec": 6.451,
-      "endSec": 9.367,
-      "startFrame": 194,
-      "endFrame": 281,
-      "text": "It sat in the laundry room for nine days."
+      "startSec": 6.545,
+      "endSec": 8.148,
+      "startFrame": 196,
+      "endFrame": 244,
+      "text": "First, the lag. Then my teammates."
     },
     "b5": {
-      "startSec": 10.067,
-      "endSec": 13.424,
-      "startFrame": 302,
-      "endFrame": 403,
-      "text": "Abandoned property becomes sister property."
+      "startSec": 8.848,
+      "endSec": 9.66,
+      "startFrame": 265,
+      "endFrame": 290,
+      "text": "Then this chair."
     },
     "b6": {
-      "startSec": 14.174,
-      "endSec": 15.408,
-      "startFrame": 425,
-      "endFrame": 462,
-      "text": "That's not a real law!"
+      "startSec": 10.41,
+      "endSec": 11.164,
+      "startFrame": 312,
+      "endFrame": 335,
+      "text": "The chair?"
     },
     "b7": {
-      "startSec": 16.158,
-      "endSec": 19.47,
-      "startFrame": 485,
-      "endFrame": 584,
-      "text": "Tell that to your socks. And your charger."
+      "startSec": 11.914,
+      "endSec": 13.308,
+      "startFrame": 357,
+      "endFrame": 399,
+      "text": "It doesn't support my skills."
     },
     "b8": {
-      "startSec": 20.17,
-      "endSec": 21.523,
-      "startFrame": 605,
-      "endFrame": 646,
-      "text": "And your good headphones."
+      "startSec": 14.008,
+      "endSec": 15.774,
+      "startFrame": 420,
+      "endFrame": 473,
+      "text": "It supports my back. Different thing."
     },
     "b9": {
-      "startSec": 22.323,
-      "endSec": 24.755,
-      "startFrame": 670,
-      "endFrame": 743,
-      "text": "Wait. My charger has been 'missing' since March."
+      "startSec": 16.524,
+      "endSec": 18.476,
+      "startFrame": 496,
+      "endFrame": 554,
+      "text": "Kai, that was a tutorial bot."
     },
     "b10": {
-      "startSec": 25.505,
-      "endSec": 27.653,
-      "startFrame": 765,
-      "endFrame": 830,
-      "text": "Missing is such a strong word."
+      "startSec": 19.176,
+      "endSec": 21.216,
+      "startFrame": 575,
+      "endFrame": 636,
+      "text": "It says 'great job' when you lose."
     },
     "b11": {
-      "startSec": 28.353,
-      "endSec": 31.169,
-      "startFrame": 851,
-      "endFrame": 935,
-      "text": "It lives with me now. It's happy."
+      "startSec": 22.066,
+      "endSec": 23.801,
+      "startFrame": 662,
+      "endFrame": 714,
+      "text": "It was being sarcastic. I felt it."
     },
     "b12": {
-      "startSec": 31.919,
-      "endSec": 34.688,
-      "startFrame": 958,
-      "endFrame": 1041,
-      "text": "Fine. Keep the hoodie. But the charger comes home."
+      "startSec": 24.551,
+      "endSec": 26.631,
+      "startFrame": 737,
+      "endFrame": 799,
+      "text": "You've been 'not trying' for six hours."
     },
     "b13": {
-      "startSec": 35.438,
-      "endSec": 36.655,
-      "startFrame": 1063,
-      "endFrame": 1100,
-      "text": "Deal. It missed you."
+      "startSec": 27.381,
+      "endSec": 29.531,
+      "startFrame": 821,
+      "endFrame": 886,
+      "text": "It's called a long con. Tomorrow I try."
     },
     "b14": {
-      "startSec": 37.355,
-      "endSec": 40.476,
-      "startFrame": 1121,
-      "endFrame": 1214,
-      "text": "It told me while it was charging my phone."
+      "startSec": 30.231,
+      "endSec": 31.258,
+      "startFrame": 907,
+      "endFrame": 938,
+      "text": "He won't see it coming."
+    },
+    "b15": {
+      "startSec": 32.008,
+      "endSec": 33.133,
+      "startFrame": 960,
+      "endFrame": 994,
+      "text": "It's a bot, Kai."
     }
   },
   "captions": [
     {
       "startFrame": 4,
-      "endFrame": 32,
-      "text": "That's my hoodie."
+      "endFrame": 25,
+      "text": "You lost."
     },
     {
-      "startFrame": 56,
-      "endFrame": 76,
-      "text": "Was. Past"
+      "startFrame": 26,
+      "endFrame": 39,
+      "text": "Again."
     },
     {
-      "startFrame": 77,
-      "endFrame": 91,
-      "text": "tense."
+      "startFrame": 61,
+      "endFrame": 78,
+      "text": "To a guy"
     },
     {
-      "startFrame": 114,
-      "endFrame": 128,
-      "text": "You took"
+      "startFrame": 79,
+      "endFrame": 103,
+      "text": "named Noob."
     },
     {
-      "startFrame": 129,
-      "endFrame": 140,
-      "text": "it from"
+      "startFrame": 126,
+      "endFrame": 138,
+      "text": "I didn't"
     },
     {
-      "startFrame": 141,
-      "endFrame": 152,
-      "text": "my room"
+      "startFrame": 139,
+      "endFrame": 153,
+      "text": "lose. The"
     },
     {
-      "startFrame": 153,
-      "endFrame": 170,
-      "text": "yesterday."
+      "startFrame": 154,
+      "endFrame": 168,
+      "text": "game lost"
     },
     {
-      "startFrame": 194,
-      "endFrame": 207,
-      "text": "It sat"
+      "startFrame": 169,
+      "endFrame": 173,
+      "text": "me."
     },
     {
-      "startFrame": 208,
-      "endFrame": 221,
-      "text": "in the"
+      "startFrame": 196,
+      "endFrame": 210,
+      "text": "First, the"
     },
     {
-      "startFrame": 222,
-      "endFrame": 249,
-      "text": "laundry room"
+      "startFrame": 211,
+      "endFrame": 224,
+      "text": "lag. Then"
     },
     {
-      "startFrame": 250,
-      "endFrame": 268,
-      "text": "for nine"
+      "startFrame": 225,
+      "endFrame": 243,
+      "text": "my teammates."
     },
     {
-      "startFrame": 269,
-      "endFrame": 280,
-      "text": "days."
+      "startFrame": 265,
+      "endFrame": 279,
+      "text": "Then this"
     },
     {
-      "startFrame": 302,
-      "endFrame": 345,
-      "text": "Abandoned property"
+      "startFrame": 280,
+      "endFrame": 289,
+      "text": "chair."
     },
     {
-      "startFrame": 346,
-      "endFrame": 380,
-      "text": "becomes sister"
+      "startFrame": 312,
+      "endFrame": 334,
+      "text": "The chair?"
     },
     {
-      "startFrame": 381,
-      "endFrame": 402,
-      "text": "property."
+      "startFrame": 357,
+      "endFrame": 371,
+      "text": "It doesn't"
     },
     {
-      "startFrame": 425,
-      "endFrame": 443,
-      "text": "That's not"
+      "startFrame": 372,
+      "endFrame": 398,
+      "text": "support my skills."
     },
     {
-      "startFrame": 444,
-      "endFrame": 454,
-      "text": "a real"
+      "startFrame": 420,
+      "endFrame": 436,
+      "text": "It supports"
     },
     {
-      "startFrame": 455,
-      "endFrame": 461,
-      "text": "law!"
+      "startFrame": 437,
+      "endFrame": 448,
+      "text": "my back."
     },
     {
-      "startFrame": 485,
-      "endFrame": 507,
-      "text": "Tell that"
+      "startFrame": 449,
+      "endFrame": 472,
+      "text": "Different thing."
     },
     {
-      "startFrame": 508,
-      "endFrame": 525,
-      "text": "to your"
+      "startFrame": 496,
+      "endFrame": 514,
+      "text": "Kai, that"
     },
     {
-      "startFrame": 526,
-      "endFrame": 550,
-      "text": "socks. And"
+      "startFrame": 515,
+      "endFrame": 545,
+      "text": "was a tutorial"
     },
     {
-      "startFrame": 551,
-      "endFrame": 583,
-      "text": "your charger."
+      "startFrame": 546,
+      "endFrame": 553,
+      "text": "bot."
     },
     {
-      "startFrame": 605,
-      "endFrame": 618,
-      "text": "And your"
+      "startFrame": 575,
+      "endFrame": 588,
+      "text": "It says"
     },
     {
-      "startFrame": 619,
-      "endFrame": 645,
-      "text": "good headphones."
+      "startFrame": 589,
+      "endFrame": 610,
+      "text": "'great job'"
     },
     {
-      "startFrame": 670,
-      "endFrame": 695,
-      "text": "Wait. My charger"
+      "startFrame": 611,
+      "endFrame": 626,
+      "text": "when you"
     },
     {
-      "startFrame": 696,
+      "startFrame": 627,
+      "endFrame": 635,
+      "text": "lose."
+    },
+    {
+      "startFrame": 662,
+      "endFrame": 671,
+      "text": "It was"
+    },
+    {
+      "startFrame": 672,
+      "endFrame": 698,
+      "text": "being sarcastic."
+    },
+    {
+      "startFrame": 699,
       "endFrame": 708,
-      "text": "has been"
+      "text": "I felt"
     },
     {
       "startFrame": 709,
-      "endFrame": 732,
-      "text": "'missing' since"
+      "endFrame": 713,
+      "text": "it."
     },
     {
-      "startFrame": 733,
-      "endFrame": 742,
-      "text": "March."
+      "startFrame": 737,
+      "endFrame": 755,
+      "text": "You've been"
     },
     {
-      "startFrame": 765,
-      "endFrame": 799,
-      "text": "Missing is such"
+      "startFrame": 756,
+      "endFrame": 775,
+      "text": "'not trying'"
     },
     {
-      "startFrame": 800,
-      "endFrame": 817,
-      "text": "a strong"
+      "startFrame": 776,
+      "endFrame": 788,
+      "text": "for six"
     },
     {
-      "startFrame": 818,
-      "endFrame": 829,
-      "text": "word."
+      "startFrame": 789,
+      "endFrame": 798,
+      "text": "hours."
     },
     {
-      "startFrame": 851,
-      "endFrame": 871,
-      "text": "It lives"
+      "startFrame": 821,
+      "endFrame": 840,
+      "text": "It's called"
     },
     {
-      "startFrame": 872,
-      "endFrame": 904,
-      "text": "with me now."
+      "startFrame": 841,
+      "endFrame": 851,
+      "text": "a long"
     },
     {
-      "startFrame": 905,
-      "endFrame": 934,
-      "text": "It's happy."
+      "startFrame": 852,
+      "endFrame": 874,
+      "text": "con. Tomorrow"
     },
     {
-      "startFrame": 958,
-      "endFrame": 975,
-      "text": "Fine. Keep"
+      "startFrame": 875,
+      "endFrame": 885,
+      "text": "I try."
     },
     {
-      "startFrame": 976,
-      "endFrame": 994,
-      "text": "the hoodie."
+      "startFrame": 907,
+      "endFrame": 917,
+      "text": "He won't"
     },
     {
-      "startFrame": 995,
-      "endFrame": 1007,
-      "text": "But the"
+      "startFrame": 918,
+      "endFrame": 937,
+      "text": "see it coming."
     },
     {
-      "startFrame": 1008,
-      "endFrame": 1031,
-      "text": "charger comes"
+      "startFrame": 960,
+      "endFrame": 984,
+      "text": "It's a bot,"
     },
     {
-      "startFrame": 1032,
-      "endFrame": 1040,
-      "text": "home."
-    },
-    {
-      "startFrame": 1063,
-      "endFrame": 1091,
-      "text": "Deal. It missed"
-    },
-    {
-      "startFrame": 1092,
-      "endFrame": 1099,
-      "text": "you."
-    },
-    {
-      "startFrame": 1121,
-      "endFrame": 1136,
-      "text": "It told"
-    },
-    {
-      "startFrame": 1137,
-      "endFrame": 1156,
-      "text": "me while"
-    },
-    {
-      "startFrame": 1157,
-      "endFrame": 1170,
-      "text": "it was"
-    },
-    {
-      "startFrame": 1171,
-      "endFrame": 1213,
-      "text": "charging my phone."
+      "startFrame": 985,
+      "endFrame": 993,
+      "text": "Kai."
     }
   ]
 }
