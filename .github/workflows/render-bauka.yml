@@ -7,6 +7,10 @@ on:
         description: "Artifact / file label (story slug)"
         required: true
         type: string
+      commit:
+        description: "Commit SHA holding this story's generated assets (checkout is pinned to it)"
+        required: true
+        type: string
       chunks:
         description: "Parallel pieces (more pieces = faster, 1 = single machine)"
         required: true
@@ -27,6 +31,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.commit }}
 
       - name: Compute frame ranges
         id: plan
@@ -46,6 +52,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.commit }}
 
       - name: Setup Node
         uses: actions/setup-node@v4
