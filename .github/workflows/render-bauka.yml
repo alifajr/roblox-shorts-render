@@ -67,7 +67,7 @@ jobs:
         shell: pwsh
         run: |
           $n = "{0:D2}" -f [int]"${{ matrix.chunk.index }}"
-          npx remotion render src/index.ts RobloxShort "out/part-$n.mp4" --frames=${{ matrix.chunk.start }}-${{ matrix.chunk.end }}
+          npx remotion render src/index.ts RobloxShort "out/part-$n.mp4" --frames=${{ matrix.chunk.start }}-${{ matrix.chunk.end }} --concurrency=1 --timeout=180000
 
       - name: Upload chunk
         uses: actions/upload-artifact@v4
