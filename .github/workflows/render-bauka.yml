@@ -7,6 +7,11 @@ on:
         description: "Artifact / file label (story slug)"
         required: true
         type: string
+      commit:
+        description: "Unused (kept for dispatch compatibility); each story renders from its own branch"
+        required: false
+        type: string
+        default: ""
       chunks:
         description: "Parallel pieces (more pieces = faster, 1 = single machine)"
         required: true
@@ -81,6 +86,9 @@ jobs:
     runs-on: windows-latest
     timeout-minutes: 30
     steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
       - name: Download chunks
         uses: actions/download-artifact@v4
         with:
@@ -88,7 +96,7 @@ jobs:
           merge-multiple: true
           path: parts
 
-      - name: Stitch chunks into the final video
+      - name: Stitch chunks and mux the soundtrack
         shell: pwsh
         run: |
           if (-not (Get-Command ffmpeg -ErrorAction SilentlyContinue)) {
@@ -99,7 +107,10 @@ jobs:
           $lines = $files | ForEach-Object { "file '$($_.FullName.Replace('\','/'))'" }
           Set-Content -Path list.txt -Value $lines -Encoding ascii
           New-Item -ItemType Directory -Force -Path final | Out-Null
-          ffmpeg -f concat -safe 0 -i list.txt -c copy "final/${{ inputs.label }}.mp4"
+          ffmpeg -f concat -safe 0 -i list.txt -c copy video-only.mp4
+          if ($LASTEXITCODE -ne 0) { throw "concat failed" }
+          ffmpeg -i video-only.mp4 -i public/soundtrack.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 160k "final/${{ inputs.label }}.mp4"
+          if ($LASTEXITCODE -ne 0) { throw "mux failed" }
           Get-Item "final/${{ inputs.label }}.mp4" | Select-Object Name, Length
 
       - name: Upload video
