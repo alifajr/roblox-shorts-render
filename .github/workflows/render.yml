@@ -58,6 +58,7 @@ on:
           - AntSugar3DShort
           - AntSugarStillsV2
           - Cockroach3DShort
+          - CockroachKitShort
           - Drip3DShort
           - RedLight3DShort
           - Remote3DShort

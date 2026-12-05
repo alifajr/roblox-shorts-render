@@ -12,6 +12,7 @@
   },
   "dependencies": {
     "@react-three/fiber": "9.1.2",
+    "@react-three/postprocessing": "^3.0.4",
     "@remotion/cli": "4.0.544",
     "@remotion/google-fonts": "4.0.544",
     "@remotion/media-utils": "4.0.544",
@@ -19,6 +20,7 @@
     "@remotion/paths": "4.0.544",
     "@remotion/three": "4.0.544",
     "@remotion/transitions": "4.0.544",
+    "postprocessing": "^6.39.6",
     "react": "19.1.0",
     "react-dom": "19.1.0",
     "remotion": "4.0.544",

@@ -49,6 +49,7 @@ import {LastTrainShort, LAST_TRAIN_DURATION} from './scenes/LastTrainShort';
 import {AntSugar3DShort, ANT_SUGAR_3D_DURATION} from './scenes/AntSugar3DShort';
 import {AntSugarStillsV2, ANT_SUGAR_STILLS_DURATION} from './scenes/AntSugarStillsV2';
 import {Cockroach3DShort, COCKROACH_3D_DURATION} from './scenes/Cockroach3DShort';
+import {CockroachKitShort, COCKROACH_KIT_DURATION} from './scenes/CockroachKitShort';
 import {Drip3DShort, DRIP_3D_DURATION} from './scenes/Drip3DShort';
 import {RedLight3DShort, RED_LIGHT_3D_DURATION} from './scenes/RedLight3DShort';
 import {Remote3DShort, REMOTE_3D_DURATION} from './scenes/Remote3DShort';
@@ -494,6 +495,14 @@ export const RemotionRoot: React.FC = () => {
         id="ShowcaseStillsPortrait"
         component={ShowcaseStillsPortrait}
         durationInFrames={4}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="CockroachKitShort"
+        component={CockroachKitShort}
+        durationInFrames={COCKROACH_KIT_DURATION}
         fps={30}
         width={1080}
         height={1920}
